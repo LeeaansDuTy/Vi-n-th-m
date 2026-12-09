@@ -5,7 +5,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cổng Ôn Tập & Trắc Nghiệm Viễn Thám - Chương 1, 2 & 3</title>
   <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
   <style>
+    :root {
+      --eo-paper: #F5F4EF;
+      --eo-ink: #13202C;
+      --eo-teal: #0F5C5C;
+      --eo-border: #DDDAD0;
+    }
+    body {
+      font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      background-color: var(--eo-paper);
+      color: var(--eo-ink);
+    }
+    .font-mono, kbd, code {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    }
+    /* Subtle GIS graticule / coordinate grid for the observatory banner */
+    .eo-graticule {
+      background-color: #0E1B24;
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+    /* Thin electromagnetic spectrum calibration bar */
+    .eo-spectrum-bar {
+      height: 3px;
+      background: linear-gradient(90deg, #2563EB 0%, #10B981 20%, #DC2626 38%, #991B1B 55%, #D97706 75%, #0F766E 100%);
+    }
     /* Custom styling for nice interactive elements */
     .card-flip {
       perspective: 1000px;
@@ -45,62 +75,68 @@
     }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-indigo-500 selection:text-white">
+<body class="antialiased selection:bg-teal-800 selection:text-white">
+  <div class="eo-spectrum-bar w-full sticky top-0 z-[60] no-print"></div>
 
   <!-- TOP NAVIGATION HEADER -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm no-print">
+  <header class="sticky top-[3px] z-50 bg-[#FCFBF8]/95 backdrop-blur border-b border-[#DDDAD0] no-print">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-16">
-        <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 via-blue-600 to-cyan-500 flex items-center justify-center text-white shadow-md shadow-indigo-200">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+      <div class="flex items-center justify-between h-15 py-2.5 gap-3">
+        <div class="flex items-center gap-3 shrink-0">
+          <div class="w-9 h-9 rounded-lg bg-[#0E1B24] border border-teal-700/50 flex items-center justify-center text-teal-300">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" stroke-width="1.6"/>
+              <path stroke-linecap="round" stroke-width="1.6" d="M3.6 9h16.8M3.6 15h16.8M12 3a13.5 13.5 0 010 18M12 3a13.5 13.5 0 000 18"/>
             </svg>
           </div>
           <div>
-            <h1 class="text-lg font-bold bg-gradient-to-r from-indigo-700 to-blue-600 bg-clip-text text-transparent leading-none">
-              VIỄN THÁM ĐÔ THỊ
-            </h1>
-            <p class="text-xs text-slate-500 font-medium mt-1">Cổng Ôn Tập & Trắc Nghiệm • Chương 1, 2 & 3</p>
+            <div class="flex items-center gap-2">
+              <h1 class="text-sm sm:text-base font-extrabold tracking-tight text-[#13202C] leading-none">
+                VIỄN THÁM ĐÔ THỊ
+              </h1>
+              <span class="hidden sm:inline-block font-mono text-[10px] px-1.5 py-0.5 rounded bg-[#EAE7DC] text-slate-700 font-semibold">RSWRE</span>
+            </div>
+            <p class="text-[11px] text-slate-500 font-medium mt-0.5">Ôn tập & Trắc nghiệm • Chương 1, 2 & 3</p>
           </div>
         </div>
 
         <!-- SEARCH INPUT -->
-        <div class="hidden md:flex items-center relative w-72">
-          <svg class="w-4 h-4 text-slate-400 absolute left-3 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <div class="hidden lg:flex items-center relative w-64">
+          <svg class="w-3.5 h-3.5 text-slate-400 absolute left-3 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
           </svg>
-          <input type="text" id="globalSearch" placeholder="Tìm nhanh: InSAR, Kappa, ISODATA, Fuzzy, Quỹ đạo..." 
-            class="w-full pl-9 pr-4 py-1.5 text-xs bg-slate-100 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white transition"
+          <input type="text" id="globalSearch" placeholder="Tìm thuật ngữ: InSAR, Kappa, Wien..." 
+            class="w-full pl-8 pr-3 py-1.5 text-xs bg-[#F2F0E8] border border-[#DDDAD0] rounded-lg focus:outline-none focus:ring-1 focus:ring-teal-700 focus:bg-white transition"
             oninput="handleSearch(this.value)">
         </div>
 
         <!-- TAB BUTTONS -->
         <div class="flex items-center gap-1 flex-wrap">
           <button onclick="switchTab('theory')" id="tabBtn-theory" 
-            class="px-3 py-2 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 bg-indigo-600 text-white shadow-sm shadow-indigo-200">
-            <span>📚 10 Chuyên Đề</span>
+            class="px-3 py-1.5 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 bg-teal-800 text-white">
+            <span>10 Chuyên đề</span>
           </button>
           <button onclick="switchTab('quiz')" id="tabBtn-quiz" 
-            class="px-3 py-2 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 text-slate-600 hover:bg-slate-100">
-            <span>📝 Trắc Nghiệm (90)</span>
+            class="px-3 py-1.5 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 text-slate-600 hover:bg-[#EAE7DC]">
+            <span>Trắc nghiệm</span>
+            <span class="font-mono text-[10px] px-1.5 py-0.2 rounded bg-black/10">90</span>
           </button>
           <button onclick="switchTab('exam')" id="tabBtn-exam" 
-            class="px-3 py-2 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 text-slate-600 hover:bg-slate-100">
-            <span>✍️ Tự Luận</span>
+            class="px-3 py-1.5 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 text-slate-600 hover:bg-[#EAE7DC]">
+            <span>Tự luận</span>
           </button>
           <button onclick="switchTab('flashcards')" id="tabBtn-flashcards" 
-            class="px-3 py-2 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 text-slate-600 hover:bg-slate-100">
-            <span>🎴 Flashcard (30)</span>
+            class="px-3 py-1.5 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 text-slate-600 hover:bg-[#EAE7DC]">
+            <span>Flashcard (30)</span>
           </button>
           <button onclick="switchTab('lab')" id="tabBtn-lab" 
-            class="px-3 py-2 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 text-slate-600 hover:bg-slate-100">
-            <span>🧪 Mô Phỏng</span>
+            class="px-3 py-1.5 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 text-slate-600 hover:bg-[#EAE7DC]">
+            <span>Mô phỏng</span>
           </button>
           <button onclick="window.print()" title="In tài liệu học tập"
-            class="p-2 text-slate-500 hover:text-slate-800 hover:bg-slate-100 rounded-lg transition ml-1">
+            class="p-1.5 text-slate-500 hover:text-slate-900 hover:bg-[#EAE7DC] rounded-lg transition ml-1">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
             </svg>
           </button>
         </div>
@@ -109,46 +145,48 @@
   </header>
 
   <!-- HERO BANNER -->
-  <section id="hero-banner" class="bg-gradient-to-b from-indigo-900 via-indigo-950 to-slate-900 text-white py-8 px-4 sm:px-6 lg:px-8 border-b border-indigo-950 relative overflow-hidden">
-    <div class="absolute -right-20 -top-20 w-80 h-80 bg-indigo-500/20 rounded-full blur-3xl pointer-events-none"></div>
-    <div class="absolute right-1/3 -bottom-20 w-80 h-80 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
-
-    <div class="max-w-7xl mx-auto relative z-10">
+  <section id="hero-banner" class="eo-graticule text-white py-7 px-4 sm:px-6 lg:px-8 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
         <div>
-          <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full text-xs font-medium bg-indigo-800/80 text-indigo-200 border border-indigo-700/60 mb-3">
-            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-            Hệ thống hóa toàn bộ 13 bài giảng Chương 1, 2 & 3 • ĐH Bách Khoa - ĐH Đà Nẵng
+          <div class="inline-flex items-center gap-2 font-mono text-[11px] text-teal-300/90 uppercase tracking-wider mb-2">
+            <span>16°04'N 108°13'E</span>
+            <span class="text-slate-500">/</span>
+            <span>ĐH Bách Khoa – ĐH Đà Nẵng • 13 Bài Giảng</span>
           </div>
           <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
-            Cẩm Nang Ôn Thi & Luyện Trắc Nghiệm Viễn Thám Đô Thị
+            Hệ Thống Ôn Tập & Trắc Nghiệm Viễn Thám Đô Thị
           </h2>
-          <p class="text-sm text-indigo-200/90 max-w-2xl mt-2 leading-relaxed">
-            Tích hợp đầy đủ <strong>Chương 1 (Cơ sở & Quỹ đạo) &bull; Chương 2 (Quang, LiDAR, Nhiệt, Vi sóng, SAR) &bull; Chương 3 (Tiền xử lý, Phân loại, Hậu xử lý & Kappa)</strong> kèm 90 câu trắc nghiệm có giải thích chi tiết.
+          <p class="text-xs sm:text-sm text-slate-300 max-w-2xl mt-2 leading-relaxed">
+            Tổng hợp lý thuyết, công thức bức xạ, quỹ đạo, cảm biến (Quang học, LiDAR, Nhiệt, Vi sóng, SAR) và kỹ thuật xử lý ảnh (Tiền xử lý, Phân loại, Ma trận sai số & Kappa).
           </p>
-          <div class="mt-4 flex flex-wrap gap-2 no-print">
-            <button onclick="switchTab('quiz')" class="px-4 py-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs rounded-xl shadow-md shadow-emerald-950/40 transition flex items-center gap-2">
-              <span>🚀 Vào làm bộ 90 câu Trắc Nghiệm ngay</span>
+          <div class="mt-4 flex flex-wrap gap-2.5 no-print">
+            <button onclick="switchTab('quiz')" class="px-4 py-2 bg-teal-600 hover:bg-teal-500 text-white font-bold text-xs rounded-lg border border-teal-400/30 transition flex items-center gap-2">
+              <span>Làm bộ 90 câu trắc nghiệm</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+            <button onclick="switchTab('lab')" class="px-4 py-2 bg-white/5 hover:bg-white/10 text-slate-200 font-semibold text-xs rounded-lg border border-white/15 transition">
+              Mở phòng mô phỏng phổ & SAR
             </button>
           </div>
         </div>
 
-        <div class="flex flex-wrap items-center gap-3">
-          <div class="bg-white/10 backdrop-blur border border-white/15 px-3.5 py-3 rounded-xl text-center min-w-[92px]">
-            <div class="text-2xl font-black text-cyan-400">10</div>
-            <div class="text-[11px] text-indigo-200 uppercase tracking-wider font-semibold">Chuyên đề</div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 shrink-0">
+          <div class="bg-[#132530]/90 border border-slate-700/80 px-3.5 py-2.5 rounded-lg">
+            <div class="font-mono text-xl font-bold text-teal-300 tabular-nums">10</div>
+            <div class="text-[11px] text-slate-400 font-medium">Chuyên đề</div>
           </div>
-          <div class="bg-white/10 backdrop-blur border border-white/15 px-3.5 py-3 rounded-xl text-center min-w-[92px]">
-            <div class="text-2xl font-black text-emerald-400">90</div>
-            <div class="text-[11px] text-indigo-200 uppercase tracking-wider font-semibold">Trắc nghiệm</div>
+          <div class="bg-[#132530]/90 border border-slate-700/80 px-3.5 py-2.5 rounded-lg">
+            <div class="font-mono text-xl font-bold text-emerald-300 tabular-nums">90</div>
+            <div class="text-[11px] text-slate-400 font-medium">Câu trắc nghiệm</div>
           </div>
-          <div class="bg-white/10 backdrop-blur border border-white/15 px-3.5 py-3 rounded-xl text-center min-w-[92px]">
-            <div class="text-2xl font-black text-amber-400">5</div>
-            <div class="text-[11px] text-indigo-200 uppercase tracking-wider font-semibold">Câu tự luận</div>
+          <div class="bg-[#132530]/90 border border-slate-700/80 px-3.5 py-2.5 rounded-lg">
+            <div class="font-mono text-xl font-bold text-amber-300 tabular-nums">05</div>
+            <div class="text-[11px] text-slate-400 font-medium">Đề tự luận</div>
           </div>
-          <div class="bg-white/10 backdrop-blur border border-white/15 px-3.5 py-3 rounded-xl text-center min-w-[92px]">
-            <div class="text-2xl font-black text-fuchsia-400">30</div>
-            <div class="text-[11px] text-indigo-200 uppercase tracking-wider font-semibold">Flashcard</div>
+          <div class="bg-[#132530]/90 border border-slate-700/80 px-3.5 py-2.5 rounded-lg">
+            <div class="font-mono text-xl font-bold text-sky-300 tabular-nums">30</div>
+            <div class="text-[11px] text-slate-400 font-medium">Flashcard</div>
           </div>
         </div>
       </div>
@@ -180,7 +218,7 @@
       </div>
 
       <!-- TOPIC 1 -->
-      <article id="topic1" class="topic-item bg-white border border-slate-200 rounded-2xl shadow-xs overflow-hidden">
+      <article id="topic1" class="topic-item bg-white border border-slate-200 rounded-xl shadow-xs overflow-hidden">
         <div class="bg-gradient-to-r from-blue-50 to-indigo-50/40 p-5 border-b border-slate-200 flex items-center justify-between">
           <div class="flex items-center gap-3">
             <span class="w-8 h-8 rounded-lg bg-blue-600 text-white font-bold text-sm flex items-center justify-center shadow-xs">1</span>
@@ -317,7 +355,7 @@
       </article>
 
       <!-- TOPIC 2 -->
-      <article id="topic2" class="topic-item bg-white border border-slate-200 rounded-2xl shadow-xs overflow-hidden">
+      <article id="topic2" class="topic-item bg-white border border-slate-200 rounded-xl shadow-xs overflow-hidden">
         <div class="bg-gradient-to-r from-emerald-50 to-teal-50/40 p-5 border-b border-slate-200 flex items-center justify-between">
           <div class="flex items-center gap-3">
             <span class="w-8 h-8 rounded-lg bg-emerald-600 text-white font-bold text-sm flex items-center justify-center shadow-xs">2</span>
@@ -377,7 +415,7 @@
       </article>
 
       <!-- TOPIC 3 & 4 -->
-      <article id="topic4" class="topic-item bg-white border border-slate-200 rounded-2xl shadow-xs overflow-hidden">
+      <article id="topic4" class="topic-item bg-white border border-slate-200 rounded-xl shadow-xs overflow-hidden">
         <div class="bg-gradient-to-r from-violet-50 to-purple-50/40 p-5 border-b border-slate-200 flex items-center justify-between">
           <div class="flex items-center gap-3">
             <span class="w-8 h-8 rounded-lg bg-violet-600 text-white font-bold text-sm flex items-center justify-center shadow-xs">3 & 4</span>
@@ -480,7 +518,7 @@
       </article>
 
       <!-- TOPIC 5 & 6 -->
-      <article id="topic5" class="topic-item bg-white border border-slate-200 rounded-2xl shadow-xs overflow-hidden">
+      <article id="topic5" class="topic-item bg-white border border-slate-200 rounded-xl shadow-xs overflow-hidden">
         <div class="bg-gradient-to-r from-rose-50 to-orange-50/40 p-5 border-b border-slate-200 flex items-center justify-between">
           <div class="flex items-center gap-3">
             <span class="w-8 h-8 rounded-lg bg-rose-600 text-white font-bold text-sm flex items-center justify-center shadow-xs">5 & 6</span>
@@ -581,7 +619,7 @@
       </article>
 
       <!-- TOPIC 7 -->
-      <article id="topic7" class="topic-item bg-white border border-slate-200 rounded-2xl shadow-xs overflow-hidden">
+      <article id="topic7" class="topic-item bg-white border border-slate-200 rounded-xl shadow-xs overflow-hidden">
         <div class="bg-gradient-to-r from-cyan-50 to-blue-50/40 p-5 border-b border-slate-200 flex items-center justify-between">
           <div class="flex items-center gap-3">
             <span class="w-8 h-8 rounded-lg bg-cyan-600 text-white font-bold text-sm flex items-center justify-center shadow-xs">7</span>
@@ -748,7 +786,7 @@
       </article>
 
       <!-- TOPIC 7B: CHAPTER 1 & 2 (HISTORY, ORBITS, PASSIVE MICROWAVE, OPTICAL COMPOSITES) -->
-      <article id="topic7b" class="topic-item bg-white border border-sky-200 rounded-2xl shadow-xs overflow-hidden">
+      <article id="topic7b" class="topic-item bg-white border border-sky-200 rounded-xl shadow-xs overflow-hidden">
         <div class="bg-gradient-to-r from-sky-50 to-cyan-50/50 p-5 border-b border-sky-200 flex items-center justify-between flex-wrap gap-2">
           <div class="flex items-center gap-3">
             <span class="w-8 h-8 rounded-lg bg-sky-600 text-white font-bold text-xs flex items-center justify-center shadow-xs">1-2</span>
@@ -849,7 +887,7 @@
       </article>
 
       <!-- TOPIC 8: CHAPTER 3.1 - PREPROCESSING IMAGE DATA -->
-      <article id="topic8" class="topic-item bg-white border border-emerald-200 rounded-2xl shadow-xs overflow-hidden">
+      <article id="topic8" class="topic-item bg-white border border-emerald-200 rounded-xl shadow-xs overflow-hidden">
         <div class="bg-gradient-to-r from-emerald-50 to-teal-50/50 p-5 border-b border-emerald-200 flex items-center justify-between flex-wrap gap-2">
           <div class="flex items-center gap-3">
             <span class="w-8 h-8 rounded-lg bg-emerald-600 text-white font-bold text-sm flex items-center justify-center shadow-xs">8</span>
@@ -920,7 +958,7 @@
       </article>
 
       <!-- TOPIC 9: CHAPTER 3.2 - IMAGE PROCESSING (CLASSIFICATION) -->
-      <article id="topic9" class="topic-item bg-white border border-emerald-200 rounded-2xl shadow-xs overflow-hidden">
+      <article id="topic9" class="topic-item bg-white border border-emerald-200 rounded-xl shadow-xs overflow-hidden">
         <div class="bg-gradient-to-r from-emerald-50 to-teal-50/50 p-5 border-b border-emerald-200 flex items-center justify-between flex-wrap gap-2">
           <div class="flex items-center gap-3">
             <span class="w-8 h-8 rounded-lg bg-emerald-600 text-white font-bold text-sm flex items-center justify-center shadow-xs">9</span>
@@ -986,7 +1024,7 @@
       </article>
 
       <!-- TOPIC 10: CHAPTER 3.3 - POSTPROCESSING IMAGE DATA -->
-      <article id="topic10" class="topic-item bg-white border border-emerald-200 rounded-2xl shadow-xs overflow-hidden">
+      <article id="topic10" class="topic-item bg-white border border-emerald-200 rounded-xl shadow-xs overflow-hidden">
         <div class="bg-gradient-to-r from-emerald-50 to-teal-50/50 p-5 border-b border-emerald-200 flex items-center justify-between flex-wrap gap-2">
           <div class="flex items-center gap-3">
             <span class="w-8 h-8 rounded-lg bg-emerald-600 text-white font-bold text-sm flex items-center justify-center shadow-xs">10</span>
@@ -1032,7 +1070,7 @@
     <div id="section-exam" class="tab-content hidden space-y-6">
       
       <!-- Exam intro banner -->
-      <div class="p-5 bg-gradient-to-r from-amber-500 to-orange-600 text-white rounded-2xl shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div class="p-5 bg-gradient-to-r from-amber-500 to-orange-600 text-white rounded-xl shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
           <div class="text-xs font-bold uppercase tracking-wider text-amber-200">Kỳ Thi Học Phần Tự Luận</div>
           <h3 class="text-lg font-bold">Luyện Tập Đề Thi Tự Luận Viễn Thám Đô Thị (Thời gian: 60 - 90 phút)</h3>
@@ -1044,7 +1082,7 @@
       </div>
 
       <!-- EXAM 1 -->
-      <div class="bg-white border border-slate-200 rounded-2xl shadow-xs overflow-hidden">
+      <div class="bg-white border border-slate-200 rounded-xl shadow-xs overflow-hidden">
         <div class="bg-slate-50 p-4 border-b border-slate-200 flex items-center justify-between">
           <div class="font-bold text-slate-900 text-sm flex items-center gap-2">
             <span class="px-2 py-0.5 bg-indigo-600 text-white rounded text-xs">ĐỀ SỐ 1</span>
@@ -1220,7 +1258,7 @@
       </div>
 
       <!-- EXAM TIPS BOX -->
-      <div class="p-5 bg-indigo-50 border border-indigo-200 rounded-2xl">
+      <div class="p-5 bg-indigo-50 border border-indigo-200 rounded-xl">
         <h4 class="font-bold text-indigo-900 text-sm mb-2 flex items-center gap-2">
           <span>💡</span> 5 Chiến Lược Trình Bày Bài Thi Tự Luận Giúp Giành Điểm Tuyệt Đối
         </h4>
@@ -1273,7 +1311,7 @@
     <div id="section-lab" class="tab-content hidden space-y-8">
       
       <!-- TOOL 1: SPECTRAL CURVE & INDEX CALCULATOR -->
-      <div class="bg-white border border-slate-200 rounded-2xl shadow-xs p-6 space-y-6">
+      <div class="bg-white border border-slate-200 rounded-xl shadow-xs p-6 space-y-6">
         <div class="flex items-center justify-between border-b border-slate-200 pb-4">
           <div>
             <h3 class="font-bold text-slate-900 text-base flex items-center gap-2">
@@ -1322,7 +1360,7 @@
                 <span>NIR - Cận hồng ngoại (0.86 &mu;m):</span>
                 <span id="val-nir" class="font-mono text-indigo-600">55%</span>
               </div>
-              <input type="range" id="slider-nir" min="0" max="100" value="55" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-indigo-600" oninput="updateIndices()">
+              <input type="range" id="slider-nir" min="0" max="100" value="55" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-teal-700" oninput="updateIndices()">
             </div>
 
             <div>
@@ -1371,7 +1409,7 @@
       </div>
 
       <!-- TOOL 2: SAR DISTORTIONS VISUALIZER -->
-      <div class="bg-white border border-slate-200 rounded-2xl shadow-xs p-6 space-y-4">
+      <div class="bg-white border border-slate-200 rounded-xl shadow-xs p-6 space-y-4">
         <div>
           <h3 class="font-bold text-slate-900 text-base flex items-center gap-2">
             <span class="p-1 bg-amber-100 text-amber-800 rounded text-xs">📐 Công cụ 2</span>
@@ -1406,7 +1444,7 @@
       </div>
 
       <!-- TOOL 3: EM WAVE CONVERTER (Wavelength, Frequency, Wien) -->
-      <div class="bg-white border border-slate-200 rounded-2xl shadow-xs p-6 space-y-4">
+      <div class="bg-white border border-slate-200 rounded-xl shadow-xs p-6 space-y-4">
         <div>
           <h3 class="font-bold text-slate-900 text-base flex items-center gap-2">
             <span class="p-1 bg-blue-100 text-blue-700 rounded text-xs">⚡ Công cụ 3</span>
@@ -1445,11 +1483,11 @@
 
       <!-- SETUP PANEL -->
       <div id="quiz-setup" class="space-y-6">
-        <div class="p-5 bg-gradient-to-r from-indigo-600 via-blue-600 to-cyan-600 text-white rounded-2xl shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div class="p-5 eo-graticule text-white rounded-xl border border-slate-800 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-cyan-200">Ngân hàng câu hỏi chuẩn 13 bài giảng</div>
+            <div class="font-mono text-[11px] uppercase tracking-wider text-teal-300">Ngân hàng câu hỏi chuẩn 13 bài giảng • RSWRE 1.1 – 3.3</div>
             <h3 class="text-lg sm:text-xl font-extrabold mt-0.5">Phòng Luyện Trắc Nghiệm Viễn Thám (90 Câu • Chương 1, 2 & 3)</h3>
-            <p class="text-xs text-indigo-100 mt-1">Chọn chế độ Ôn tập (chấm ngay + giải thích) hoặc Thi thử bấm giờ (phân tích điểm theo từng chương & lưu câu sai).</p>
+            <p class="text-xs text-slate-300 mt-1">Chọn chế độ Ôn tập (chấm ngay kèm giải thích) hoặc Thi thử bấm giờ (thống kê điểm theo từng chương & lưu câu làm sai).</p>
           </div>
           <div id="quiz-saved-stats" class="flex items-center gap-2 shrink-0 text-xs">
             <!-- Populated by JS -->
@@ -1458,36 +1496,36 @@
 
         <div class="grid lg:grid-cols-12 gap-6">
           <!-- Left: Scope & Mode -->
-          <div class="lg:col-span-8 bg-white border border-slate-200 rounded-2xl p-6 shadow-xs space-y-6">
+          <div class="lg:col-span-8 bg-white border border-slate-200 rounded-xl p-6 shadow-xs space-y-6">
             <div>
               <h4 class="text-sm font-bold text-slate-900 mb-3 flex items-center gap-2">
-                <span class="w-6 h-6 rounded-md bg-indigo-100 text-indigo-700 text-xs font-black flex items-center justify-center">1</span>
+                <span class="w-6 h-6 rounded-md bg-teal-50 border border-teal-200 text-teal-800 font-mono text-xs font-bold flex items-center justify-center">1</span>
                 Chọn phạm vi kiến thức
               </h4>
               <div class="grid sm:grid-cols-2 gap-2.5" id="quiz-scope-group">
-                <label class="quiz-radio-card flex items-start gap-3 p-3.5 rounded-xl border-2 border-indigo-600 bg-indigo-50/50 cursor-pointer transition">
-                  <input type="radio" name="quizScope" value="all" checked class="mt-0.5 accent-indigo-600" onchange="updateQuizScopeUI()">
+                <label class="quiz-radio-card flex items-start gap-3 p-3.5 rounded-xl border-2 border-teal-700 bg-teal-50/40 cursor-pointer transition">
+                  <input type="radio" name="quizScope" value="all" checked class="mt-0.5 accent-teal-700" onchange="updateQuizScopeUI()">
                   <div>
                     <div class="text-xs font-bold text-slate-900">Tất cả 3 Chương (Tổng hợp)</div>
                     <div class="text-[11px] text-slate-500">90 câu phủ đều 13 bài giảng PDF</div>
                   </div>
                 </label>
                 <label class="quiz-radio-card flex items-start gap-3 p-3.5 rounded-xl border-2 border-slate-200 hover:border-indigo-300 cursor-pointer transition">
-                  <input type="radio" name="quizScope" value="1" class="mt-0.5 accent-indigo-600" onchange="updateQuizScopeUI()">
+                  <input type="radio" name="quizScope" value="1" class="mt-0.5 accent-teal-700" onchange="updateQuizScopeUI()">
                   <div>
                     <div class="text-xs font-bold text-slate-900">Chương 1: Cơ sở & Quỹ đạo</div>
                     <div class="text-[11px] text-slate-500">30 câu (Bài 1.1 – 1.5)</div>
                   </div>
                 </label>
                 <label class="quiz-radio-card flex items-start gap-3 p-3.5 rounded-xl border-2 border-slate-200 hover:border-indigo-300 cursor-pointer transition">
-                  <input type="radio" name="quizScope" value="2" class="mt-0.5 accent-indigo-600" onchange="updateQuizScopeUI()">
+                  <input type="radio" name="quizScope" value="2" class="mt-0.5 accent-teal-700" onchange="updateQuizScopeUI()">
                   <div>
                     <div class="text-xs font-bold text-slate-900">Chương 2: Nguồn dữ liệu RS</div>
                     <div class="text-[11px] text-slate-500">35 câu (Quang, LiDAR, Nhiệt, MW, SAR)</div>
                   </div>
                 </label>
                 <label class="quiz-radio-card flex items-start gap-3 p-3.5 rounded-xl border-2 border-slate-200 hover:border-indigo-300 cursor-pointer transition">
-                  <input type="radio" name="quizScope" value="3" class="mt-0.5 accent-indigo-600" onchange="updateQuizScopeUI()">
+                  <input type="radio" name="quizScope" value="3" class="mt-0.5 accent-teal-700" onchange="updateQuizScopeUI()">
                   <div>
                     <div class="text-xs font-bold text-slate-900">Chương 3: Xử lý & Phân tích</div>
                     <div class="text-[11px] text-slate-500">25 câu (Tiền xử lý, Phân loại, Kappa)</div>
@@ -1497,7 +1535,7 @@
                   <input type="radio" name="quizScope" value="wrong" class="mt-0.5 accent-rose-600" onchange="updateQuizScopeUI()">
                   <div class="flex-1 flex items-center justify-between">
                     <div>
-                      <div class="text-xs font-bold text-rose-700">🔥 Chỉ ôn lại các câu từng làm sai</div>
+                      <div class="text-xs font-bold text-rose-700">Chỉ ôn lại các câu từng làm sai</div>
                       <div class="text-[11px] text-slate-500">Tự động lấy từ danh sách câu sai đã lưu trong trình duyệt</div>
                     </div>
                     <span id="wrong-pool-badge" class="px-2.5 py-1 rounded-full bg-rose-100 text-rose-700 text-[11px] font-bold">0 câu</span>
@@ -1508,21 +1546,21 @@
 
             <div>
               <h4 class="text-sm font-bold text-slate-900 mb-3 flex items-center gap-2">
-                <span class="w-6 h-6 rounded-md bg-indigo-100 text-indigo-700 text-xs font-black flex items-center justify-center">2</span>
+                <span class="w-6 h-6 rounded-md bg-teal-50 border border-teal-200 text-teal-800 font-mono text-xs font-bold flex items-center justify-center">2</span>
                 Chọn chế độ làm bài
               </h4>
               <div class="grid sm:grid-cols-2 gap-3">
                 <label class="quiz-mode-card flex items-start gap-3 p-4 rounded-xl border-2 border-emerald-600 bg-emerald-50/50 cursor-pointer transition">
                   <input type="radio" name="quizMode" value="practice" checked class="mt-0.5 accent-emerald-600" onchange="updateQuizModeUI()">
                   <div>
-                    <div class="text-xs font-bold text-emerald-900">🎯 Chế độ Ôn tập (Practice)</div>
+                    <div class="text-xs font-bold text-emerald-900">Chế độ Ôn tập (Practice)</div>
                     <div class="text-[11px] text-slate-600 mt-0.5">Chọn đáp án là chấm ngay (xanh/đỏ) và hiện giải thích chi tiết + nguồn slide tức thì.</div>
                   </div>
                 </label>
                 <label class="quiz-mode-card flex items-start gap-3 p-4 rounded-xl border-2 border-slate-200 hover:border-amber-400 cursor-pointer transition">
                   <input type="radio" name="quizMode" value="exam" class="mt-0.5 accent-amber-600" onchange="updateQuizModeUI()">
                   <div>
-                    <div class="text-xs font-bold text-amber-900">⏱️ Chế độ Thi thử (Exam)</div>
+                    <div class="text-xs font-bold text-amber-900">Chế độ Thi thử (Exam)</div>
                     <div class="text-[11px] text-slate-600 mt-0.5">Đếm ngược thời gian, không lộ đáp án trước. Nộp bài xem điểm thang 10 & biểu đồ theo chương.</div>
                   </div>
                 </label>
@@ -1531,17 +1569,17 @@
           </div>
 
           <!-- Right: Count, Options & Start -->
-          <div class="lg:col-span-4 bg-white border border-slate-200 rounded-2xl p-6 shadow-xs flex flex-col justify-between space-y-5">
+          <div class="lg:col-span-4 bg-white border border-slate-200 rounded-xl p-6 shadow-xs flex flex-col justify-between space-y-5">
             <div class="space-y-4">
               <h4 class="text-sm font-bold text-slate-900 flex items-center gap-2">
-                <span class="w-6 h-6 rounded-md bg-indigo-100 text-indigo-700 text-xs font-black flex items-center justify-center">3</span>
+                <span class="w-6 h-6 rounded-md bg-teal-50 border border-teal-200 text-teal-800 font-mono text-xs font-bold flex items-center justify-center">3</span>
                 Tùy chỉnh đề thi
               </h4>
               <div>
                 <label class="block text-xs font-semibold text-slate-600 mb-2">Số lượng câu hỏi:</label>
                 <div class="grid grid-cols-4 gap-2" id="quiz-count-group">
                   <button type="button" onclick="selectQuizCount(15)" data-count="15" class="quiz-count-btn py-2 text-xs font-bold rounded-lg border border-slate-200 text-slate-700 hover:border-indigo-400 transition">15</button>
-                  <button type="button" onclick="selectQuizCount(30)" data-count="30" class="quiz-count-btn py-2 text-xs font-bold rounded-lg border-2 border-indigo-600 bg-indigo-50 text-indigo-700 transition">30</button>
+                  <button type="button" onclick="selectQuizCount(30)" data-count="30" class="quiz-count-btn py-2 text-xs font-bold rounded-lg border-2 border-teal-700 bg-teal-50 text-teal-800 transition">30</button>
                   <button type="button" onclick="selectQuizCount(50)" data-count="50" class="quiz-count-btn py-2 text-xs font-bold rounded-lg border border-slate-200 text-slate-700 hover:border-indigo-400 transition">50</button>
                   <button type="button" onclick="selectQuizCount(999)" data-count="999" class="quiz-count-btn py-2 text-xs font-bold rounded-lg border border-slate-200 text-slate-700 hover:border-indigo-400 transition">Tất cả</button>
                 </div>
@@ -1549,17 +1587,17 @@
 
               <div class="space-y-2.5 pt-2 border-t border-slate-100">
                 <label class="flex items-center gap-2.5 text-xs text-slate-700 cursor-pointer">
-                  <input type="checkbox" id="opt-shuffle-q" checked class="accent-indigo-600 w-4 h-4 rounded">
+                  <input type="checkbox" id="opt-shuffle-q" checked class="accent-teal-700 w-4 h-4 rounded">
                   <span>Xáo trộn thứ tự câu hỏi</span>
                 </label>
                 <label class="flex items-center gap-2.5 text-xs text-slate-700 cursor-pointer">
-                  <input type="checkbox" id="opt-shuffle-a" checked class="accent-indigo-600 w-4 h-4 rounded">
+                  <input type="checkbox" id="opt-shuffle-a" checked class="accent-teal-700 w-4 h-4 rounded">
                   <span>Xáo trộn thứ tự đáp án A, B, C, D</span>
                 </label>
               </div>
 
               <div class="p-3 bg-slate-50 rounded-xl border border-slate-200 text-[11px] text-slate-600 space-y-1">
-                <div class="font-bold text-slate-800">⌨️ Phím tắt khi làm bài:</div>
+                <div class="font-bold text-slate-800">Phím tắt thao tác nhanh:</div>
                 <div>• Phím <kbd class="px-1.5 py-0.5 bg-white border rounded font-mono">1</kbd>–<kbd class="px-1.5 py-0.5 bg-white border rounded font-mono">4</kbd>: Chọn đáp án A–D</div>
                 <div>• Phím <kbd class="px-1.5 py-0.5 bg-white border rounded font-mono">&larr;</kbd> / <kbd class="px-1.5 py-0.5 bg-white border rounded font-mono">&rarr;</kbd>: Chuyển câu trước / sau</div>
                 <div>• Phím <kbd class="px-1.5 py-0.5 bg-white border rounded font-mono">F</kbd>: Gắn cờ xem lại 🚩</div>
@@ -1567,8 +1605,8 @@
             </div>
 
             <div class="space-y-2">
-              <button onclick="startQuiz()" class="w-full py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm rounded-xl shadow-md shadow-indigo-200 transition flex items-center justify-center gap-2">
-                <span>🚀 Bắt đầu làm bài</span>
+              <button onclick="startQuiz()" class="w-full py-3 bg-teal-800 hover:bg-teal-900 text-white font-bold text-sm rounded-lg transition flex items-center justify-center gap-2">
+                <span>Bắt đầu làm bài &rarr;</span>
               </button>
               <button onclick="clearQuizHistory()" class="w-full py-1.5 text-[11px] font-semibold text-slate-400 hover:text-rose-600 transition">
                 Xóa lịch sử câu sai đã lưu
@@ -1581,7 +1619,7 @@
       <!-- ACTIVE QUIZ RUNNER -->
       <div id="quiz-runner" class="hidden space-y-5">
         <!-- Runner Top Bar -->
-        <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-xs flex flex-wrap items-center justify-between gap-3">
+        <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-xs flex flex-wrap items-center justify-between gap-3">
           <div class="flex items-center gap-3">
             <button onclick="confirmExitQuiz()" class="px-3 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-100 rounded-lg border border-slate-200 transition">
               &larr; Cấu hình
@@ -1592,7 +1630,7 @@
                 <span id="runner-progress-text" class="text-xs font-bold text-slate-800">Câu 1 / 30</span>
               </div>
               <div class="w-40 sm:w-56 h-1.5 bg-slate-100 rounded-full overflow-hidden mt-1.5">
-                <div id="runner-progress-bar" class="h-full bg-indigo-600 transition-all duration-300" style="width: 0%"></div>
+                <div id="runner-progress-bar" class="h-full bg-teal-700 transition-all duration-300" style="width: 0%"></div>
               </div>
             </div>
           </div>
@@ -1606,7 +1644,7 @@
             <div id="runner-timer" class="hidden px-3 py-1.5 rounded-lg bg-amber-50 border border-amber-200 text-amber-800 font-mono text-xs font-bold">
               ⏱ 20:00
             </div>
-            <button onclick="submitQuiz()" class="px-4 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold rounded-lg shadow-xs transition">
+            <button onclick="submitQuiz()" class="px-4 py-1.5 bg-teal-800 hover:bg-teal-900 text-white text-xs font-bold rounded-lg transition">
               Nộp bài & Chấm điểm
             </button>
           </div>
@@ -1615,7 +1653,7 @@
         <!-- Main 2-column quiz workspace -->
         <div class="grid lg:grid-cols-12 gap-6 items-start">
           <!-- Question Card -->
-          <div class="lg:col-span-8 bg-white border border-slate-200 rounded-2xl p-6 shadow-xs space-y-5">
+          <div class="lg:col-span-8 bg-white border border-slate-200 rounded-xl p-6 shadow-xs space-y-5">
             <div class="flex items-center justify-between gap-2 flex-wrap">
               <div class="flex items-center gap-2">
                 <span id="q-chapter-badge" class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">Chương 1</span>
@@ -1652,10 +1690,10 @@
           </div>
 
           <!-- Question Navigator Sidebar -->
-          <div class="lg:col-span-4 bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-4">
+          <div class="lg:col-span-4 bg-white border border-slate-200 rounded-xl p-5 shadow-xs space-y-4">
             <div class="flex items-center justify-between">
               <h4 class="text-xs font-bold uppercase tracking-wider text-slate-700">Bảng điều hướng câu hỏi</h4>
-              <span id="nav-answered-count" class="text-xs font-bold text-indigo-600">0/30 đã làm</span>
+              <span id="nav-answered-count" class="font-mono text-xs font-bold text-teal-800">0/30 đã làm</span>
             </div>
             <div id="quiz-navigator-grid" class="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-6 gap-1.5 max-h-80 overflow-y-auto pr-1">
               <!-- Numbered buttons rendered by JS -->
@@ -1672,12 +1710,12 @@
 
       <!-- RESULT & REVIEW DASHBOARD -->
       <div id="quiz-result" class="hidden space-y-6">
-        <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-xs">
+        <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-xs">
           <div class="flex flex-col md:flex-row items-center justify-between gap-6">
             <div class="flex items-center gap-5">
-              <div class="w-24 h-24 rounded-2xl bg-gradient-to-br from-indigo-600 to-cyan-600 text-white flex flex-col items-center justify-center shadow-md shrink-0">
+              <div class="w-24 h-24 rounded-xl bg-gradient-to-br bg-[#0E1B24] border border-teal-600/50 text-white flex flex-col items-center justify-center shrink-0">
                 <span id="res-score-10" class="text-3xl font-black leading-none">0.0</span>
-                <span class="text-[10px] uppercase tracking-wider font-semibold text-indigo-100 mt-1">Thang 10</span>
+                <span class="text-[10px] uppercase tracking-wider font-semibold text-teal-300 mt-1">Thang 10</span>
               </div>
               <div>
                 <div id="res-rank-badge" class="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 mb-1.5">Xuất sắc!</div>
@@ -1688,10 +1726,10 @@
 
             <div class="flex flex-wrap gap-2">
               <button id="btn-retry-wrong" onclick="retryWrongQuestions()" class="px-4 py-2.5 bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold rounded-xl shadow-xs transition">
-                🔁 Làm lại các câu sai
+                Làm lại các câu sai
               </button>
               <button onclick="resetToSetup()" class="px-4 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold rounded-xl shadow-xs transition">
-                🆕 Tạo đề mới
+                Tạo đề mới
               </button>
             </div>
           </div>
@@ -1706,9 +1744,9 @@
         </div>
 
         <!-- Detailed Review List -->
-        <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-xs space-y-4">
+        <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-xs space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-3">
-            <h4 class="text-sm font-bold text-slate-900">🔍 Xem lại chi tiết đáp án & giải thích</h4>
+            <h4 class="text-sm font-bold text-slate-900">Xem lại chi tiết đáp án & giải thích</h4>
             <div class="flex items-center gap-1.5 text-xs">
               <button onclick="renderReviewList('all')" id="revFilter-all" class="px-3 py-1 rounded-lg font-bold bg-indigo-600 text-white">Tất cả</button>
               <button onclick="renderReviewList('wrong')" id="revFilter-wrong" class="px-3 py-1 rounded-lg font-semibold bg-slate-100 text-slate-700 hover:bg-rose-50">Chỉ câu sai</button>
@@ -1901,16 +1939,16 @@
     function switchTab(tabId) {
       document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
       document.querySelectorAll('[id^="tabBtn-"]').forEach(btn => {
-        btn.classList.remove('bg-indigo-600', 'text-white', 'shadow-sm', 'shadow-indigo-200');
-        btn.classList.add('text-slate-600', 'hover:bg-slate-100');
+        btn.classList.remove('bg-teal-800', 'text-white');
+        btn.classList.add('text-slate-600', 'hover:bg-[#EAE7DC]');
       });
 
       const target = document.getElementById('section-' + tabId);
       const activeBtn = document.getElementById('tabBtn-' + tabId);
       if (target) target.classList.remove('hidden');
       if (activeBtn) {
-        activeBtn.classList.add('bg-indigo-600', 'text-white', 'shadow-sm', 'shadow-indigo-200');
-        activeBtn.classList.remove('text-slate-600', 'hover:bg-slate-100');
+        activeBtn.classList.add('bg-teal-800', 'text-white');
+        activeBtn.classList.remove('text-slate-600', 'hover:bg-[#EAE7DC]');
       }
 
       const hero = document.getElementById('hero-banner');
@@ -3455,10 +3493,10 @@
       document.querySelectorAll('.quiz-radio-card').forEach(card => {
         const inp = card.querySelector('input');
         if (inp && inp.checked) {
-          card.classList.add('border-indigo-600', 'bg-indigo-50/50');
+          card.classList.add('border-teal-700', 'bg-teal-50/40');
           card.classList.remove('border-slate-200');
         } else {
-          card.classList.remove('border-indigo-600', 'bg-indigo-50/50');
+          card.classList.remove('border-teal-700', 'bg-teal-50/40');
           card.classList.add('border-slate-200');
         }
       });
@@ -3484,7 +3522,7 @@
       document.querySelectorAll('.quiz-count-btn').forEach(btn => {
         const val = parseInt(btn.getAttribute('data-count'), 10);
         if (val === n) {
-          btn.className = 'quiz-count-btn py-2 text-xs font-bold rounded-lg border-2 border-indigo-600 bg-indigo-50 text-indigo-700 transition';
+          btn.className = 'quiz-count-btn py-2 text-xs font-bold rounded-lg border-2 border-teal-700 bg-teal-50 text-teal-800 transition';
         } else {
           btn.className = 'quiz-count-btn py-2 text-xs font-bold rounded-lg border border-slate-200 text-slate-700 hover:border-indigo-400 transition';
         }
@@ -3740,10 +3778,10 @@
               ? 'bg-emerald-500 text-white border-emerald-600'
               : 'bg-rose-500 text-white border-rose-600';
           } else {
-            cls = 'bg-indigo-600 text-white border-indigo-700';
+            cls = 'bg-teal-800 text-white border-teal-900';
           }
         }
-        if (isCurrent) cls += ' ring-2 ring-offset-1 ring-indigo-600';
+        if (isCurrent) cls += ' ring-2 ring-offset-1 ring-teal-700';
 
         btn.className = `relative h-8 rounded-lg text-[11px] font-bold border transition ${cls}`;
         btn.textContent = i + 1;
@@ -3881,7 +3919,7 @@
         const b = document.getElementById('revFilter-' + f);
         if (!b) return;
         b.className = f === filter
-          ? 'px-3 py-1 rounded-lg font-bold bg-indigo-600 text-white'
+          ? 'px-3 py-1 rounded-lg font-bold bg-teal-800 text-white'
           : 'px-3 py-1 rounded-lg font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200';
       });
 
