@@ -129,9 +129,9 @@
             class="px-3 py-1.5 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 text-slate-600 hover:bg-[#EAE7DC]">
             <span>Flashcard (30)</span>
           </button>
-          <button onclick="switchTab('lab')" id="tabBtn-lab" 
+          <button onclick="switchTab('pdfs')" id="tabBtn-pdfs" 
             class="px-3 py-1.5 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 text-slate-600 hover:bg-[#EAE7DC]">
-            <span>Mô phỏng</span>
+            <span>Bài giảng PDF</span>
           </button>
           <button onclick="window.print()" title="In tài liệu học tập"
             class="p-1.5 text-slate-500 hover:text-slate-900 hover:bg-[#EAE7DC] rounded-lg transition ml-1">
@@ -165,8 +165,8 @@
               <span>Làm bộ 90 câu trắc nghiệm</span>
               <span aria-hidden="true">&rarr;</span>
             </button>
-            <button onclick="switchTab('lab')" class="px-4 py-2 bg-white/5 hover:bg-white/10 text-slate-200 font-semibold text-xs rounded-lg border border-white/15 transition">
-              Mở phòng mô phỏng phổ & SAR
+            <button onclick="switchTab('pdfs')" class="px-4 py-2 bg-white/5 hover:bg-white/10 text-slate-200 font-semibold text-xs rounded-lg border border-white/15 transition">
+              Xem 13 bài giảng PDF
             </button>
           </div>
         </div>
@@ -181,7 +181,7 @@
             <div class="text-[11px] text-slate-400 font-medium">Câu trắc nghiệm</div>
           </div>
           <div class="bg-[#132530]/90 border border-slate-700/80 px-3.5 py-2.5 rounded-lg">
-            <div class="font-mono text-xl font-bold text-amber-300 tabular-nums">05</div>
+            <div class="font-mono text-xl font-bold text-amber-300 tabular-nums">50</div>
             <div class="text-[11px] text-slate-400 font-medium">Đề tự luận</div>
           </div>
           <div class="bg-[#132530]/90 border border-slate-700/80 px-3.5 py-2.5 rounded-lg">
@@ -1065,223 +1065,38 @@
     </div>
 
     <!-- ============================================================== -->
-    <!-- TAB 2: MÔ PHỎNG ĐỀ THI TỰ LUẬN                                -->
+    <!-- TAB 2: NGÂN HÀNG 50 CÂU HỎI TỰ LUẬN & DÀN BÀI                  -->
     <!-- ============================================================== -->
     <div id="section-exam" class="tab-content hidden space-y-6">
-      
-      <!-- Exam intro banner -->
-      <div class="p-5 bg-gradient-to-r from-amber-500 to-orange-600 text-white rounded-xl shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div class="p-5 eo-graticule text-white rounded-xl border border-slate-800 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
         <div>
-          <div class="text-xs font-bold uppercase tracking-wider text-amber-200">Kỳ Thi Học Phần Tự Luận</div>
-          <h3 class="text-lg font-bold">Luyện Tập Đề Thi Tự Luận Viễn Thám Đô Thị (Thời gian: 60 - 90 phút)</h3>
-          <p class="text-xs text-amber-100 mt-1">Đề thi bao gồm câu hỏi lý thuyết cơ bản, bảng so sánh bản chất và bài toán phân tích tình huống thực tiễn.</p>
+          <div class="font-mono text-[11px] uppercase tracking-wider text-teal-300">Ngân hàng câu hỏi tự luận • Chương 1, 2 & 3</div>
+          <h3 class="text-lg font-extrabold mt-0.5">50 Câu Ôn Tập Tự Luận Trọng Tâm & Dàn Bài Gợi Ý</h3>
+          <p class="text-xs text-slate-300 mt-1">Lọc theo từng chương hoặc tìm kiếm từ khóa để ôn tập cấu trúc trả lời ngắn gọn, đúng trọng tâm bài giảng.</p>
         </div>
-        <div class="flex items-center gap-2">
-          <span class="px-3 py-1.5 bg-black/20 rounded-lg text-xs font-mono font-bold">Thang điểm 10</span>
-        </div>
-      </div>
-
-      <!-- EXAM 1 -->
-      <div class="bg-white border border-slate-200 rounded-xl shadow-xs overflow-hidden">
-        <div class="bg-slate-50 p-4 border-b border-slate-200 flex items-center justify-between">
-          <div class="font-bold text-slate-900 text-sm flex items-center gap-2">
-            <span class="px-2 py-0.5 bg-indigo-600 text-white rounded text-xs">ĐỀ SỐ 1</span>
-            <span>Đề Thi Tự Luận Tổng Hợp - Trọng Tâm Chương 1 & Chương 2</span>
-          </div>
-          <span class="text-xs text-slate-500 font-medium">3 Câu lớn • 10.0 Điểm</span>
-        </div>
-
-        <div class="p-6 space-y-6">
-          <!-- Question 1 -->
-          <div class="p-4 bg-slate-50 rounded-xl border border-slate-200">
-            <div class="flex items-start justify-between gap-4">
-              <div>
-                <span class="font-bold text-indigo-700 text-sm">Câu 1 (Chuẩn Đề Cương Ôn Tập Bảng):</span>
-                <p class="text-slate-800 text-xs sm:text-sm font-semibold mt-1 leading-relaxed">
-                  <strong>a. Nguồn năng lượng là gì ?</strong><br>
-                  - Bị động: Năng lượng Mặt Trời (NL MT) như thế nào?<br>
-                  - Chủ động: Cảm biến nó như thế nào?<br>
-                  <strong>b. Tương tác với tầng khí quyển:</strong><br>
-                  - Tán xạ, Phản xạ, Khúc xạ.<br>
-                  - Phản xạ và tán xạ khác nhau chỗ nào?<br>
-                  - Các biến dạng hình học Radar SAR: Foreshortening, Layover, Shadow.
-                </p>
-              </div>
-              <button onclick="toggleAnswer('ans-1')" class="px-3 py-1 bg-white border border-indigo-200 text-indigo-600 hover:bg-indigo-50 text-xs font-bold rounded-lg transition shrink-0 shadow-xs">
-                Xem Bài Làm Tự Luận
-              </button>
-            </div>
-
-            <!-- Answer Dropdown -->
-            <div id="ans-1" class="hidden mt-4 pt-4 border-t border-slate-200 text-xs text-slate-700 space-y-3 leading-relaxed">
-              <div class="p-3 bg-emerald-50 text-emerald-950 rounded-lg font-medium border border-emerald-200">
-                🎯 <strong>BÀI LÀM TỰ LUẬN TRỰC TIẾP (VIẾT VÀO BÀI THI):</strong>
-              </div>
-
-              <div class="p-3 bg-white rounded-lg border border-slate-200">
-                <div class="font-bold text-indigo-700 mb-1">a. Nguồn năng lượng trong viễn thám:</div>
-                <p>• <strong>Khái niệm:</strong> Trong viễn thám, nguồn năng lượng là bức xạ điện từ (EMR) đóng vai trò là phương tiện truyền tải thông tin từ đối tượng trên mặt đất đến bộ cảm biến.</p>
-                <p class="mt-1.5">• <strong>Bị động - NL MT như thế nào:</strong> Cảm biến <em>không tự phát năng lượng</em> mà thu nhận bức xạ tự nhiên có sẵn. Năng lượng Mặt Trời (dải quang học: Khả kiến, Cận hồng ngoại, SWIR 0.4 - 3.0 µm) chiếu qua khí quyển xuống bề mặt Trái Đất, các vật thể hấp thụ một phần và phản xạ một phần năng lượng này về cảm biến. Ngoài ra ban đêm, vật thể có nhiệt độ &gt; 0 K tự phát bức xạ nhiệt (TIR 8 - 14 µm) để cảm biến nhiệt ghi nhận. <em>Đặc điểm:</em> Phụ thuộc điều kiện chiếu sáng tự nhiên (chỉ chụp quang học ban ngày), bị mây mù và mưa cản trở hoàn toàn.</p>
-                <p class="mt-1.5">• <strong>Chủ động - Cảm biến nó như thế nào:</strong> Cảm biến <em>tự trang bị máy phát năng lượng nhân tạo</em> (máy phát vi sóng radar hoặc xung photon laser). Cảm biến chủ động phát chùm xung sóng/laser chiếu xuống bề mặt đối tượng &rarr; thu nhận tín hiệu phản hồi/tán xạ ngược (backscatter) cùng thời gian truyền sóng để tính khoảng cách/độ cao và pha dao động. <em>Đặc điểm:</em> Hoạt động độc lập <strong>24/7 (cả ngày lẫn đêm)</strong>, sóng vi sóng có khả năng <strong>xuyên qua mây mù, sương mù, mưa nhỏ</strong> (Ví dụ: Sentinel-1 SAR, ICESat-2 LiDAR, Jason-3 Altimeter).</p>
-              </div>
-
-              <div class="p-3 bg-white rounded-lg border border-slate-200">
-                <div class="font-bold text-indigo-700 mb-1">b. Tương tác với tầng khí quyển:</div>
-                <p>• <strong>Tán xạ (Scattering):</strong> Bức xạ điện từ va chạm với các hạt, phân tử lơ lửng trong khí quyển làm năng lượng bị phân tán, đổi hướng truyền hỗn loạn ra mọi hướng trong không gian 3 chiều (làm mờ ảnh, giảm tương phản).</p>
-                <p class="mt-1">• <strong>Phản xạ (Reflection):</strong> Xảy ra tại bề mặt phân cách giữa hai môi trường (mặt đất, mặt nước, mái nhà), năng lượng bị dội ngược lại theo quy luật góc tới bằng góc phản xạ hoặc khuếch tán bề mặt.</p>
-                <p class="mt-1">• <strong>Khúc xạ (Refraction):</strong> Hiện tượng tia bức xạ bị bẻ cong hướng truyền khi đi qua các tầng khí quyển có mật độ và chiết suất khác nhau (theo định luật Snell n₁ sin θ₁ = n₂ sin θ₂).</p>
-                
-                <div class="mt-2.5 p-2.5 bg-slate-50 border border-slate-200 rounded">
-                  <div class="font-bold text-slate-900 mb-1">Phản xạ và tán xạ khác nhau chỗ nào? (Kẻ bảng đối chiếu):</div>
-                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-[11px]">
-                    <div class="bg-white p-2 rounded border border-slate-200">
-                      <strong>1. Vị trí xảy ra:</strong><br>
-                      - Phản xạ: Tại bề mặt phân cách giữa 2 môi trường.<br>
-                      - Tán xạ: Bên trong thể tích môi trường khí quyển do va chạm hạt lơ lửng.
-                    </div>
-                    <div class="bg-white p-2 rounded border border-slate-200">
-                      <strong>2. Hướng truyền:</strong><br>
-                      - Phản xạ: Có hướng xác định tuân theo quy luật góc tới/góc phản xạ.<br>
-                      - Tán xạ: Bị phân tán hỗn loạn ra mọi hướng trong không gian.
-                    </div>
-                    <div class="bg-white p-2 rounded border border-slate-200">
-                      <strong>3. Vai trò viễn thám:</strong><br>
-                      - Phản xạ: Là tín hiệu thông tin hữu ích mang đặc trưng đối tượng.<br>
-                      - Tán xạ: Là nguồn suy giảm năng lượng và gây nhiễu làm mờ ảnh.
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="p-3 bg-white rounded-lg border border-slate-200">
-                <div class="font-bold text-amber-800 mb-1">Các biến dạng hình học Radar SAR (Foreshortening - Layover - Shadow):</div>
-                <p class="text-slate-600 mb-2">Khác với ảnh quang học là phép chiếu thẳng đứng, ảnh Radar (SAR) là phép chiếu dựa trên thời gian đo cự ly nghiêng (slant-range). Khi gặp địa hình dốc sẽ sinh ra 3 biến dạng đặc thù:</p>
-                <div class="space-y-1.5">
-                  <p>• <strong>Foreshortening (Nén ép):</strong> Sườn địa hình dốc hướng về phía radar có khoảng cách cự ly nghiêng từ đỉnh và chân đến radar chênh lệch rất ít &rarr; Sườn dốc bị <strong>nén ngắn lại trên ảnh</strong>, độ sáng tăng vọt do năng lượng dồn nén.</p>
-                  <p>• <strong>Layover (Đổ ngược về phía radar):</strong> Xảy ra khi độ dốc địa hình lớn hơn góc tới của radar (&alpha; &gt; &theta;), thường gặp ở vách núi dựng đứng hoặc tòa nhà cao tầng. Sóng radar chạm đỉnh trước khi chạm chân &rarr; Đỉnh hiển thị đè trước chân, công trình như <strong>đổ gục về phía radar</strong>.</p>
-                  <p>• <strong>Shadow (Bóng khuất radar):</strong> Sườn sau khuất bóng không nhận được sóng radar &rarr; Không có tín hiệu phản hồi &rarr; <strong>Vùng tối đen hoàn toàn</strong> trên ảnh SAR, mất hoàn toàn thông tin.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Question 2 -->
-          <div class="p-4 bg-slate-50 rounded-xl border border-slate-200">
-            <div class="flex items-start justify-between gap-4">
-              <div>
-                <span class="font-bold text-indigo-700 text-sm">Câu 2 (3.5 điểm):</span>
-                <p class="text-slate-800 text-sm font-semibold mt-1">
-                  a) Vẽ phác họa và phân tích đặc trưng đường cong phổ phản xạ của 3 đối tượng tự nhiên: Thực vật xanh, Mặt nước sạch và Đất trống.<br>
-                  b) Viết công thức, nêu dải giá trị và giải thích cơ chế vật lý của chỉ số thực vật NDVI và chỉ số công trình xây dựng NDBI. Ứng dụng kết hợp 2 chỉ số này trong giám sát mở rộng đô thị (Urban Growth).
-                </p>
-              </div>
-              <button onclick="toggleAnswer('ans-2')" class="px-3 py-1 bg-white border border-indigo-200 text-indigo-600 hover:bg-indigo-50 text-xs font-bold rounded-lg transition shrink-0 shadow-xs">
-                Xem Dàn Bài Điểm 10
-              </button>
-            </div>
-
-            <!-- Answer Dropdown -->
-            <div id="ans-2" class="hidden mt-4 pt-4 border-t border-slate-200 text-xs text-slate-700 space-y-2 leading-relaxed">
-              <div class="p-3 bg-emerald-50 text-emerald-900 rounded-lg font-medium">
-                🎯 <strong>Bí kíp ăn trọn 3.5 điểm:</strong> Phải phân tích được cơ chế tế bào mô xốp lá cây (Spongy mesophyll) ở NIR và diệp lục ở Red/Blue; hiện tượng nước hấp thụ 100% ở NIR/SWIR; công thức NDVI = (NIR - Red)/(NIR + Red) và NDBI = (SWIR - NIR)/(SWIR + NIR).
-              </div>
-              <p>• <strong>Đường cong phổ:</strong> Cây xanh thấp ở Blue/Red (quang hợp), đỉnh nhỏ ở Green (0.55&mu;m), vọt lên cực cao ở NIR (40-50%), giảm ở SWIR với 2 hõm nước (1.4 & 1.9&mu;m). Nước sạch phản xạ tối đa ở Blue/Green, hấp thụ triệt để ở NIR/SWIR &rarr; nước đen tuyền trên ảnh NIR. Đất trống tăng đều từ khả kiến sang SWIR.</p>
-              <p>• <strong>NDVI vs NDBI:</strong> NDVI cao (&gt;0.6) là rừng/cây; NDBI cao (&gt;0) là bê tông, mái nhà, đường sá vì vật liệu nhân tạo phản xạ SWIR &gt; NIR. Khi phân tích Urban Growth: vùng đô thị hóa mới sẽ có NDBI tăng đột biến đồng thời NDVI sụt giảm mạnh theo chuỗi thời gian.</p>
-            </div>
-          </div>
-
-          <!-- Question 3 -->
-          <div class="p-4 bg-slate-50 rounded-xl border border-slate-200">
-            <div class="flex items-start justify-between gap-4">
-              <div>
-                <span class="font-bold text-indigo-700 text-sm">Câu 3 (3.5 điểm):</span>
-                <p class="text-slate-800 text-sm font-semibold mt-1">
-                  a) Trình bày nguyên lý hoạt động của Radar khẩu độ tổng hợp (SAR). Phân tích 3 hiện tượng biến dạng hình học đặc thù trên ảnh SAR: Foreshortening, Layover và Shadow.<br>
-                  b) Trình bày nguyên lý ứng dụng của SAR trong giám sát ngập lụt đô thị (Flooding) và kỹ thuật InSAR trong theo dõi sụt lún nền đất đô thị (Subsidence).
-                </p>
-              </div>
-              <button onclick="toggleAnswer('ans-3')" class="px-3 py-1 bg-white border border-indigo-200 text-indigo-600 hover:bg-indigo-50 text-xs font-bold rounded-lg transition shrink-0 shadow-xs">
-                Xem Dàn Bài Điểm 10
-              </button>
-            </div>
-
-            <!-- Answer Dropdown -->
-            <div id="ans-3" class="hidden mt-4 pt-4 border-t border-slate-200 text-xs text-slate-700 space-y-2 leading-relaxed">
-              <div class="p-3 bg-emerald-50 text-emerald-900 rounded-lg font-medium">
-                🎯 <strong>Bí kíp ăn trọn 3.5 điểm:</strong> Nêu rõ SAR mô phỏng anten ảo dài từ quỹ đạo. Định nghĩa chính xác: Foreshortening = nén ép sườn dốc; Layover = đỉnh tới trước chân &rarr; đổ về phía radar (&alpha; &gt; &theta;); Shadow = bóng khuất sau đỉnh núi/nhà &rarr; vùng tối đen.
-              </div>
-              <p>• <strong>SAR Flooding:</strong> Mặt nước ngập hoạt động như gương phản xạ (Specular Reflector), hắt sóng ra xa &rarr; nước có màu đen tối trên ảnh SAR. Ngập lụt đô thị có hiện tượng tán xạ kép (Double-bounce) giữa nước và tường nhà tạo điểm sáng rực rỡ. Ưu thế tuyệt đối vì xuyên qua mây bão mà ảnh quang học không làm được.</p>
-              <p>• <strong>InSAR Subsidence:</strong> Đo độ dịch pha sóng radar giữa 2 chu kỳ bay lặp lại &Delta;&phi; = (4&pi;/&lambda;)&middot;&Delta;R &rarr; phát hiện sụt lún mặt đất đô thị do khai thác nước ngầm hoặc xây công trình với độ chính xác đến từng milimet.</p>
-            </div>
-          </div>
-
-          <!-- Question 4 (Chapter 3.1 & 3.2) -->
-          <div class="p-4 bg-emerald-50/50 rounded-xl border border-emerald-200">
-            <div class="flex items-start justify-between gap-4">
-              <div>
-                <span class="font-bold text-emerald-700 text-sm">Câu 4 — Chương 3:</span>
-                <p class="text-slate-800 text-sm font-semibold mt-1">
-                  a) Trình bày 3 bước tiền xử lý ảnh viễn thám: Hiệu chỉnh hình học (phân biệt Rectification, Geocoding, Orthorectification), Hiệu chỉnh khí quyển (viết phương trình L<sub>s</sub>) và Hiệu chỉnh bức xạ.<br>
-                  b) So sánh Phân loại giám định (Supervised) với Phi giám định (Unsupervised); phân biệt Logic cứng (Hard Logic) và Logic mờ (Fuzzy Logic).
-                </p>
-              </div>
-              <button onclick="toggleAnswer('ans-4')" class="px-3 py-1 bg-white border border-emerald-300 text-emerald-700 hover:bg-emerald-50 text-xs font-bold rounded-lg transition shrink-0 shadow-xs">
-                Xem Dàn Bài Điểm 10
-              </button>
-            </div>
-            <div id="ans-4" class="hidden mt-4 pt-4 border-t border-emerald-200 text-xs text-slate-700 space-y-2 leading-relaxed">
-              <p>• <strong>Tiền xử lý:</strong> Rectification = gán tọa độ điểm khống chế GCP; Geocoding = mã hóa hệ tọa độ cho phần mềm đọc; Orthorectification = khử sai số phối cảnh do chênh cao địa hình. Hiệu chỉnh khí quyển dùng <strong>L<sub>s</sub> = H&middot;T&middot;r&middot;T + L<sub>p</sub></strong> để tách phản xạ bề mặt <em>r</em> khỏi path radiance <em>L<sub>p</sub></em>. Hiệu chỉnh bức xạ chuẩn hóa ảnh nhiều mùa (góc phương vị Mặt Trời, khoảng cách Mặt Trời–Trái Đất).</p>
-              <p>• <strong>Phân loại:</strong> Supervised cần chọn mẫu huấn luyện trước (vd Maximum Likelihood); Unsupervised tự phân cụm phổ (vd ISODATA) rồi kiểm chứng thực địa. Hard Logic gán mỗi pixel vào đúng 1 lớp; Fuzzy Logic cho phép 1 pixel thuộc nhiều lớp theo tỷ lệ thành viên.</p>
-            </div>
-          </div>
-
-          <!-- Question 5 (Chapter 3.3) -->
-          <div class="p-4 bg-emerald-50/50 rounded-xl border border-emerald-200">
-            <div class="flex items-start justify-between gap-4">
-              <div>
-                <span class="font-bold text-emerald-700 text-sm">Câu 5 — Chương 3:</span>
-                <p class="text-slate-800 text-sm font-semibold mt-1">
-                  Trình bày các kỹ thuật hậu xử lý ảnh sau phân loại: Lọc không gian làm mịn (Median Filter), Đánh giá độ chính xác bằng Ma trận sai số & hệ số Kappa (K<sub>hat</sub>), và ứng dụng Phát hiện thay đổi (Change Detection).
-                </p>
-              </div>
-              <button onclick="toggleAnswer('ans-5')" class="px-3 py-1 bg-white border border-emerald-300 text-emerald-700 hover:bg-emerald-50 text-xs font-bold rounded-lg transition shrink-0 shadow-xs">
-                Xem Dàn Bài Điểm 10
-              </button>
-            </div>
-            <div id="ans-5" class="hidden mt-4 pt-4 border-t border-emerald-200 text-xs text-slate-700 space-y-2 leading-relaxed">
-              <p>• <strong>Median Filter (3&times;3, 5&times;5, 7&times;7):</strong> Loại bỏ pixel nhiễu lẻ sau phân loại; cửa sổ lớn làm mịn mạnh hơn nhưng dễ mất đối tượng kích thước nhỏ.</p>
-              <p>• <strong>Kappa (Cohen 1960):</strong> K<sub>hat</sub> = [N&middot;&Sigma;x<sub>ii</sub> &minus; &Sigma;(x<sub>i+</sub>&middot;x<sub>+i</sub>)] / [N<sup>2</sup> &minus; &Sigma;(x<sub>i+</sub>&middot;x<sub>+i</sub>)], tính từ ma trận sai số (đường chéo chính x<sub>ii</sub> so với tổng biên hàng/cột), loại bỏ yếu tố trùng khớp ngẫu nhiên.</p>
-              <p>• <strong>Change Detection:</strong> So sánh ảnh đa thời gian để khoanh vùng phá rừng, đô thị hóa, hoặc thiệt hại ngập lụt (so ảnh trước lũ & sau lũ).</p>
-            </div>
-          </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button onclick="toggleAllEssays(true)" class="px-3 py-1.5 bg-teal-700 hover:bg-teal-600 text-white text-xs font-semibold rounded-lg transition">Mở tất cả đáp án</button>
+          <button onclick="toggleAllEssays(false)" class="px-3 py-1.5 bg-white/10 hover:bg-white/20 text-slate-200 text-xs font-semibold rounded-lg border border-white/15 transition">Thu gọn hết</button>
         </div>
       </div>
 
-      <!-- EXAM TIPS BOX -->
-      <div class="p-5 bg-indigo-50 border border-indigo-200 rounded-xl">
-        <h4 class="font-bold text-indigo-900 text-sm mb-2 flex items-center gap-2">
-          <span>💡</span> 5 Chiến Lược Trình Bày Bài Thi Tự Luận Giúp Giành Điểm Tuyệt Đối
-        </h4>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs text-slate-700">
-          <div class="p-3 bg-white rounded-lg border border-indigo-100">
-            <strong>1. Mở bài đúng thuật ngữ vật lý:</strong> Không giải thích lan man, hãy nêu ngay bản chất: ví dụ "SAR là cảm biến chủ động sử dụng dải vi sóng...", "NDVI là chỉ số tỷ số chuẩn hóa...".
-          </div>
-          <div class="p-3 bg-white rounded-lg border border-indigo-100">
-            <strong>2. Luôn kẻ bảng khi so sánh:</strong> Cứ thấy đề có chữ "phân biệt" hoặc "so sánh" là lập tức kẻ bảng 3 cột (Tiêu chí - Đối tượng A - Đối tượng B).
-          </div>
-          <div class="p-3 bg-white rounded-lg border border-indigo-100">
-            <strong>3. Viết công thức & chú thích:</strong> Viết $c = \lambda \cdot f$, $\lambda_{\text{max}} \cdot T = 3000$, Stefan-Boltzmann $M = \varepsilon \sigma T^4$ kèm đơn vị ($K, \mu m, W/m^2$).
-          </div>
-          <div class="p-3 bg-white rounded-lg border border-indigo-100">
-            <strong>4. Vẽ sơ đồ hình học nhanh:</strong> Phác thảo tia radar chiếu vào sườn dốc để chỉ ra Foreshortening, Layover và Shadow giúp giám khảo chấm điểm rất cao.
-          </div>
-          <div class="p-3 bg-white rounded-lg border border-indigo-100">
-            <strong>5. Dẫn chứng tên vệ tinh cụ thể:</strong> Luôn chèn ví dụ thực tế: Landsat 8/9, Sentinel-1, Sentinel-2, MODIS, SMAP, ICESat-2, Jason-3.
-          </div>
-          <div class="p-3 bg-white rounded-lg border border-indigo-100">
-            <strong>6. Bám sát thực tế đô thị:</strong> Luôn kết nối lý thuyết với ứng dụng: Quản lý hạ tầng (LiDAR DTM/DSM), đảo nhiệt SUHI, lún sụt InSAR.
-          </div>
+      <!-- Filters & Search -->
+      <div class="bg-white border border-[#DDDAD0] rounded-xl p-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-1.5 flex-wrap" id="essay-filter-group">
+          <button onclick="filterEssays('all')" data-ch="all" class="essay-filter-btn px-3 py-1.5 text-xs font-bold rounded-lg bg-teal-800 text-white transition">Tất cả (50)</button>
+          <button onclick="filterEssays('1')" data-ch="1" class="essay-filter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#F2F0E8] text-slate-700 hover:bg-[#EAE7DC] transition">Chương 1 (16)</button>
+          <button onclick="filterEssays('2')" data-ch="2" class="essay-filter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#F2F0E8] text-slate-700 hover:bg-[#EAE7DC] transition">Chương 2 (20)</button>
+          <button onclick="filterEssays('3')" data-ch="3" class="essay-filter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#F2F0E8] text-slate-700 hover:bg-[#EAE7DC] transition">Chương 3 (14)</button>
         </div>
+        <div class="relative w-full sm:w-64">
+          <input type="text" id="essaySearchInput" placeholder="Lọc nhanh: InSAR, Kappa, Wien..." oninput="renderEssays()"
+            class="w-full px-3 py-1.5 text-xs bg-[#F5F4EF] border border-[#DDDAD0] rounded-lg focus:outline-none focus:ring-1 focus:ring-teal-700">
+        </div>
+      </div>
+
+      <!-- Essay List Container -->
+      <div id="essayListContainer" class="space-y-3">
+        <!-- Rendered by JS -->
       </div>
     </div>
 
@@ -1306,175 +1121,51 @@
     </div>
 
     <!-- ============================================================== -->
-    <!-- TAB 4: MÔ PHỎNG & TRỰC QUAN HÓA TƯƠNG TÁC (LAB)               -->
+    <!-- TAB 4: BÀI GIẢNG PDF GỐC (CHƯƠNG 1, 2 & 3)                     -->
     <!-- ============================================================== -->
-    <div id="section-lab" class="tab-content hidden space-y-8">
-      
-      <!-- TOOL 1: SPECTRAL CURVE & INDEX CALCULATOR -->
-      <div class="bg-white border border-slate-200 rounded-xl shadow-xs p-6 space-y-6">
-        <div class="flex items-center justify-between border-b border-slate-200 pb-4">
-          <div>
-            <h3 class="font-bold text-slate-900 text-base flex items-center gap-2">
-              <span class="p-1 bg-indigo-100 text-indigo-700 rounded text-xs">🧪 Công cụ 1</span>
-              Bộ Tính Toán Chỉ Số Quang Phổ & Nhận Diện Đối Tượng (NDVI, NDWI, NDBI)
-            </h3>
-            <p class="text-xs text-slate-500 mt-1">Điều chỉnh thanh trượt độ phản xạ (%) ở các kênh phổ để quan sát sự thay đổi của các chỉ số.</p>
-          </div>
-          <div class="flex gap-1.5">
-            <button onclick="setPreset('veg')" class="px-2.5 py-1 text-xs bg-emerald-50 text-emerald-700 border border-emerald-200 rounded-lg hover:bg-emerald-100 font-semibold transition">🌿 Thực vật</button>
-            <button onclick="setPreset('water')" class="px-2.5 py-1 text-xs bg-blue-50 text-blue-700 border border-blue-200 rounded-lg hover:bg-blue-100 font-semibold transition">💧 Nước</button>
-            <button onclick="setPreset('urban')" class="px-2.5 py-1 text-xs bg-indigo-50 text-indigo-700 border border-indigo-200 rounded-lg hover:bg-indigo-100 font-semibold transition">🏙️ Đô thị</button>
-            <button onclick="setPreset('soil')" class="px-2.5 py-1 text-xs bg-amber-50 text-amber-700 border border-amber-200 rounded-lg hover:bg-amber-100 font-semibold transition">🏜️ Đất khô</button>
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
-          <!-- Sliders -->
-          <div class="space-y-4">
-            <div>
-              <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
-                <span>Blue (0.48 &mu;m):</span>
-                <span id="val-blue" class="font-mono text-blue-600">5%</span>
-              </div>
-              <input type="range" id="slider-blue" min="0" max="100" value="5" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-blue-600" oninput="updateIndices()">
-            </div>
-
-            <div>
-              <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
-                <span>Green (0.56 &mu;m):</span>
-                <span id="val-green" class="font-mono text-emerald-600">12%</span>
-              </div>
-              <input type="range" id="slider-green" min="0" max="100" value="12" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-emerald-600" oninput="updateIndices()">
-            </div>
-
-            <div>
-              <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
-                <span>Red (0.65 &mu;m):</span>
-                <span id="val-red" class="font-mono text-rose-600">6%</span>
-              </div>
-              <input type="range" id="slider-red" min="0" max="100" value="6" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-rose-600" oninput="updateIndices()">
-            </div>
-
-            <div>
-              <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
-                <span>NIR - Cận hồng ngoại (0.86 &mu;m):</span>
-                <span id="val-nir" class="font-mono text-indigo-600">55%</span>
-              </div>
-              <input type="range" id="slider-nir" min="0" max="100" value="55" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-teal-700" oninput="updateIndices()">
-            </div>
-
-            <div>
-              <div class="flex justify-between text-xs font-semibold text-slate-700 mb-1">
-                <span>SWIR - Hồng ngoại sóng ngắn (1.6 &mu;m):</span>
-                <span id="val-swir" class="font-mono text-purple-600">20%</span>
-              </div>
-              <input type="range" id="slider-swir" min="0" max="100" value="20" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-purple-600" oninput="updateIndices()">
-            </div>
-          </div>
-
-          <!-- Calculated Results Card -->
-          <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 space-y-4">
-            <div class="text-xs font-bold text-slate-500 uppercase tracking-wider">Kết quả tính toán chỉ số tức thời:</div>
-
-            <div class="grid grid-cols-3 gap-3 text-center">
-              <div class="p-3 bg-white rounded-lg border border-slate-200 shadow-xs">
-                <div class="text-[11px] font-bold text-slate-500">NDVI</div>
-                <div id="res-ndvi" class="text-lg font-black text-emerald-600 font-mono mt-1">+0.80</div>
-                <div class="text-[10px] text-slate-400 mt-0.5">(NIR - Red) / (+)</div>
-              </div>
-              <div class="p-3 bg-white rounded-lg border border-slate-200 shadow-xs">
-                <div class="text-[11px] font-bold text-slate-500">NDWI</div>
-                <div id="res-ndwi" class="text-lg font-black text-blue-600 font-mono mt-1">-0.64</div>
-                <div class="text-[10px] text-slate-400 mt-0.5">(Green - NIR) / (+)</div>
-              </div>
-              <div class="p-3 bg-white rounded-lg border border-slate-200 shadow-xs">
-                <div class="text-[11px] font-bold text-slate-500">NDBI</div>
-                <div id="res-ndbi" class="text-lg font-black text-indigo-600 font-mono mt-1">-0.47</div>
-                <div class="text-[10px] text-slate-400 mt-0.5">(SWIR - NIR) / (+)</div>
-              </div>
-            </div>
-
-            <!-- Identified Object Badge -->
-            <div class="p-3.5 bg-white border border-slate-200 rounded-lg flex items-center justify-between">
-              <div>
-                <div class="text-[11px] text-slate-500 font-semibold">Phân loại đối tượng suy luận:</div>
-                <div id="res-obj" class="text-sm font-bold text-emerald-700 mt-0.5">🌿 Thảm thực vật xanh tốt (Dense Vegetation)</div>
-              </div>
-              <span id="res-badge" class="px-2.5 py-1 text-xs font-bold rounded-full bg-emerald-100 text-emerald-800">
-                Chỉ số NDVI cao
-              </span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- TOOL 2: SAR DISTORTIONS VISUALIZER -->
-      <div class="bg-white border border-slate-200 rounded-xl shadow-xs p-6 space-y-4">
+    <div id="section-pdfs" class="tab-content hidden space-y-6">
+      <div class="p-5 eo-graticule text-white rounded-xl border border-slate-800 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
         <div>
-          <h3 class="font-bold text-slate-900 text-base flex items-center gap-2">
-            <span class="p-1 bg-amber-100 text-amber-800 rounded text-xs">📐 Công cụ 2</span>
-            Trực Quan Hóa 3 Hiện Tượng Biến Dạng Radar SAR (Foreshortening - Layover - Shadow)
-          </h3>
-          <p class="text-xs text-slate-500 mt-1">Chọn loại biến dạng để xem sơ đồ tương tác góc chiếu và nguyên nhân vật lý.</p>
+          <div class="font-mono text-[11px] uppercase tracking-wider text-teal-300">Tài liệu gốc • 13 Bài giảng PDF</div>
+          <h3 class="text-lg font-extrabold mt-0.5">Thư Viện Slide Bài Giảng Viễn Thám (Chương 1, 2 & 3)</h3>
+          <p class="text-xs text-slate-300 mt-1">Chọn bất kỳ bài giảng nào ở danh sách bên trái để xem trực tiếp nội dung PDF hoặc mở ở tab mới / tải về máy.</p>
         </div>
-
-        <div class="flex gap-2">
-          <button onclick="setDistortion('foreshortening')" id="btn-dist-foreshortening" class="px-3.5 py-1.5 text-xs font-bold rounded-lg bg-amber-600 text-white shadow-xs transition">
-            1. Foreshortening (Nén ép)
-          </button>
-          <button onclick="setDistortion('layover')" id="btn-dist-layover" class="px-3.5 py-1.5 text-xs font-bold rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
-            2. Layover (Đổ ngược về radar)
-          </button>
-          <button onclick="setDistortion('shadow')" id="btn-dist-shadow" class="px-3.5 py-1.5 text-xs font-bold rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
-            3. Shadow (Bóng khuất tối đen)
-          </button>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center p-5 bg-slate-50 border border-slate-200 rounded-xl">
-          <!-- Graphic Canvas / SVG -->
-          <div class="h-48 bg-white border border-slate-200 rounded-lg flex items-center justify-center p-4 relative overflow-hidden" id="distortion-canvas">
-            <!-- Dynamic SVG content -->
-          </div>
-
-          <!-- Explanation text -->
-          <div class="space-y-2 text-xs leading-relaxed" id="distortion-desc">
-            <!-- Dynamic description -->
-          </div>
+        <div class="flex items-center gap-2 shrink-0 text-xs">
+          <a id="pdf-open-newtab" href="Chuong 1/RSWRE1.1-RS_and_History.pdf" target="_blank" rel="noopener"
+            class="px-3.5 py-2 bg-teal-700 hover:bg-teal-600 text-white font-bold rounded-lg transition">
+            Mở tab mới &nearr;
+          </a>
+          <a id="pdf-download-link" href="Chuong 1/RSWRE1.1-RS_and_History.pdf" download
+            class="px-3.5 py-2 bg-white/10 hover:bg-white/20 text-slate-100 font-semibold rounded-lg border border-white/15 transition">
+            Tải PDF
+          </a>
         </div>
       </div>
 
-      <!-- TOOL 3: EM WAVE CONVERTER (Wavelength, Frequency, Wien) -->
-      <div class="bg-white border border-slate-200 rounded-xl shadow-xs p-6 space-y-4">
-        <div>
-          <h3 class="font-bold text-slate-900 text-base flex items-center gap-2">
-            <span class="p-1 bg-blue-100 text-blue-700 rounded text-xs">⚡ Công cụ 3</span>
-            Máy Tính Sóng Điện Từ & Định Luật Wien (&lambda; &harr; f &harr; T<sub>Wien</sub>)
-          </h3>
-          <p class="text-xs text-slate-500 mt-1">Nhập bước sóng (&lambda;) để tính tần số f, năng lượng photon E và nhiệt độ bức xạ cực đại theo định luật Wien.</p>
+      <div class="grid lg:grid-cols-12 gap-5 items-start">
+        <!-- Left: 13 PDFs Sidebar -->
+        <div class="lg:col-span-4 bg-white border border-[#DDDAD0] rounded-xl p-4 space-y-4 max-h-[760px] overflow-y-auto" id="pdfListContainer">
+          <!-- Rendered by JS -->
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Bước sóng &lambda; (&mu;m):</label>
-            <input type="number" id="calc-lambda" value="0.5" step="0.05" class="w-full px-3 py-2 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 font-mono" oninput="calculateWave()">
+        <!-- Right: Embedded PDF Viewer -->
+        <div class="lg:col-span-8 bg-white border border-[#DDDAD0] rounded-xl overflow-hidden flex flex-col">
+          <div class="px-4 py-3 bg-[#FCFBF8] border-b border-[#DDDAD0] flex items-center justify-between gap-2 flex-wrap">
+            <div>
+              <span id="pdf-current-badge" class="font-mono text-[10px] px-2 py-0.5 rounded bg-teal-50 border border-teal-200 text-teal-800 font-bold">CHƯƠNG 1</span>
+              <span id="pdf-current-title" class="text-xs sm:text-sm font-bold text-slate-900 ml-2">RSWRE 1.1 — Viễn thám & Lịch sử phát triển</span>
+            </div>
+            <span id="pdf-current-path" class="font-mono text-[10px] text-slate-400">Chuong 1/RSWRE1.1-RS_and_History.pdf</span>
           </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Tần số f (THz):</label>
-            <input type="text" id="calc-freq" readonly class="w-full px-3 py-2 text-xs bg-slate-100 border border-slate-200 rounded-lg text-slate-600 font-mono">
+          <div class="bg-slate-200 relative" style="height: 700px;">
+            <iframe id="pdf-viewer-frame" src="Chuong 1/RSWRE1.1-RS_and_History.pdf" class="w-full h-full border-0" title="Trình xem bài giảng PDF"></iframe>
           </div>
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-1">Nhiệt độ đỉnh Wien T (K):</label>
-            <input type="text" id="calc-temp" readonly class="w-full px-3 py-2 text-xs bg-slate-100 border border-slate-200 rounded-lg text-slate-600 font-mono">
+          <div class="px-4 py-2.5 bg-[#F5F4EF] border-t border-[#DDDAD0] text-[11px] text-slate-600 flex items-center justify-between">
+            <span>Nếu trình duyệt chặn xem PDF nhúng, hãy bấm <strong>Mở tab mới</strong> ở góc trên để đọc toàn màn hình.</span>
           </div>
-        </div>
-
-        <div id="calc-band" class="p-3 bg-blue-50 text-blue-900 rounded-lg text-xs font-medium">
-          Dải quang phổ: <strong>Khả kiến (Visible - Ánh sáng xanh lá)</strong> • Ứng dụng: Chụp ảnh màu thực, quang hợp diệp lục.
         </div>
       </div>
-
     </div>
-
 
     <!-- ============================================================== -->
     <!-- TAB 5: BỘ 90 CÂU TRẮC NGHIỆM TƯƠNG TÁC (CHƯƠNG 1, 2 & 3)      -->
@@ -1984,195 +1675,502 @@
       });
     }
 
-    // Lab Tool 1: Indices Calculator
-    function updateIndices() {
-      const b = parseFloat(document.getElementById('slider-blue').value) || 0;
-      const g = parseFloat(document.getElementById('slider-green').value) || 0;
-      const r = parseFloat(document.getElementById('slider-red').value) || 0;
-      const nir = parseFloat(document.getElementById('slider-nir').value) || 0;
-      const swir = parseFloat(document.getElementById('slider-swir').value) || 0;
 
-      document.getElementById('val-blue').innerText = b + '%';
-      document.getElementById('val-green').innerText = g + '%';
-      document.getElementById('val-red').innerText = r + '%';
-      document.getElementById('val-nir').innerText = nir + '%';
-      document.getElementById('val-swir').innerText = swir + '%';
+    // =========================================================================
+    // 50 ESSAY QUESTIONS & 13 PDF LECTURE VIEWER
+    // =========================================================================
+    const ESSAY_BANK = [
+  {
+    "id": 1,
+    "ch": 1,
+    "src": "Bài 1.1",
+    "q": "Trình bày khái niệm Viễn thám (Remote Sensing) và 4 thành phần truyền năng lượng điện từ cơ bản trong hệ thống viễn thám.",
+    "a": "• Khái niệm: Khoa học dùng cảm biến thu nhận thông tin từ xa về đối tượng/hiện tượng trên Trái Đất.\n• 4 thành phần: (1) Nguồn năng lượng (Mặt Trời hoặc cảm biến), (2) Truyền qua khí quyển từ nguồn, (3) Tương tác với bề mặt đối tượng (hấp thụ, phản xạ, tán xạ, khúc xạ), (4) Truyền lại qua khí quyển tới bộ thu."
+  },
+  {
+    "id": 2,
+    "ch": 1,
+    "src": "Bài 1.1",
+    "q": "Tóm tắt các cột mốc lịch sử phát triển chính của Viễn thám từ năm 1858 đến 1968.",
+    "a": "• 1858: Nadar chụp không ảnh đầu tiên tại Paris từ khinh khí cầu.\n• 1903: Quân đoàn bồ câu Bavarian; 1904: Alfred Maul chụp ảnh bằng tên lửa.\n• WWI: Chụp ảnh hàng không quân sự; 1947: Tên lửa V2.\n• 1960: Vệ tinh thời tiết TIROS-1 chụp ảnh Trái Đất đầu tiên.\n• 1968: Tàu Apollo 8 chụp bức ảnh kinh điển 'Earthrise'."
+  },
+  {
+    "id": 3,
+    "ch": 1,
+    "src": "Bài 1.2",
+    "q": "Viết phương trình liên hệ giữa bước sóng, tần số, vận tốc ánh sáng và năng lượng photon. Khi nào viễn thám cần bước sóng ngắn, khi nào cần bước sóng dài?",
+    "a": "• Phương trình: c = λ·f; E = h·f = h·c/λ (c = 3×10⁸ m/s, h = 6.626×10⁻³⁴ J·s).\n• Bước sóng ngắn (Visible/NIR): Năng lượng cao, độ phân giải không gian sắc nét, giải đoán màu sắc/thực vật/đô thị ban ngày.\n• Bước sóng dài (TIR/Vi sóng): Xuyên mây, sương mù, tán cây, đo nhiệt tự thân và hoạt động 24/7."
+  },
+  {
+    "id": 4,
+    "ch": 1,
+    "src": "Bài 1.2",
+    "q": "Phát biểu định luật chuyển dịch Wien (λ_max · T = 3000 µm·K) và giải thích ý nghĩa thực tiễn của nó đối với cảm biến quang học và cảm biến nhiệt.",
+    "a": "• Công thức: λ_max = 3000 / T (T tính bằng Kelvin).\n• Mặt Trời (~6000 K) có λ_max ≈ 0.5 µm (Visible) → cơ sở viễn thám quang học phản xạ.\n• Trái Đất (~300 K) và cơ thể người (~310 K) có λ_max ≈ 10 µm (TIR) → cơ sở viễn thám hồng ngoại nhiệt đo LST/SUHI ban ngày lẫn ban đêm."
+  },
+  {
+    "id": 5,
+    "ch": 1,
+    "src": "Bài 1.2",
+    "q": "Liệt kê các dải sóng chính của quang phổ điện từ (từ tia Gamma đến sóng Radio) kèm khoảng bước sóng của các dải dùng trong viễn thám.",
+    "a": "• Gamma (10⁻⁶–10⁻⁴ µm), X-ray (10⁻⁴–10⁻¹ µm), UV (0.3–0.4 µm).\n• Visible (0.4–0.7 µm: Blue 0.4–0.5, Green 0.5–0.6, Red 0.6–0.7 µm).\n• Infrared (0.7–14 µm): NIR phản xạ (0.7–3 µm), Mid-IR (3–7 µm), Thermal IR (7–14 µm).\n• Microwave/Radar (1 mm – 1 m), Radio (> 30 cm)."
+  },
+  {
+    "id": 6,
+    "ch": 1,
+    "src": "Bài 1.2 & 2.1",
+    "q": "Phân tích 3 loại tán xạ khí quyển (Rayleigh, Mie, Không chọn lọc) về điều kiện kích thước hạt, quy luật bước sóng và hệ quả thực tế.",
+    "a": "• Rayleigh (d ≪ λ, phân tử khí): I ~ 1/λ⁴ → tán xạ mạnh ánh sáng Blue → bầu trời xanh, làm mờ (haze) kênh Blue.\n• Mie (d ≈ λ, bụi mịn/aerosol/khói): I ~ 1/λ–1/λ² → gây mù đô thị (smog).\n• Không chọn lọc (d ≫ λ, giọt nước mây): tán xạ đều R, G, B → mây và sương mù màu trắng."
+  },
+  {
+    "id": 7,
+    "ch": 1,
+    "src": "Bài 1.2 & 2.1",
+    "q": "Hiện tượng hấp thụ khí quyển là gì? Kể tên 3 chất khí hấp thụ chính và giải thích khái niệm 'Cửa sổ khí quyển' (Atmospheric Windows).",
+    "a": "• Hấp thụ: O₃ hấp thụ mạnh UV; CO₂ hấp thụ quanh 4.3 & 15 µm; H₂O hấp thụ mạnh ở 1.4, 1.9, 2.7, 6.3 µm.\n• Cửa sổ khí quyển: Khoảng bước sóng khí quyển trong suốt nhất (0.4–0.7 µm, 8–14 µm, >1 mm). Mọi cảm biến bắt buộc thiết kế trong các cửa sổ này."
+  },
+  {
+    "id": 8,
+    "ch": 1,
+    "src": "Bài 1.2",
+    "q": "So sánh bản chất sự khác nhau giữa Phản xạ (Reflection) và Tán xạ (Scattering) trong viễn thám.",
+    "a": "• Cơ chế: Phản xạ tại bề mặt phân cách 2 môi trường; Tán xạ bên trong thể tích khí quyển.\n• Hướng: Phản xạ có định hướng/gương hoặc khuếch tán Lambert; Tán xạ phân tán hỗn loạn mọi hướng 3D.\n• Vai trò: Phản xạ là tín hiệu hữu ích đặc trưng lớp phủ; Tán xạ là nhiễu làm mờ ảnh cần hiệu chỉnh."
+  },
+  {
+    "id": 9,
+    "ch": 1,
+    "src": "Bài 1.3",
+    "q": "Phân biệt Viễn thám Chủ động (Active RS) và Viễn thám Bị động (Passive RS) về nguồn năng lượng, nguyên lý, ưu nhược điểm và ví dụ.",
+    "a": "• Bị động: Dùng ánh sáng Mặt Trời hoặc nhiệt Trái Đất; phụ thuộc thời tiết/mây/ngày-đêm; vd Landsat, Sentinel-2, MODIS, SMAP.\n• Chủ động: Cảm biến tự phát xung laser/vi sóng và thu hồi tín hiệu; hoạt động 24/7 xuyên mây (vi sóng); vd SAR (Sentinel-1), LiDAR, Radar Altimeter."
+  },
+  {
+    "id": 10,
+    "ch": 1,
+    "src": "Bài 1.3",
+    "q": "So sánh 2 cơ chế quét ảnh cảm biến: Whiskbroom (across-track) và Pushbroom (along-track).",
+    "a": "• Whiskbroom: Gương cơ học quét ngang qua lại (Landsat 4/5/7), thời gian tích lũy ngắn → SNR thấp, dễ mòn cơ khí.\n• Pushbroom: Mảng detector tuyến tính quét dọc đường bay (Landsat 8/9, Sentinel-2), thời gian dừng lâu → SNR cao, ổn định hình học tốt hơn."
+  },
+  {
+    "id": 11,
+    "ch": 1,
+    "src": "Bài 1.3",
+    "q": "Phân tích 3 hiện tượng biến dạng hình học trên ảnh Radar/SAR: Foreshortening, Layover và Shadow.",
+    "a": "• Foreshortening: Sườn dốc hướng về radar bị nén/rút ngắn chiều dài, tăng độ sáng.\n• Layover: Khi độ dốc > góc tới (α > θ), sóng chạm đỉnh trước chân → đỉnh đè trước chân, như đổ về phía radar.\n• Shadow: Sườn khuất phía sau đỉnh/tòa nhà không nhận tia radar → vùng tối đen mất thông tin."
+  },
+  {
+    "id": 12,
+    "ch": 1,
+    "src": "Bài 1.3",
+    "q": "Phân loại các nền tảng mang cảm biến (Platforms) trong viễn thám và phạm vi ứng dụng của từng loại.",
+    "a": "• Mặt đất (Ground-based): Quy mô ô mẫu, độ phân giải rất cao (hiệu chuẩn, LiDAR ECHIDNA/Zebedee).\n• Hàng không (Airborne): Máy bay/Drone, quy mô địa phương/đô thị, chi tiết cao (Airborne LiDAR, Thermal).\n• Vệ tinh (Spaceborne): Quan trắc diện rộng toàn cầu, lặp lại định kỳ."
+  },
+  {
+    "id": 13,
+    "ch": 1,
+    "src": "Bài 1.4",
+    "q": "Trình bày định nghĩa và ý nghĩa của 4 loại độ phân giải trong viễn thám (Không gian, Phổ, Thời gian, Bức xạ).",
+    "a": "• Không gian: Kích thước 1 pixel mặt đất.\n• Phổ: Số lượng và độ rộng dải kênh phổ.\n• Thời gian: Chu kỳ lặp lại quan trắc (giờ, ngày, tháng).\n• Bức xạ: Số bit mã hóa cấp độ xám (8-bit = 256 mức, 12-bit = 4096, 16-bit = 65536)."
+  },
+  {
+    "id": 14,
+    "ch": 1,
+    "src": "Bài 1.4",
+    "q": "Phân tích sự đánh đổi giữa Độ phân giải không gian và Dải quét (Swath) / Độ phân giải thời gian qua các ví dụ MODIS, Landsat, QuickBird.",
+    "a": "• MODIS (250–1000 m): Swath cực rộng 2,330 km, chụp hàng ngày.\n• Landsat (30 m): Swath 185 km, chu kỳ 16 ngày.\n• QuickBird (0.61 m): Swath hẹp 10×5 km, chỉ chụp theo yêu cầu.\n→ Phân giải càng cao thì dải quét càng hẹp."
+  },
+  {
+    "id": 15,
+    "ch": 1,
+    "src": "Bài 1.5",
+    "q": "So sánh Quỹ đạo Địa tĩnh (Geostationary) và Quỹ đạo Cực đồng bộ Mặt Trời (Polar / Sun-synchronous).",
+    "a": "• Địa tĩnh: Cao ~35,900–36,000 km, đứng yên trên xích đạo, bước thời gian phút (Himawari), phân giải thô (>1 km), biến dạng 2 cực.\n• Quỹ đạo cực: Cao ~850 km (~100 phút/vòng), qua xích đạo cùng giờ địa phương, gồm nhánh Ascending & Descending (Landsat, Sentinel, MODIS)."
+  },
+  {
+    "id": 16,
+    "ch": 1,
+    "src": "Bài 1.5",
+    "q": "Trình bày sơ đồ 7 thành phần (A → G) của một hệ thống quan trắc viễn thám hoàn chỉnh.",
+    "a": "(A) Nguồn năng lượng → (B) Bức xạ & Khí quyển → (C) Tương tác đối tượng → (D) Cảm biến ghi nhận → (E) Truyền, tiếp nhận & xử lý → (F) Giải thích & phân tích → (G) Ứng dụng thực tế."
+  },
+  {
+    "id": 17,
+    "ch": 2,
+    "src": "Bài 2.1",
+    "q": "Phân tích đường cong phổ phản xạ đặc trưng của Thực vật xanh tươi, Đất khô và Nước sạch qua 3 dải Visible, NIR, SWIR.",
+    "a": "• Thực vật: Hấp thụ Blue/Red (diệp lục), đỉnh nhỏ Green; phản xạ cực mạnh ở NIR (40–60%, cấu trúc mô xốp); giảm ở SWIR (hấp thụ nước).\n• Nước sạch: Phản xạ thấp ở Blue/Green, hấp thụ gần 100% ở NIR & SWIR (màu đen).\n• Đất khô: Phản xạ tăng dần đều từ Visible sang NIR và cao ở SWIR."
+  },
+  {
+    "id": 18,
+    "ch": 2,
+    "src": "Bài 2.1",
+    "q": "Viết công thức, dải giá trị và ý nghĩa phân biệt lớp phủ của chỉ số thực vật NDVI.",
+    "a": "• Công thức: NDVI = (NIR − Red) / (NIR + Red), dải giá trị [-1, +1].\n• Nước: < 0; Đất trống/đô thị: 0–0.2; Cây xanh tươi tốt: 0.6–0.9.\n• Cơ sở: Diệp lục hấp thụ mạnh Red trong khi mô lá phản xạ mạnh NIR."
+  },
+  {
+    "id": 19,
+    "ch": 2,
+    "src": "Bài 2.1",
+    "q": "Viết công thức và giải thích cơ chế bóc tách đất xây dựng đô thị của chỉ số NDBI (Zha et al., 2003).",
+    "a": "• Công thức: NDBI = (SWIR − NIR) / (SWIR + NIR).\n• Bê tông, nhựa đường, mái nhà phản xạ SWIR mạnh hơn NIR → NDBI > 0; cây xanh có NIR > SWIR → NDBI < 0."
+  },
+  {
+    "id": 20,
+    "ch": 2,
+    "src": "Bài 2.1",
+    "q": "Trình bày 7 yếu tố giải đoán ảnh quang học trực quan (Visual Interpretation) và cho ví dụ minh họa.",
+    "a": "Gồm: Tone (tông màu), Shape (hình dạng), Size (kích thước), Pattern (mẫu sắp xếp), Texture (cấu trúc mịn/thô), Shadow (bóng đổ ước lượng chiều cao), Association (mối liên hệ không gian, vd cầu bắc qua sông)."
+  },
+  {
+    "id": 21,
+    "ch": 2,
+    "src": "Bài 2.1",
+    "q": "Giải thích nguyên tắc tạo ảnh màu thật (True Colour) và ảnh màu giả (False Colour R:NIR, G:Red, B:Green; R:NIR, G:SWIR, B:Red).",
+    "a": "• True Colour (R:Red, G:Green, B:Blue): Màu giống mắt thường.\n• False Colour (R:NIR, G:Red, B:Green): Thực vật hiện màu đỏ rực, đất nâu, nước xanh dương.\n• False Colour (R:NIR, G:SWIR, B:Red): Thực vật xanh lá, đất đỏ-hồng cánh sen, nước xanh dương."
+  },
+  {
+    "id": 22,
+    "ch": 2,
+    "src": "Bài 2.1",
+    "q": "Trình bày hệ thống kênh phổ của Landsat 8 OLI/TIRS và chỉ ra điểm khác biệt cốt lõi với Sentinel-2 MSI.",
+    "a": "• Landsat 8: Band 1 (Coastal), 2–4 (B/G/R), 5 (NIR), 6–7 (SWIR), 8 (Pan 15m), 9 (Cirrus), 10–11 (TIRS nhiệt).\n• Khác biệt: Sentinel-2 MSI (10–20m, 13 kênh) KHÔNG có kênh hồng ngoại nhiệt (TIR) nên không đo trực tiếp LST."
+  },
+  {
+    "id": 23,
+    "ch": 2,
+    "src": "Bài 2.2",
+    "q": "Trình bày nguyên lý hoạt động của công nghệ LiDAR và sản phẩm Point Cloud 3D.",
+    "a": "• Cảm biến phát xung laser (thường ở dải NIR 905/1064 nm hoặc 532 nm), đo thời gian bay khứ hồi (time-of-flight) của xung phản hồi để tính khoảng cách.\n• Kết hợp GPS/IMU tạo đám mây điểm 3D (x, y, z) với độ chính xác cm."
+  },
+  {
+    "id": 24,
+    "ch": 2,
+    "src": "Bài 2.2",
+    "q": "Phân biệt các nền tảng LiDAR (Satellite: ICESat-2, GEDI; Airborne; Ground-based) và nêu ứng dụng trong hạ tầng đô thị & địa hình.",
+    "a": "• Satellite (ICESat-2 photon-counting, GEDI full-waveform): đo cao băng, địa hình, sinh khối theo lát cắt toàn cầu.\n• Airborne (máy bay/Drone): lập DSM/DTM 3D tòa nhà, lưới điện, cây xanh, thoát nước đô thị.\n• Ground-based (ECHIDNA, Zebedee): quét chi tiết ô mẫu/công trình."
+  },
+  {
+    "id": 25,
+    "ch": 2,
+    "src": "Bài 2.2 & 2.5",
+    "q": "Phân biệt nguồn gốc dữ liệu DEM từ LiDAR với SRTM và ASTER GDEM.",
+    "a": "• Airborne LiDAR: Dữ liệu chủ động xung laser, xuyên khe tán cây tạo DTM mặt đất chính xác 2–5 cm (trả phí).\n• SRTM (30/90 m): Tạo từ Radar giao thoa (InSAR).\n• ASTER GDEM: Tạo từ ảnh lập thể quang học. Hai nguồn này KHÔNG phải LiDAR."
+  },
+  {
+    "id": 26,
+    "ch": 2,
+    "src": "Bài 2.3",
+    "q": "Phát biểu định luật Stefan-Boltzmann trong viễn thám hồng ngoại nhiệt và giải thích vai trò của độ phát xạ (Emissivity e).",
+    "a": "• Công thức: M = e · σ · T⁴ (σ = 5.67×10⁻⁸ J·K⁻⁴·m⁻²·s⁻¹, T độ Kelvin).\n• Emissivity (e): Tỷ số phát xạ của vật thực so với vật đen tuyệt đối (0 < e ≤ 1). Nước 0.99, Rừng 0.98, Đất ẩm 0.95 > Đất khô 0.92, Granite 0.86."
+  },
+  {
+    "id": 27,
+    "ch": 2,
+    "src": "Bài 2.3",
+    "q": "Trình bày các ứng dụng chính của viễn thám hồng ngoại nhiệt (TIR): LST, Đảo nhiệt đô thị (SUHI), Bốc thoát hơi nước (ET), Cháy rừng và Bão.",
+    "a": "• Đô thị: Đo LST lập bản đồ đảo nhiệt SUHI (Landsat TIRS, MODIS, Sentinel-3).\n• Thủy văn: Ước tính bốc thoát hơi nước ET từ cân bằng năng lượng.\n• Thiên tai: Phát hiện điểm cháy rừng, quan trắc SST và nhiệt độ đỉnh mây bão."
+  },
+  {
+    "id": 28,
+    "ch": 2,
+    "src": "Bài 2.4",
+    "q": "Trình bày nguyên lý Viễn thám Vi sóng Bị động (Passive Microwave) và giải thích tại sao độ phân giải không gian lại thô.",
+    "a": "• Cảm biến Radiometer thu bức xạ vi sóng phát xạ tự nhiên từ Trái Đất, xuyên mây/sương/bụi.\n• Vì năng lượng tự nhiên cực yếu nên footprint phải mở rất rộng (hàng chục km) để thu đủ tín hiệu."
+  },
+  {
+    "id": 29,
+    "ch": 2,
+    "src": "Bài 2.4",
+    "q": "Định nghĩa Nhiệt độ sáng (Brightness Temperature T_b), công thức e = T_b / T và mối liên hệ với hằng số điện môi trong đo ẩm đất.",
+    "a": "• T_b: Nhiệt độ giả định của vật đen (e=1) phát ra cùng cường độ bức xạ đo được.\n• e = T_b / T. Độ phát xạ tỉ lệ nghịch với hằng số điện môi → đất càng ẩm thì hằng số điện môi càng cao, làm e và T_b giảm."
+  },
+  {
+    "id": 30,
+    "ch": 2,
+    "src": "Bài 2.4",
+    "q": "Giải thích đại lượng VOD (Vegetation Optical Depth) và giới thiệu 2 sứ mệnh đo ẩm đất SMOS, SMAP.",
+    "a": "• VOD: Thể hiện mức độ tán cây hấp thụ bức xạ vi sóng từ đất; kết hợp đa bước sóng & phân cực giúp tách ẩm đất và sinh khối.\n• SMOS (ESA, L-band, hay nhiễu RFI quân sự) và SMAP (NASA, 2015)."
+  },
+  {
+    "id": 31,
+    "ch": 2,
+    "src": "Bài 2.4 & 2.5",
+    "q": "Liệt kê bảng các băng tần vi sóng từ P đến Ka kèm bước sóng và ứng dụng xuyên tán cây / độ phân giải.",
+    "a": "• P/UHF (30–100 cm), L (15–30 cm, 1–2 GHz), S (7.5–15 cm), C (4–7.5 cm, 4–8 GHz), X (2.4–4 cm, 8–12 GHz), Ku/K/Ka.\n• Sóng dài (L/P) xuyên tán rừng tốt; sóng ngắn (X/C) nhạy chi tiết công trình."
+  },
+  {
+    "id": 32,
+    "ch": 2,
+    "src": "Bài 2.5",
+    "q": "So sánh Viễn thám Vi sóng Bị động (Passive Microwave) và Radar Chủ động (SAR).",
+    "a": "• SAR có phân giải không gian cao hơn nhiều, nhạy độ nhám bề mặt, có nhiễu speckle và biến dạng hình học (Layover/Shadow), đo được cao độ/biến dạng (InSAR).\n• Passive MW phân giải thô nhưng ít nhiễu speckle, chuyên đo ẩm đất/khí quyển diện rộng."
+  },
+  {
+    "id": 33,
+    "ch": 2,
+    "src": "Bài 2.5",
+    "q": "Giải thích cơ chế giám sát ngập lụt đô thị bằng ảnh SAR (Sentinel-1, TerraSAR-X, ALOS-2).",
+    "a": "• Xuyên mây bão, hoạt động 24/7.\n• Mặt nước ngập ngoài đồng: phản xạ gương hắt sóng ra xa → màu đen.\n• Khu dân cư ngập: phản xạ kép (double-bounce) giữa mặt nước và tường nhà → sáng rực.\n• ALOS-2 L-band xuyên tán rừng ngập nước."
+  },
+  {
+    "id": 34,
+    "ch": 2,
+    "src": "Bài 2.5",
+    "q": "Trình bày nguyên lý kỹ thuật giao thoa Radar (InSAR / DInSAR / PS-InSAR) trong theo dõi sụt lún nền đất đô thị.",
+    "a": "• Thu 2 ảnh SAR cùng khu vực tại 2 thời điểm; nếu mặt đất dịch chuyển ΔR sẽ tạo độ dịch pha Δφ = (4π/λ)·ΔR trên bản đồ giao thoa (interferogram).\n• Đo lún nền đất/công trình chính xác tới mm/năm (Sentinel-1 miễn phí; TerraSAR-X/COSMO-SkyMed đo từng tòa nhà/metro)."
+  },
+  {
+    "id": 35,
+    "ch": 2,
+    "src": "Bài 2.5",
+    "q": "Phân biệt Radar đo cao (Radar Altimeter) và Radar thời tiết (Doppler Rainfall Radar) về nguyên lý và ứng dụng.",
+    "a": "• Radar Altimeter: Nhìn thẳng đứng (nadir), đo mực nước biển (theo dõi El Niño trên TOPEX/Poseidon, Jason, Sentinel-6), băng, đất.\n• Rainfall Radar: Chủ yếu băng C Doppler đo cường độ mưa và vận tốc gió mây."
+  },
+  {
+    "id": 36,
+    "ch": 2,
+    "src": "Ôn tập Tổng hợp",
+    "q": "Lập bảng đề xuất nguồn dữ liệu vệ tinh (Miễn phí vs Trả phí) cho 5 bài toán đô thị: Tăng trưởng đô thị, LULC, SUHI, Ngập lụt, Sụt lún.",
+    "a": "• Urban Growth & LULC: Free (Landsat 30m, Sentinel-2 10m); Paid (WorldView-3, PlanetScope, SPOT-6/7).\n• SUHI/LST: Free (Landsat TIRS, MODIS, Sentinel-3); Paid (Airborne Thermal).\n• Flooding: Free (Sentinel-1); Paid (TerraSAR-X, ALOS-2).\n• Subsidence InSAR: Free (Sentinel-1, NISAR); Paid (TerraSAR-X, COSMO-SkyMed)."
+  },
+  {
+    "id": 37,
+    "ch": 3,
+    "src": "Bài 3.1",
+    "q": "Trình bày 4 bước chính của giai đoạn Tiền xử lý ảnh viễn thám (Pre-processing Image Data).",
+    "a": "(1) Hiệu chỉnh biến dạng hình học (Geometric Correction), (2) Hiệu chỉnh ảnh hưởng khí quyển (Atmospheric Correction), (3) Hiệu chỉnh sai khác bức xạ (Radiometric Correction), (4) Các công thức tổ hợp quang phổ đa dải."
+  },
+  {
+    "id": 38,
+    "ch": 3,
+    "src": "Bài 3.1",
+    "q": "Phân biệt 3 khái niệm trong hiệu chỉnh hình học: Rectification, Geocoding và Orthorectification.",
+    "a": "• Rectification (Hiệu chỉnh hình học): Gán kinh/vĩ độ hoặc điểm khống chế mặt đất (GCP) vào ảnh.\n• Geocoding (Mã hóa địa lý): Cung cấp thông tin hệ tọa độ cho phần mềm GIS đọc được.\n• Orthorectification (Chỉnh hình): Loại bỏ sai số phối cảnh do chênh cao địa hình."
+  },
+  {
+    "id": 39,
+    "ch": 3,
+    "src": "Bài 3.1",
+    "q": "Viết phương trình hiệu chỉnh khí quyển Ls = H · T · r · T + Lp, giải thích từng đại lượng và tại sao T xuất hiện 2 lần.",
+    "a": "• Ls: bức xạ đo tại cảm biến; H: tổng bức xạ chiếu xuống; r: phản xạ bề mặt thực; T: độ truyền qua khí quyển; Lp: bức xạ tán xạ đường truyền (path radiance).\n• T xuất hiện 2 lần vì bức xạ đi qua khí quyển 2 lượt (xuống mặt đất và phản xạ lên cảm biến)."
+  },
+  {
+    "id": 40,
+    "ch": 3,
+    "src": "Bài 3.1",
+    "q": "Khi nào cần thực hiện Hiệu chỉnh bức xạ (Radiometric Correction) và các nguyên nhân nào gây sai khác bức xạ?",
+    "a": "• Cần khi phân tích chuỗi ảnh chụp ở nhiều thời điểm/mùa khác nhau.\n• Nguyên nhân: Góc phương vị Mặt Trời (sun's azimuth), khoảng cách Mặt Trời–Trái Đất và điều kiện khí quyển thay đổi theo mùa."
+  },
+  {
+    "id": 41,
+    "ch": 3,
+    "src": "Bài 3.1",
+    "q": "Phân biệt 3 biến thể công thức chỉ số nước NDWI (Landsat/Sentinel-2), mNDWI và NDWI (MODIS) kèm ứng dụng.",
+    "a": "• NDWI (Landsat/S2) = (Green − NIR)/(Green + NIR): tách mặt nước thoáng.\n• mNDWI = (Green − SWIR)/(Green + SWIR): khử nhiễu công trình đô thị khi tách nước.\n• NDWI (MODIS) = (NIR − SWIR)/(NIR + SWIR): đo độ ẩm tán lá thực vật."
+  },
+  {
+    "id": 42,
+    "ch": 3,
+    "src": "Bài 3.2",
+    "q": "Định nghĩa Phân loại ảnh viễn thám (Image Classification) và liệt kê 5 nội dung chính của quy trình phân loại.",
+    "a": "• Khái niệm: Chuyển giá trị phổ gốc phức tạp của mỗi pixel thành bản đồ chuyên đề (vd bản đồ lớp phủ).\n• 5 nội dung: (1) Chọn sơ đồ phân loại, (2) Chọn dải ảnh tối ưu, (3) Phi giám định, (4) Giám định, (5) Lập luận mờ."
+  },
+  {
+    "id": 43,
+    "ch": 3,
+    "src": "Bài 3.2",
+    "q": "So sánh Phân loại trực quan (Visual Classification) và Phân loại kỹ thuật số (Digital Image Classification).",
+    "a": "• Trực quan: Phụ thuộc kinh nghiệm người giải đoán dựa vào tông màu, độ tương phản, hình dạng, kết cấu...\n• Kỹ thuật số: Máy tính xử lý giá trị phổ từng pixel theo thuật toán Giám định (Supervised) hoặc Phi giám định (Unsupervised)."
+  },
+  {
+    "id": 44,
+    "ch": 3,
+    "src": "Bài 3.2",
+    "q": "So sánh chi tiết quy trình và thuật toán giữa Phân loại Giám định (Supervised) và Phi giám định (Unsupervised).",
+    "a": "• Supervised: Định nghĩa lớp trước → chọn mẫu huấn luyện (training pixels) → tính thống kê → phân loại (vd Maximum Likelihood).\n• Unsupervised: Thuật toán tự phân cụm phổ (vd ISODATA) → đối chiếu thực địa (field check) để đặt tên lớp."
+  },
+  {
+    "id": 45,
+    "ch": 3,
+    "src": "Bài 3.2",
+    "q": "Phân biệt Logic cứng (Hard Logic) và Lập luận mờ (Fuzzy Logic) trong phân loại ảnh; độ phân giải không gian ảnh hưởng thế nào?",
+    "a": "• Hard Logic: Mỗi pixel bị gán cứng vào đúng 1 lớp.\n• Fuzzy Logic: Thừa nhận ranh giới tự nhiên liên tục, 1 pixel có thể thuộc nhiều lớp theo tỷ lệ thành viên.\n• Độ phân giải cao (QuickBird vs Landsat) giảm pixel hỗn hợp và cho bản đồ chi tiết hơn."
+  },
+  {
+    "id": 46,
+    "ch": 3,
+    "src": "Bài 3.2",
+    "q": "Kể tên và nêu đặc điểm 3 phương pháp phân loại dựa trên Mạng nơ-ron nhân tạo (ANN) trong Bài 3.2.",
+    "a": "• MLP (Multilayer Perceptron): Mạng nhận thức đa lớp.\n• KSOM (Kohonen Self-Organizing Map): Bản đồ tự tổ chức Kohonen.\n• KSOM-SA: Bản đồ tự tổ chức Kohonen kết hợp thuật toán tôi mô phỏng (Simulated Annealing)."
+  },
+  {
+    "id": 47,
+    "ch": 3,
+    "src": "Bài 3.3",
+    "q": "Liệt kê 4 bước của giai đoạn Hậu xử lý & Phân tích ảnh (Post-processing Image Data) và giải thích vai trò của lọc Median Filter.",
+    "a": "• 4 bước: (1) Lọc không gian làm mịn, (2) Đánh giá độ chính xác, (3) Phát hiện thay đổi, (4) Tổng hợp dữ liệu & mô hình GIS.\n• Median Filter (3×3, 5×5, 7×7): Khử nhiễu pixel lẻ; cửa sổ lớn làm mịn mạnh nhưng dễ mất chi tiết nhỏ."
+  },
+  {
+    "id": 48,
+    "ch": 3,
+    "src": "Bài 3.3",
+    "q": "Viết công thức tính hệ số Kappa (K_hat — Cohen 1960), giải thích các ký hiệu và ý nghĩa của việc đánh giá độ chính xác.",
+    "a": "• Công thức: K_hat = [N·Σx_ii − Σ(x_i+ · x_+i)] / [N² − Σ(x_i+ · x_+i)].\n• x_ii: số mẫu đúng trên đường chéo chính; x_i+, x_+i: tổng biên hàng/cột i; N: tổng mẫu.\n• Ý nghĩa: Đánh giá độ chính xác từ ma trận sai số có loại trừ trùng khớp ngẫu nhiên."
+  },
+  {
+    "id": 49,
+    "ch": 3,
+    "src": "Bài 3.3",
+    "q": "Trình bày nguyên lý Phát hiện thay đổi (Change Detection) và phân tích ví dụ thực tế (phá rừng Brazil, lũ lụt Bangladesh 2001).",
+    "a": "• Nguyên lý: So sánh ảnh đa thời gian (bước 1 vs bước 2) để định lượng biến động.\n• Ví dụ: Phát hiện phá rừng Brazil (1975–1986–1992), đô thị hóa 30 năm, hay so ảnh Landsat trước/sau lũ Bangladesh 2001 để khoanh vùng ngập và hạ tầng hư hỏng."
+  },
+  {
+    "id": 50,
+    "ch": 3,
+    "src": "Bài 3.3 & Ứng dụng",
+    "q": "Trình bày quy trình khép kín từ Tiền xử lý → Phân loại → Hậu xử lý → Tích hợp GIS cho một bài toán quy hoạch đô thị cụ thể.",
+    "a": "• Tiền xử lý: Chỉnh hình, hiệu chỉnh khí quyển & bức xạ chuỗi ảnh Landsat/Sentinel-2.\n• Phân loại: Tính NDVI/NDBI/mNDWI hoặc phân loại Giám định (MLC/RF) tách đất xây dựng, cây xanh, nước.\n• Hậu xử lý: Lọc Median 3×3, kiểm định Ma trận sai số & Kappa, chạy Change Detection qua nhiều năm và tích hợp GIS đánh giá mở rộng đô thị."
+  }
+];
 
-      // NDVI = (NIR - Red) / (NIR + Red)
-      const ndvi = (nir + r > 0) ? ((nir - r) / (nir + r)).toFixed(2) : "0.00";
-      // NDWI = (Green - NIR) / (Green + NIR)
-      const ndwi = (g + nir > 0) ? ((g - nir) / (g + nir)).toFixed(2) : "0.00";
-      // NDBI = (SWIR - NIR) / (SWIR + NIR)
-      const ndbi = (swir + nir > 0) ? ((swir - nir) / (swir + nir)).toFixed(2) : "0.00";
+    let currentEssayFilter = 'all';
 
-      document.getElementById('res-ndvi').innerText = (ndvi > 0 ? "+" : "") + ndvi;
-      document.getElementById('res-ndwi').innerText = (ndwi > 0 ? "+" : "") + ndwi;
-      document.getElementById('res-ndbi').innerText = (ndbi > 0 ? "+" : "") + ndbi;
-
-      // Identify object
-      const objEl = document.getElementById('res-obj');
-      const badgeEl = document.getElementById('res-badge');
-
-      if (parseFloat(ndvi) > 0.5) {
-        objEl.innerText = "🌿 Thảm thực vật xanh tốt (Dense Vegetation)";
-        objEl.className = "text-sm font-bold text-emerald-700 mt-0.5";
-        badgeEl.innerText = "NDVI Rất Cao";
-        badgeEl.className = "px-2.5 py-1 text-xs font-bold rounded-full bg-emerald-100 text-emerald-800";
-      } else if (parseFloat(ndwi) > 0.1 || (nir < 5 && swir < 5 && g > 5)) {
-        objEl.innerText = "💧 Mặt nước tự nhiên (Water Body)";
-        objEl.className = "text-sm font-bold text-blue-700 mt-0.5";
-        badgeEl.innerText = "NIR/SWIR Hấp Thụ Triệt Để";
-        badgeEl.className = "px-2.5 py-1 text-xs font-bold rounded-full bg-blue-100 text-blue-800";
-      } else if (parseFloat(ndbi) > 0.05) {
-        objEl.innerText = "🏙️ Bề mặt xây dựng / Bê tông đô thị (Built-up)";
-        objEl.className = "text-sm font-bold text-indigo-700 mt-0.5";
-        badgeEl.innerText = "SWIR > NIR (NDBI Dương)";
-        badgeEl.className = "px-2.5 py-1 text-xs font-bold rounded-full bg-indigo-100 text-indigo-800";
-      } else {
-        objEl.innerText = "🏜️ Đất trống / Đất khô cằn (Bare Soil)";
-        objEl.className = "text-sm font-bold text-amber-700 mt-0.5";
-        badgeEl.innerText = "Đường phổ tăng đều";
-        badgeEl.className = "px-2.5 py-1 text-xs font-bold rounded-full bg-amber-100 text-amber-800";
-      }
+    function filterEssays(ch) {
+      currentEssayFilter = ch;
+      document.querySelectorAll('.essay-filter-btn').forEach(btn => {
+        const active = btn.getAttribute('data-ch') === ch;
+        btn.className = active
+          ? 'essay-filter-btn px-3 py-1.5 text-xs font-bold rounded-lg bg-teal-800 text-white transition'
+          : 'essay-filter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#F2F0E8] text-slate-700 hover:bg-[#EAE7DC] transition';
+      });
+      renderEssays();
     }
 
-    function setPreset(type) {
-      if (type === 'veg') {
-        document.getElementById('slider-blue').value = 4;
-        document.getElementById('slider-green').value = 12;
-        document.getElementById('slider-red').value = 5;
-        document.getElementById('slider-nir').value = 58;
-        document.getElementById('slider-swir').value = 18;
-      } else if (type === 'water') {
-        document.getElementById('slider-blue').value = 8;
-        document.getElementById('slider-green').value = 10;
-        document.getElementById('slider-red').value = 4;
-        document.getElementById('slider-nir').value = 1;
-        document.getElementById('slider-swir').value = 0;
-      } else if (type === 'urban') {
-        document.getElementById('slider-blue').value = 18;
-        document.getElementById('slider-green').value = 22;
-        document.getElementById('slider-red').value = 25;
-        document.getElementById('slider-nir').value = 26;
-        document.getElementById('slider-swir').value = 38;
-      } else if (type === 'soil') {
-        document.getElementById('slider-blue').value = 10;
-        document.getElementById('slider-green').value = 16;
-        document.getElementById('slider-red').value = 24;
-        document.getElementById('slider-nir').value = 32;
-        document.getElementById('slider-swir').value = 40;
-      }
-      updateIndices();
-    }
-
-    // Tool 2: SAR Distortions
-    function setDistortion(type) {
-      ['foreshortening', 'layover', 'shadow'].forEach(t => {
-        const b = document.getElementById('btn-dist-' + t);
-        if (t === type) {
-          b.className = "px-3.5 py-1.5 text-xs font-bold rounded-lg bg-amber-600 text-white shadow-xs transition";
-        } else {
-          b.className = "px-3.5 py-1.5 text-xs font-bold rounded-lg bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
-        }
+    function renderEssays() {
+      const container = document.getElementById('essayListContainer');
+      if (!container) return;
+      const kw = (document.getElementById('essaySearchInput')?.value || '').toLowerCase().trim();
+      const filtered = ESSAY_BANK.filter(item => {
+        if (currentEssayFilter !== 'all' && String(item.ch) !== currentEssayFilter) return false;
+        if (kw && !item.q.toLowerCase().includes(kw) && !item.a.toLowerCase().includes(kw) && !item.src.toLowerCase().includes(kw)) return false;
+        return true;
       });
 
-      const canvas = document.getElementById('distortion-canvas');
-      const desc = document.getElementById('distortion-desc');
-
-      if (type === 'foreshortening') {
-        canvas.innerHTML = `
-          <svg viewBox="0 0 300 150" class="w-full h-full">
-            <!-- Satellite Antenna -->
-            <rect x="20" y="20" width="30" height="15" fill="#4f46e5" rx="3" />
-            <path d="M 35 35 L 120 120" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4,4" />
-            <path d="M 35 35 L 170 60" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4,4" />
-            <!-- Mountain Slope -->
-            <polygon points="80,130 170,60 250,130" fill="#cbd5e1" stroke="#475569" stroke-width="2" />
-            <line x1="80" y1="130" x2="170" y2="60" stroke="#dc2626" stroke-width="4" />
-            <text x="100" y="80" fill="#dc2626" font-size="11" font-weight="bold">Sườn nén lại</text>
-            <text x="35" y="15" fill="#4f46e5" font-size="10" font-weight="bold">Radar (Slant range)</text>
-          </svg>
-        `;
-        desc.innerHTML = `
-          <div class="font-bold text-slate-900 text-sm mb-1">1. Foreshortening (Nén ép chiều dài sườn dốc):</div>
-          <p>• <strong>Điều kiện:</strong> Xảy ra khi sườn núi dốc thoai thoải hướng về phía anten radar (fore-slope).</p>
-          <p>• <strong>Cơ chế cự ly nghiêng:</strong> Tín hiệu từ đỉnh và chân núi đến radar gần như cùng lúc vì chênh lệch khoảng cách rất nhỏ.</p>
-          <p>• <strong>Hình ảnh hiển thị:</strong> Sườn dốc bị thu ngắn lại rõ rệt so với bản đồ mặt bằng thực tế, độ sáng pixel tăng vọt do năng lượng dồn nén vào một diện tích hẹp.</p>
-        `;
-      } else if (type === 'layover') {
-        canvas.innerHTML = `
-          <svg viewBox="0 0 300 150" class="w-full h-full">
-            <!-- Radar -->
-            <rect x="20" y="20" width="30" height="15" fill="#4f46e5" rx="3" />
-            <!-- Steep Cliff -->
-            <polygon points="120,130 140,40 260,130" fill="#cbd5e1" stroke="#475569" stroke-width="2" />
-            <!-- Ray to top arrives first -->
-            <line x1="35" y1="35" x2="140" y2="40" stroke="#dc2626" stroke-width="2.5" />
-            <line x1="35" y1="35" x2="120" y2="130" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4,4" />
-            <text x="40" y="70" fill="#dc2626" font-size="10" font-weight="bold">Đỉnh tới trước chân!</text>
-            <text x="145" y="45" fill="#dc2626" font-size="11" font-weight="bold">Đỉnh đổ về Radar</text>
-          </svg>
-        `;
-        desc.innerHTML = `
-          <div class="font-bold text-slate-900 text-sm mb-1">2. Layover (Đổ ngược sườn dốc về phía radar):</div>
-          <p>• <strong>Điều kiện:</strong> Xảy ra khi độ dốc địa hình lớn hơn góc tới của tia radar (&alpha; &gt; &theta;), thường gặp ở vách đá dựng đứng hoặc nhà cao tầng chọc trời.</p>
-          <p>• <strong>Cơ chế:</strong> Sóng chạm tới đỉnh trước khi chạm tới chân núi &rarr; Cảm biến ghi nhận tín hiệu từ đỉnh sớm hơn chân.</p>
-          <p>• <strong>Hình ảnh hiển thị:</strong> Đỉnh núi/nóc nhà bị đảo ngược vị trí, hiển thị đè lên phía trước chân công trình, làm đối tượng như bị lật úp/đổ nghiêng về phía trạm radar.</p>
-        `;
-      } else if (type === 'shadow') {
-        canvas.innerHTML = `
-          <svg viewBox="0 0 300 150" class="w-full h-full">
-            <!-- Radar -->
-            <rect x="20" y="20" width="30" height="15" fill="#4f46e5" rx="3" />
-            <!-- Mountain -->
-            <polygon points="60,130 130,50 200,130" fill="#cbd5e1" stroke="#475569" stroke-width="2" />
-            <!-- Tangent Ray -->
-            <line x1="35" y1="35" x2="270" y2="130" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4,4" />
-            <!-- Shadow area -->
-            <polygon points="130,50 200,130 270,130" fill="#0f172a" opacity="0.85" />
-            <text x="175" y="115" fill="#ffffff" font-size="10" font-weight="bold">Shadow (Vùng đen)</text>
-          </svg>
-        `;
-        desc.innerHTML = `
-          <div class="font-bold text-slate-900 text-sm mb-1">3. Radar Shadow (Bóng khuất radar):</div>
-          <p>• <strong>Điều kiện:</strong> Xảy ra ở sườn sau khuất bóng của núi cao hoặc phía sau các tòa nhà cao tầng đô thị (back-slope).</p>
-          <p>• <strong>Cơ chế:</strong> Chùm tia radar bị đỉnh núi che chắn hoàn toàn, không thể chiếu tới bề mặt phía sau.</p>
-          <p>• <strong>Hình ảnh hiển thị:</strong> Không có bất kỳ tín hiệu phản hồi nào trở về cảm biến &rarr; Xuất hiện vùng <strong>đen kịt hoàn toàn (Zero backscatter)</strong> trên ảnh, mất hoàn toàn dữ liệu bề mặt.</p>
-        `;
+      container.innerHTML = '';
+      if (filtered.length === 0) {
+        container.innerHTML = '<div class="bg-white border border-[#DDDAD0] rounded-xl p-8 text-center text-xs text-slate-500">Không tìm thấy câu tự luận phù hợp từ khóa.</div>';
+        return;
       }
+
+      const chStyles = {
+        1: 'bg-blue-50 text-blue-800 border-blue-200',
+        2: 'bg-violet-50 text-violet-800 border-violet-200',
+        3: 'bg-emerald-50 text-emerald-800 border-emerald-200'
+      };
+
+      filtered.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'bg-white border border-[#DDDAD0] rounded-xl p-4 sm:p-5 transition hover:border-teal-700/40';
+        card.innerHTML = `
+          <div class="flex items-start justify-between gap-4">
+            <div class="space-y-1.5">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="font-mono text-xs font-bold text-teal-800">CÂU ${String(item.id).padStart(2, '0')}</span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-bold border ${chStyles[item.ch]}">Chương ${item.ch}</span>
+                <span class="font-mono text-[10px] text-slate-500">${item.src}</span>
+              </div>
+              <p class="text-sm font-bold text-slate-900 leading-snug">${item.q}</p>
+            </div>
+            <button onclick="toggleAnswer('essay-ans-${item.id}')" class="px-3 py-1.5 bg-[#F5F4EF] border border-[#DDDAD0] text-teal-900 hover:bg-teal-50 hover:border-teal-700 text-xs font-bold rounded-lg transition shrink-0">
+              Xem dàn bài
+            </button>
+          </div>
+          <div id="essay-ans-${item.id}" class="essay-answer-box hidden mt-3.5 pt-3.5 border-t border-[#EAE7DC] text-xs text-slate-700 whitespace-pre-line leading-relaxed bg-[#FCFBF8] p-3.5 rounded-lg">
+            ${item.a}
+          </div>
+        `;
+        container.appendChild(card);
+      });
     }
 
-    // Tool 3: EM Wave Calculator
-    function calculateWave() {
-      const lambdaUm = parseFloat(document.getElementById('calc-lambda').value) || 0.5;
-      const lambdaM = lambdaUm * 1e-6;
-      const c = 3e8;
-
-      // f = c / lambda
-      const freqHz = c / lambdaM;
-      const freqTHz = (freqHz / 1e12).toFixed(2);
-      document.getElementById('calc-freq').value = freqTHz + " THz";
-
-      // Wien: T = 3000 / lambda_um
-      const tempK = (3000 / lambdaUm).toFixed(1);
-      document.getElementById('calc-temp').value = tempK + " K";
-
-      const bandEl = document.getElementById('calc-band');
-      if (lambdaUm < 0.4) {
-        bandEl.innerHTML = "Dải quang phổ: <strong>Tử ngoại (UV)</strong> • Đặc điểm: Bị tầng ozone hấp thụ hầu hết, ít dùng viễn thám Trái Đất.";
-      } else if (lambdaUm <= 0.7) {
-        bandEl.innerHTML = "Dải quang phổ: <strong>Khả kiến (Visible - 0.4 - 0.7 µm)</strong> • Đặc điểm: Mắt người thấy được, dùng ảnh màu thực RGB (Landsat, Sentinel-2).";
-      } else if (lambdaUm <= 1.1) {
-        bandEl.innerHTML = "Dải quang phổ: <strong>Cận hồng ngoại (NIR - 0.7 - 1.1 µm)</strong> • Đặc điểm: Cây phản xạ cực mạnh, nước hấp thụ hoàn toàn, tính chỉ số NDVI.";
-      } else if (lambdaUm <= 3.0) {
-        bandEl.innerHTML = "Dải quang phổ: <strong>Hồng ngoại sóng ngắn (SWIR - 1.1 - 3.0 µm)</strong> • Đặc điểm: Nhạy độ ẩm cây/đất, phân biệt mây và tuyết, chỉ số NDBI đô thị.";
-      } else if (lambdaUm <= 14.0) {
-        bandEl.innerHTML = "Dải quang phổ: <strong>Hồng ngoại nhiệt (TIR - 8 - 14 µm)</strong> • Đặc điểm: Đo nhiệt độ bề mặt đất LST, đảo nhiệt đô thị SUHI, cháy rừng.";
-      } else {
-        bandEl.innerHTML = "Dải quang phổ: <strong>Vi sóng / Radar Microwave (> 1 mm)</strong> • Đặc điểm: Xuyên mây, xuyên mưa, hoạt động 24/7, đo ngập lụt, sụt lún InSAR.";
-      }
+    function toggleAllEssays(open) {
+      document.querySelectorAll('.essay-answer-box').forEach(el => {
+        if (open) el.classList.remove('hidden');
+        else el.classList.add('hidden');
+      });
     }
 
+    const PDF_LECTURES = [
+      { ch: 1, code: '1.1', title: 'Viễn thám & Lịch sử phát triển', path: 'Chuong 1/RSWRE1.1-RS_and_History.pdf' },
+      { ch: 1, code: '1.2', title: 'Cơ sở vật lý của Viễn thám', path: 'Chuong 1/RSWRE1.2-Physical_Principles_of_RS.pdf' },
+      { ch: 1, code: '1.3', title: 'Bộ cảm biến và Vật mang', path: 'Chuong 1/RSWRE1.3-Sensors_and_Platforms.pdf' },
+      { ch: 1, code: '1.4', title: 'Độ phân giải dữ liệu Viễn thám', path: 'Chuong 1/RSWRE1.4-Resolutions.pdf' },
+      { ch: 1, code: '1.5', title: 'Quỹ đạo và Hệ thống Viễn thám', path: 'Chuong 1/RSWRE1.5-Orbits_and_RS_system.pdf' },
+      { ch: 2, code: '2.1', title: 'Viễn thám Quang học (Optical RS)', path: 'Chuong 2/RSWRE2.1-Optical RS.pdf' },
+      { ch: 2, code: '2.2', title: 'Viễn thám Quang chủ động — LiDAR', path: 'Chuong 2/RSWRE2.2-LiDAR.pdf' },
+      { ch: 2, code: '2.3', title: 'Viễn thám Hồng ngoại nhiệt (TIR)', path: 'Chuong 2/RSWRE2.3-Thermal_Infrared_RS.pdf' },
+      { ch: 2, code: '2.4', title: 'Viễn thám Vi sóng Bị động', path: 'Chuong 2/RSWRE2.4-Passive_Microwave_RS.pdf' },
+      { ch: 2, code: '2.5', title: 'Viễn thám Radar Chủ động (SAR)', path: 'Chuong 2/RSWRE2.5-Radar_RS.pdf' },
+      { ch: 3, code: '3.1', title: 'Tiền xử lý & Hiệu chỉnh ảnh', path: 'Chuong 3/RSWRE3.1-Preprocessing Image Data.pdf' },
+      { ch: 3, code: '3.2', title: 'Các phương pháp Phân loại ảnh', path: 'Chuong 3/RSWRE3.2-Image processing.pdf' },
+      { ch: 3, code: '3.3', title: 'Hậu xử lý & Phân tích ảnh', path: 'Chuong 3/RSWRE3.3-Postprocessing Image Data.pdf' }
+    ];
+
+    let activePdfPath = PDF_LECTURES[0].path;
+
+    function renderPdfList() {
+      const container = document.getElementById('pdfListContainer');
+      if (!container) return;
+      container.innerHTML = '';
+
+      [1, 2, 3].forEach(ch => {
+        const chNames = {
+          1: 'Chương 1: Cảm biến, Vật mang & Hệ thống',
+          2: 'Chương 2: Nguồn dữ liệu Viễn thám',
+          3: 'Chương 3: Kỹ thuật Xử lý & Phân tích'
+        };
+        const group = document.createElement('div');
+        group.className = 'space-y-1.5';
+        group.innerHTML = `<div class="font-mono text-[11px] font-bold uppercase tracking-wider text-teal-800 px-1 pt-1">${chNames[ch]}</div>`;
+
+        PDF_LECTURES.filter(p => p.ch === ch).forEach(item => {
+          const isSelected = item.path === activePdfPath;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = isSelected
+            ? 'w-full text-left px-3 py-2.5 rounded-lg border-2 border-teal-700 bg-teal-50/60 text-teal-950 transition flex items-center justify-between gap-2'
+            : 'w-full text-left px-3 py-2.5 rounded-lg border border-[#DDDAD0] bg-[#FCFBF8] hover:border-teal-600/50 text-slate-800 transition flex items-center justify-between gap-2';
+          btn.onclick = () => selectPdfLecture(item.path);
+          btn.innerHTML = `
+            <div class="min-w-0">
+              <div class="font-mono text-[10px] font-bold ${isSelected ? 'text-teal-700' : 'text-slate-400'}">RSWRE ${item.code}</div>
+              <div class="text-xs font-semibold truncate">${item.title}</div>
+            </div>
+            <span class="font-mono text-[10px] px-1.5 py-0.5 rounded ${isSelected ? 'bg-teal-800 text-white' : 'bg-[#EAE7DC] text-slate-600'}">PDF</span>
+          `;
+          group.appendChild(btn);
+        });
+        container.appendChild(group);
+      });
+    }
+
+    function selectPdfLecture(path) {
+      activePdfPath = path;
+      const item = PDF_LECTURES.find(p => p.path === path) || PDF_LECTURES[0];
+      const encoded = encodeURI(item.path);
+      const frame = document.getElementById('pdf-viewer-frame');
+      if (frame) frame.src = encoded;
+      const openLink = document.getElementById('pdf-open-newtab');
+      if (openLink) openLink.href = encoded;
+      const dlLink = document.getElementById('pdf-download-link');
+      if (dlLink) dlLink.href = encoded;
+      const badge = document.getElementById('pdf-current-badge');
+      if (badge) badge.textContent = `CHƯƠNG ${item.ch}`;
+      const title = document.getElementById('pdf-current-title');
+      if (title) title.textContent = `RSWRE ${item.code} — ${item.title}`;
+      const pathEl = document.getElementById('pdf-current-path');
+      if (pathEl) pathEl.textContent = item.path;
+      renderPdfList();
+    }
 
     // =========================================================================
     // 90-QUESTION BANK & INTERACTIVE QUIZ ENGINE (CHƯƠNG 1, 2 & 3)
@@ -2184,24 +2182,24 @@
     "source": "Bài 1.1 - RS & History",
     "q": "Định nghĩa chính xác nhất về Viễn thám (Remote Sensing) là gì?",
     "options": [
-      "Khoa học sử dụng các thiết bị cảm biến để thu nhận từ xa thông tin về các đối tượng, hiện tượng trên Trái Đất mà không tiếp xúc trực tiếp",
+      "Khoa học dùng cảm biến thu nhận thông tin từ xa về đối tượng trên Trái Đất",
       "Kỹ thuật đo đạc địa chính trực tiếp bằng máy toàn đạc điện tử tại thực địa",
-      "Phương pháp vẽ bản đồ giấy thủ công dựa trên số liệu điều tra dân số",
-      "Hệ thống lưu trữ cơ sở dữ liệu quan hệ không gian trên máy chủ"
+      "Phương pháp vẽ bản đồ giấy thủ công dựa trên số liệu điều tra dân số định kỳ",
+      "Hệ thống lưu trữ và truy vấn cơ sở dữ liệu quan hệ không gian trên máy chủ"
     ],
     "answer": 0,
-    "explain": "Theo Bài 1.1, viễn thám là khoa học sử dụng cảm biến thu nhận thông tin từ xa (không tiếp xúc trực tiếp) về các đối tượng, hiện tượng trên Trái Đất."
+    "explain": "Theo Bài 1.1, viễn thám là khoa học sử dụng cảm biến thu nhận từ xa các thông tin về đối tượng, hiện tượng trên Trái Đất."
   },
   {
     "id": 2,
     "chapter": 1,
     "source": "Bài 1.1 - RS & History",
-    "q": "Bức ảnh không ảnh đầu tiên trong lịch sử viễn thám được chụp vào năm 1858 tại Paris bởi ai?",
+    "q": "Bức ảnh không ảnh đầu tiên năm 1858 tại Paris được chụp bởi ai?",
     "options": [
-      "Nadar (Gaspard-Félix Tournachon) từ khinh khí cầu",
-      "Alfred Maul bằng tên lửa",
+      "Nadar từ khinh khí cầu",
+      "Alfred Maul bằng tên lửa đẩy",
       "Quân đoàn bồ câu Bavarian",
-      "Phi hành đoàn tàu Apollo 8"
+      "Phi hành đoàn tàu vũ trụ Apollo 8"
     ],
     "answer": 0,
     "explain": "Năm 1858, Nadar (Gaspard-Félix Tournachon) đã chụp bức ảnh không ảnh đầu tiên tại Paris từ khinh khí cầu."
@@ -2210,12 +2208,12 @@
     "id": 3,
     "chapter": 1,
     "source": "Bài 1.1 - RS & History",
-    "q": "Vệ tinh đầu tiên chụp ảnh quan trắc Trái Đất phục vụ dự báo thời tiết vào năm 1960 có tên là gì?",
+    "q": "Vệ tinh đầu tiên chụp ảnh quan trắc Trái Đất phục vụ dự báo thời tiết năm 1960 là gì?",
     "options": [
       "TIROS-1",
-      "Landsat-1",
-      "Sentinel-1",
-      "Himawari-8"
+      "Landsat-1 (ERTS-1)",
+      "Sentinel-1A (Copernicus)",
+      "Himawari-8 (JMA)"
     ],
     "answer": 0,
     "explain": "Năm 1960, TIROS-1 truyền về bức ảnh vệ tinh đầu tiên quan trắc Trái Đất phục vụ dự báo thời tiết."
@@ -2224,12 +2222,12 @@
     "id": 4,
     "chapter": 1,
     "source": "Bài 1.1 - RS & History",
-    "q": "Bức ảnh nổi tiếng 'Earthrise' chụp Trái Đất mọc lên từ chân trời Mặt Trăng năm 1968 do tàu vũ trụ nào thực hiện?",
+    "q": "Bức ảnh nổi tiếng 'Earthrise' năm 1968 do tàu vũ trụ nào thực hiện?",
     "options": [
       "Apollo 8",
-      "Tên lửa V2",
-      "TIROS-1",
-      "ICESat-1"
+      "Tên lửa V2 (1947)",
+      "Vệ tinh TIROS-1",
+      "Vệ tinh ICESat-1"
     ],
     "answer": 0,
     "explain": "Năm 1968, tàu vũ trụ Apollo 8 chụp bức ảnh kinh điển 'Earthrise'."
@@ -2238,7 +2236,7 @@
     "id": 5,
     "chapter": 1,
     "source": "Bài 1.2 - Physical Principles",
-    "q": "Một sóng điện từ có bước sóng λ = 0.3 m truyền trong chân không (c = 3×10⁸ m/s). Tần số dao động f của sóng này là bao nhiêu?",
+    "q": "Một sóng điện từ có bước sóng λ = 0.3 m truyền trong chân không (c = 3×10⁸ m/s). Tần số f là bao nhiêu?",
     "options": [
       "1 GHz (1×10⁹ Hz)",
       "100 MHz (1×10⁸ Hz)",
@@ -2246,18 +2244,18 @@
       "0.9 GHz (9×10⁸ Hz)"
     ],
     "answer": 0,
-    "explain": "Áp dụng c = λ·f ⇒ f = c / λ = (3×10⁸) / 0.3 = 1×10⁹ Hz = 1 GHz (ví dụ trực tiếp trong slide Bài 1.2)."
+    "explain": "Áp dụng c = λ·f ⇒ f = c / λ = (3×10⁸) / 0.3 = 1×10⁹ Hz = 1 GHz."
   },
   {
     "id": 6,
     "chapter": 1,
     "source": "Bài 1.2 - Physical Principles",
-    "q": "Theo thuyết lượng tử Planck (E = h·f = h·c/λ), mối quan hệ giữa bước sóng λ, tần số f và năng lượng photon E là gì?",
+    "q": "Theo thuyết lượng tử Planck (E = h·f = h·c/λ), mối quan hệ giữa bước sóng λ, tần số f và năng lượng E là gì?",
     "options": [
-      "Bước sóng càng ngắn thì tần số càng cao và năng lượng photon càng lớn",
-      "Bước sóng càng dài thì tần số càng cao và năng lượng photon càng lớn",
-      "Bước sóng càng ngắn thì năng lượng photon càng nhỏ",
-      "Năng lượng photon không phụ thuộc vào bước sóng hay tần số"
+      "Bước sóng càng ngắn, tần số và năng lượng càng lớn",
+      "Bước sóng càng dài, tần số và năng lượng photon càng lớn",
+      "Bước sóng càng ngắn thì năng lượng photon lại càng nhỏ",
+      "Năng lượng photon hoàn toàn độc lập với bước sóng và tần số"
     ],
     "answer": 0,
     "explain": "Do E = h·c/λ, bước sóng λ tỉ lệ nghịch với tần số f và năng lượng photon E."
@@ -2266,12 +2264,12 @@
     "id": 7,
     "chapter": 1,
     "source": "Bài 1.2 - Physical Principles",
-    "q": "Theo quy luật chuyển dịch Wien (λ_max × T ≈ 3000 µm·K), bước sóng bức xạ cực đại của cơ thể người (37°C ≈ 310 K) rơi vào khoảng nào?",
+    "q": "Theo quy luật Wien (λ_max × T ≈ 3000 µm·K), bước sóng bức xạ cực đại của cơ thể người (37°C ≈ 310 K) khoảng bao nhiêu?",
     "options": [
-      "Khoảng 10 µm (dải hồng ngoại nhiệt TIR)",
-      "Khoảng 0.5 µm (dải ánh sáng khả kiến)",
-      "Khoảng 1.5 µm (dải hồng ngoại sóng ngắn SWIR)",
-      "Khoảng 30 cm (dải vi sóng L-band)"
+      "Khoảng 10 µm (hồng ngoại nhiệt)",
+      "Khoảng 0.5 µm (ánh sáng khả kiến)",
+      "Khoảng 1.5 µm (hồng ngoại sóng ngắn)",
+      "Khoảng 30 cm (vi sóng băng L)"
     ],
     "answer": 0,
     "explain": "λ_max = 3000 / (37 + 273) ≈ 9.68 ≈ 10 µm, nằm trong cửa sổ hồng ngoại nhiệt (7–14 µm)."
@@ -2280,26 +2278,26 @@
     "id": 8,
     "chapter": 1,
     "source": "Bài 1.2 - Physical Principles",
-    "q": "Theo quy luật chuyển dịch Wien, khi nhiệt độ tuyệt đối T của một vật thể tăng lên thì cực trị bức xạ λ_max của vật sẽ thay đổi như thế nào?",
+    "q": "Theo quy luật chuyển dịch Wien, khi nhiệt độ T của vật tăng lên thì cực trị bức xạ λ_max thay đổi thế nào?",
     "options": [
-      "Chuyển dịch về phía bước sóng ngắn hơn",
-      "Chuyển dịch về phía bước sóng dài hơn",
-      "Không thay đổi bước sóng cực đại",
+      "Dịch về bước sóng ngắn hơn",
+      "Dịch chuyển về phía bước sóng dài hơn",
+      "Giữ nguyên không đổi theo nhiệt độ",
       "Chuyển hoàn toàn sang vùng sóng radio"
     ],
     "answer": 0,
-    "explain": "Vì λ_max = 3000 / T tỉ lệ nghịch với T, nên T càng cao thì λ_max càng ngắn (vd Mặt Trời ~6000 K có λ_max ≈ 0.5 µm)."
+    "explain": "Vì λ_max = 3000 / T tỉ lệ nghịch với T, nên T càng cao thì λ_max càng ngắn."
   },
   {
     "id": 9,
     "chapter": 1,
     "source": "Bài 1.2 - Physical Principles",
-    "q": "Khoảng bước sóng của dải ánh sáng nhìn thấy (Visible) gồm Blue, Green, Red lần lượt là:",
+    "q": "Khoảng bước sóng của dải ánh sáng nhìn thấy (Visible) trong Bài 1.2 là:",
     "options": [
-      "0.4 – 0.7 µm (Blue: 0.4–0.5, Green: 0.5–0.6, Red: 0.6–0.7 µm)",
-      "0.7 – 3.0 µm (Blue: 0.7–1.0, Green: 1.0–2.0, Red: 2.0–3.0 µm)",
-      "0.1 – 0.4 µm (Blue: 0.1–0.2, Green: 0.2–0.3, Red: 0.3–0.4 µm)",
-      "7.0 – 14.0 µm (Blue: 7–9, Green: 9–11, Red: 11–14 µm)"
+      "0.4 – 0.7 µm",
+      "0.7 – 3.0 µm (cận hồng ngoại)",
+      "0.1 – 0.4 µm (tia cực tím UV)",
+      "7.0 – 14.0 µm (hồng ngoại nhiệt)"
     ],
     "answer": 0,
     "explain": "Slide Bài 1.2: Visible = 0.4–0.7 µm (Blue 0.4–0.5 µm, Green 0.5–0.6 µm, Red 0.6–0.7 µm)."
@@ -2308,7 +2306,7 @@
     "id": 10,
     "chapter": 1,
     "source": "Bài 1.2 - Physical Principles",
-    "q": "Trong bài giảng Bài 1.2, vùng sóng Radar / Vi sóng (Microwave) có khoảng bước sóng là bao nhiêu?",
+    "q": "Trong bài giảng Bài 1.2, vùng sóng Radar / Vi sóng (Microwave) nằm trong khoảng bước sóng nào?",
     "options": [
       "Từ 1 mm đến 1 m",
       "Từ 0.4 µm đến 0.7 µm",
@@ -2322,15 +2320,15 @@
     "id": 11,
     "chapter": 1,
     "source": "Bài 1.2 & 2.1 - Atmospheric Interaction",
-    "q": "Hiện tượng tán xạ nào xảy ra khi kích thước hạt khí quyển nhỏ hơn rất nhiều so với bước sóng (d ≪ λ) và giải thích vì sao bầu trời ban ngày có màu xanh dương?",
+    "q": "Tán xạ nào xảy ra khi kích thước hạt nhỏ hơn rất nhiều bước sóng (d ≪ λ) và làm bầu trời có màu xanh dương?",
     "options": [
-      "Tán xạ Rayleigh (I tỉ lệ nghịch với λ⁴)",
-      "Tán xạ Mie (d ≈ λ)",
+      "Tán xạ Rayleigh (I ~ 1/λ⁴)",
+      "Tán xạ Mie (khi hạt d ≈ λ)",
       "Tán xạ không chọn lọc (d ≫ λ)",
-      "Hiện tượng khúc xạ Snell"
+      "Khúc xạ ánh sáng theo định luật Snell"
     ],
     "answer": 0,
-    "explain": "Tán xạ Rayleigh do phân tử khí (N₂, O₂) có d ≪ λ, cường độ tỉ lệ 1/λ⁴ nên ánh sáng xanh dương (λ ngắn) bị tán xạ mạnh nhất."
+    "explain": "Tán xạ Rayleigh do phân tử khí (N₂, O₂) có d ≪ λ, cường độ tỉ lệ 1/λ⁴ nên ánh sáng xanh dương bị tán xạ mạnh nhất."
   },
   {
     "id": 12,
@@ -2338,13 +2336,13 @@
     "source": "Bài 1.2 & 2.1 - Atmospheric Interaction",
     "q": "Vì sao mây và sương mù có màu trắng trên ảnh vệ tinh quang học?",
     "options": [
-      "Do tán xạ không chọn lọc (d ≫ λ): giọt nước tán xạ đều mọi bước sóng Blue, Green, Red như nhau",
-      "Do tán xạ Rayleigh chỉ tán xạ ánh sáng đỏ",
-      "Do tầng Ozone hấp thụ toàn bộ tia cực tím",
-      "Do hiện tượng phản xạ gương của hơi nước"
+      "Tán xạ không chọn lọc đều mọi bước sóng",
+      "Tán xạ Rayleigh chỉ tán xạ riêng ánh sáng đỏ",
+      "Tầng Ozone hấp thụ toàn bộ tia cực tím UV",
+      "Phản xạ gương hoàn toàn của hơi nước tầng cao"
     ],
     "answer": 0,
-    "explain": "Giọt nước mây có đường kính lớn hơn rất nhiều bước sóng khả kiến (d ≫ λ), gây tán xạ không chọn lọc (tán xạ đều R, G, B tạo màu trắng)."
+    "explain": "Giọt nước mây có đường kính d ≫ λ nên gây tán xạ không chọn lọc, tán xạ đều R, G, B tạo màu trắng."
   },
   {
     "id": 13,
@@ -2352,13 +2350,13 @@
     "source": "Bài 1.2 & 2.1 - Atmospheric Interaction",
     "q": "Ba chất khí chính gây hấp thụ mạnh bức xạ điện từ trong khí quyển là gì?",
     "options": [
-      "Ozone (O₃), Carbon dioxide (CO₂) và Hơi nước (H₂O)",
-      "Nitơ (N₂), Argon (Ar) và Heli (He)",
-      "Oxy (O₂), Neon (Ne) và Hydro (H₂)",
+      "Ozone (O₃), CO₂ và Hơi nước (H₂O)",
+      "Nitơ (N₂), Argon (Ar) và khí Heli (He)",
+      "Oxy (O₂), Neon (Ne) và khí Hydro (H₂)",
       "Mêtan (CH₄), Nitơ (N₂) và Lưu huỳnh (S)"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.1: Ba tác nhân hấp thụ chính trong khí quyển là O₃ (hấp thụ UV), CO₂ (hấp thụ TIR) và H₂O (hấp thụ mạnh NIR/SWIR)."
+    "explain": "Slide Bài 2.1: Ba tác nhân hấp thụ chính là O₃ (hấp thụ UV), CO₂ (hấp thụ TIR) và H₂O (hấp thụ mạnh NIR/SWIR)."
   },
   {
     "id": 14,
@@ -2366,38 +2364,38 @@
     "source": "Bài 1.2 & 2.1 - Atmospheric Interaction",
     "q": "Khái niệm 'Cửa sổ khí quyển' (Atmospheric Windows) trong viễn thám là gì?",
     "options": [
-      "Các dải bước sóng mà khí quyển trong suốt nhất (hấp thụ rất ít), cho phép cảm biến thu nhận bức xạ truyền qua",
-      "Các dải bước sóng bị khí quyển hấp thụ hoàn toàn 100%",
-      "Khoảng thời gian ban ngày không có mây che phủ",
-      "Vùng không gian phía trên tầng bình lưu nơi vệ tinh bay"
+      "Dải bước sóng ít bị khí quyển hấp thụ nhất",
+      "Dải bước sóng bị khí quyển hấp thụ hoàn toàn",
+      "Khoảng thời gian ban ngày trời quang không có mây",
+      "Vùng không gian phía trên tầng bình lưu của vệ tinh"
     ],
     "answer": 0,
-    "explain": "Cửa sổ khí quyển là những vùng bước sóng ít bị hấp thụ nhất (vd 0.4–0.7 µm, 8–14 µm, >1 mm); cảm biến viễn thám phải hoạt động trong các cửa sổ này."
+    "explain": "Cửa sổ khí quyển là những vùng bước sóng ít bị hấp thụ nhất (0.4–0.7 µm, 8–14 µm, >1 mm)."
   },
   {
     "id": 15,
     "chapter": 1,
     "source": "Bài 1.2 - Atmospheric Interaction",
-    "q": "Sự khác biệt bản chất nhất giữa Phản xạ (Reflection) và Tán xạ (Scattering) trong viễn thám quang học là gì?",
+    "q": "Sự khác biệt bản chất nhất giữa Phản xạ (Reflection) và Tán xạ (Scattering) là gì?",
     "options": [
-      "Phản xạ xảy ra tại bề mặt vật thể là tín hiệu hữu ích chính; Tán xạ xảy ra trong thể tích khí quyển theo mọi hướng và là nhiễu làm mờ ảnh",
-      "Phản xạ luôn là nhiễu cần loại bỏ; Tán xạ là tín hiệu chính dùng để giải đoán lớp phủ",
-      "Phản xạ chỉ xảy ra với sóng Radar; Tán xạ chỉ xảy ra với ánh sáng khả kiến",
-      "Phản xạ và tán xạ hoàn toàn giống nhau về bản chất vật lý"
+      "Phản xạ tại bề mặt vật thể là tín hiệu; tán xạ trong khí quyển là nhiễu",
+      "Phản xạ luôn là nhiễu khí quyển; tán xạ là tín hiệu giải đoán lớp phủ",
+      "Phản xạ chỉ xảy ra với sóng Radar; tán xạ chỉ xảy ra với tia hồng ngoại",
+      "Phản xạ và tán xạ hoàn toàn đồng nhất về cơ chế truyền năng lượng"
     ],
     "answer": 0,
-    "explain": "Phản xạ xảy ra ở mặt phân cách đối tượng (mang thông tin lớp phủ), còn tán xạ xảy ra khi sóng va chạm hạt/phân tử trong khí quyển (gây nhiễu mờ)."
+    "explain": "Phản xạ xảy ra ở bề mặt đối tượng (tín hiệu hữu ích), còn tán xạ xảy ra trong khí quyển (gây nhiễu mờ)."
   },
   {
     "id": 16,
     "chapter": 1,
     "source": "Bài 1.3 - Sensors & Platforms",
-    "q": "Hệ thống cảm biến nào sau đây thuộc nhóm Viễn thám Chủ động (Active Remote Sensing)?",
+    "q": "Nhóm cảm biến nào sau đây thuộc Viễn thám Chủ động (Active Remote Sensing)?",
     "options": [
-      "SAR (Synthetic Aperture Radar), LiDAR và Radar Altimeter",
+      "SAR, LiDAR và Radar Altimeter",
       "Landsat 8 OLI, Sentinel-2 MSI và Thermal Scanner",
-      "MODIS, AVHRR và Passive Microwave Radiometer (SMAP/SMOS)",
-      "Máy ảnh kỹ thuật số quang học và quang phổ kế hình ảnh (Imaging Spectrometer)"
+      "MODIS, AVHRR và Passive Microwave Radiometer",
+      "Máy ảnh quang học số và quang phổ kế hình ảnh"
     ],
     "answer": 0,
     "explain": "Cảm biến chủ động tự phát xung năng lượng nhân tạo rồi thu tín hiệu phản hồi: SAR, LiDAR, Radar Altimeter."
@@ -2414,46 +2412,46 @@
       "Radio Atmospheric Distortion And Reflection; Light Diffusion And Resolution"
     ],
     "answer": 0,
-    "explain": "Slide Bài 1.3: RADAR = RAdio Detecting And Ranging; LiDAR = LIght Detection And Ranging (và SONAR = SOund Navigation And Ranging)."
+    "explain": "Slide Bài 1.3: RADAR = RAdio Detecting And Ranging; LiDAR = LIght Detection And Ranging."
   },
   {
     "id": 18,
     "chapter": 1,
     "source": "Bài 1.3 - Sensors & Platforms",
-    "q": "So sánh cơ chế quét Whiskbroom (across-track) và Pushbroom (along-track), nhận định nào ĐÚNG?",
+    "q": "So sánh cơ chế quét Whiskbroom và Pushbroom, nhận định nào ĐÚNG?",
     "options": [
-      "Landsat 4/5/7 dùng Whiskbroom (gương quét ngang); Landsat 8/9 và Sentinel-2 dùng Pushbroom (mảng detector quét dọc)",
-      "Landsat 8 dùng Whiskbroom còn Landsat 5 dùng Pushbroom",
-      "Whiskbroom không có bộ phận cơ khí chuyển động nên bền hơn Pushbroom",
+      "Landsat 4/5/7 dùng Whiskbroom; Landsat 8/9 dùng Pushbroom",
+      "Landsat 8 dùng Whiskbroom còn Landsat 5/7 dùng Pushbroom",
+      "Whiskbroom không có bộ phận cơ khí nên bền hơn Pushbroom",
       "Pushbroom có tỷ số tín hiệu trên nhiễu (SNR) thấp hơn Whiskbroom"
     ],
     "answer": 0,
-    "explain": "Slide Bài 1.3: Landsat 4/5/7 dùng whisk broom (across track), Landsat 8 nâng cấp lên push broom (along track) có SNR cao và ít hỏng cơ khí."
+    "explain": "Slide Bài 1.3: Landsat 4/5/7 dùng whisk broom (across track), Landsat 8 nâng cấp lên push broom (along track)."
   },
   {
     "id": 19,
     "chapter": 1,
     "source": "Bài 1.3 - Sensors & Platforms",
-    "q": "Trên ảnh Radar (SAR), hiện tượng đỉnh núi hoặc nóc tòa nhà cao tầng hiển thị đè lên phía trước chân công trình (như bị đổ gục về phía anten) được gọi là gì?",
+    "q": "Trên ảnh SAR, hiện tượng đỉnh núi hoặc nóc nhà cao hiển thị đè lên trước chân công trình gọi là gì?",
     "options": [
-      "Layover (Biến dạng lật đổ)",
-      "Foreshortening (Biến dạng rút ngắn)",
-      "Radar Shadow (Bóng khuất radar)",
-      "Orthorectification (Chỉnh hình trực giao)"
+      "Layover (lật đổ)",
+      "Foreshortening (rút ngắn sườn dốc)",
+      "Radar Shadow (bóng khuất radar)",
+      "Orthorectification (chỉnh hình)"
     ],
     "answer": 0,
-    "explain": "Layover xảy ra khi độ dốc lớn hơn góc tới (α > θ): sóng chạm đỉnh trước chân nên đỉnh bị hiển thị trước chân, như đổ về phía radar."
+    "explain": "Layover xảy ra khi độ dốc lớn hơn góc tới (α > θ): sóng chạm đỉnh trước chân nên đỉnh đổ về phía radar."
   },
   {
     "id": 20,
     "chapter": 1,
     "source": "Bài 1.3 - Sensors & Platforms",
-    "q": "Hiện tượng nào trên ảnh SAR tạo ra vùng tối đen hoàn toàn (zero backscatter), mất hoàn toàn thông tin phía sau sườn núi hoặc tòa nhà cao?",
+    "q": "Hiện tượng nào trên ảnh SAR tạo vùng tối đen hoàn toàn phía sau sườn núi hoặc tòa nhà cao?",
     "options": [
-      "Radar Shadow (Biến dạng do bóng khuất)",
-      "Foreshortening",
-      "Double-bounce scattering",
-      "Tán xạ Mie"
+      "Radar Shadow (bóng khuất)",
+      "Foreshortening (nén ép sườn dốc)",
+      "Double-bounce scattering (tán xạ kép)",
+      "Tán xạ Mie trên tầng đối lưu"
     ],
     "answer": 0,
     "explain": "Radar Shadow xảy ra ở sườn khuất không nhận được chùm tia radar chiếu tới ⇒ không có tín hiệu phản hồi ⇒ tối đen."
@@ -2462,7 +2460,7 @@
     "id": 21,
     "chapter": 1,
     "source": "Bài 1.4 - Resolutions",
-    "q": "Một cảm biến có độ phân giải bức xạ (Radiometric Resolution) 8-bit có thể phân biệt tối đa bao nhiêu mức xám?",
+    "q": "Một cảm biến có độ phân giải bức xạ (Radiometric Resolution) 8-bit phân biệt được tối đa bao nhiêu mức xám?",
     "options": [
       "256 mức xám (2⁸)",
       "16 mức xám (2⁴)",
@@ -2470,7 +2468,7 @@
       "65,536 mức xám (2¹⁶)"
     ],
     "answer": 0,
-    "explain": "Độ phân giải bức xạ n-bit cho 2ⁿ cấp độ xám: 8-bit = 2⁸ = 256 mức; 12-bit = 4,096 mức; 16-bit = 65,536 mức."
+    "explain": "Độ phân giải bức xạ n-bit cho 2ⁿ cấp độ xám: 8-bit = 2⁸ = 256 mức."
   },
   {
     "id": 22,
@@ -2478,167 +2476,167 @@
     "source": "Bài 1.4 - Resolutions",
     "q": "Độ phân giải thời gian (Temporal Resolution) của hệ thống vệ tinh viễn thám thể hiện điều gì?",
     "options": [
-      "Chu kỳ thời gian lặp lại để vệ tinh quay về chụp lại đúng cùng một khu vực trên mặt đất",
+      "Chu kỳ lặp lại chụp cùng một khu vực",
       "Kích thước thực tế của một pixel trên mặt đất",
       "Số lượng kênh phổ mà cảm biến có thể ghi nhận",
-      "Số bit dùng để mã hóa cường độ bức xạ của mỗi pixel"
+      "Số bit dùng mã hóa cường độ bức xạ của pixel"
     ],
     "answer": 0,
-    "explain": "Temporal resolution là tần suất/chu kỳ quan trắc lặp lại (giờ, ngày, tháng, năm — vd Sentinel-2 là 5 ngày, Landsat 8 là 16 ngày)."
+    "explain": "Temporal resolution là tần suất/chu kỳ quan trắc lặp lại (vd Sentinel-2 là 5 ngày, Landsat 8 là 16 ngày)."
   },
   {
     "id": 23,
     "chapter": 1,
     "source": "Bài 1.4 - Resolutions",
-    "q": "So sánh độ rộng dải quét (Swath width) theo Bài 1.4, thứ tự từ RỘNG NHẤT đến HẸP NHẤT là:",
+    "q": "Theo Bài 1.4, thứ tự độ rộng dải quét (Swath width) từ RỘNG NHẤT đến HẸP NHẤT là:",
     "options": [
       "MODIS (2,330 km) > Landsat (185 km) > QuickBird (10×5 km)",
-      "QuickBird > Landsat > MODIS",
-      "Landsat > MODIS > QuickBird",
-      "MODIS > QuickBird > Landsat"
+      "QuickBird (10×5 km) > Landsat (185 km) > MODIS (2,330 km)",
+      "Landsat (185 km) > MODIS (2,330 km) > QuickBird (10×5 km)",
+      "MODIS (2,330 km) > QuickBird (10×5 km) > Landsat (185 km)"
     ],
     "answer": 0,
-    "explain": "Slide Bài 1.4: MODIS swath 2,330 km (phân giải thô 250–1000m), Landsat scene 185×185 km (30m), QuickBird 10×5 km (0.61m)."
+    "explain": "Slide Bài 1.4: MODIS swath 2,330 km, Landsat scene 185×185 km, QuickBird 10×5 km."
   },
   {
     "id": 24,
     "chapter": 1,
     "source": "Bài 1.4 - Resolutions",
-    "q": "Theo bảng phân loại độ phân giải không gian (Bài 1.4), nhóm vệ tinh độ phân giải RẤT CAO (< 5 m) bao gồm:",
+    "q": "Nhóm vệ tinh độ phân giải không gian RẤT CAO (< 5 m) theo bảng Bài 1.4 gồm:",
     "options": [
-      "IKONOS (0.82m), QuickBird (0.61m), WorldView (0.5m), GeoEye-1",
-      "MODIS (250–1000m), AVHRR (1100m)",
-      "POLDER (6×7 km)",
-      "Landsat 7 ETM+ (30m), ASTER (15–90m)"
+      "IKONOS, QuickBird, WorldView, GeoEye-1",
+      "MODIS (250–1000 m) và AVHRR (1100 m)",
+      "POLDER (6×7 km) và SMAP (36 km)",
+      "Landsat 7 ETM+ (30 m) và ASTER (15–90 m)"
     ],
     "answer": 0,
-    "explain": "Very High Resolution (< 5 m) gồm IKONOS, QuickBird, WorldView, GeoEye-1 (thường là vệ tinh thương mại trả phí)."
+    "explain": "Very High Resolution (< 5 m) gồm IKONOS, QuickBird, WorldView, GeoEye-1."
   },
   {
     "id": 25,
     "chapter": 1,
     "source": "Bài 1.5 - Orbits & RS System",
-    "q": "Độ cao quỹ đạo của vệ tinh địa tĩnh (Geostationary Satellite) so với mặt đất là khoảng bao nhiêu?",
+    "q": "Độ cao quỹ đạo của vệ tinh địa tĩnh (Geostationary) so với mặt đất khoảng bao nhiêu?",
     "options": [
       "Khoảng 35,900 – 36,000 km",
-      "Khoảng 850 km",
-      "Khoảng 400 km",
-      "Khoảng 6,380 km"
+      "Khoảng 850 km (quỹ đạo thấp)",
+      "Khoảng 400 km (quỹ đạo ISS)",
+      "Khoảng 6,380 km (bán kính Trái Đất)"
     ],
     "answer": 0,
-    "explain": "Slide Bài 1.5: Bán kính quỹ đạo địa tĩnh r = 42,300 km trừ bán kính Trái Đất 6,380 km = 35,900 km (xấp xỉ 36,000 km)."
+    "explain": "Slide Bài 1.5: Bán kính quỹ đạo 42,300 km − bán kính Trái Đất 6,380 km = 35,900 km (~36,000 km)."
   },
   {
     "id": 26,
     "chapter": 1,
     "source": "Bài 1.5 - Orbits & RS System",
-    "q": "Ưu điểm và nhược điểm chính của vệ tinh quỹ đạo Địa tĩnh (như Himawari) là gì?",
+    "q": "Đặc điểm của vệ tinh quỹ đạo Địa tĩnh (như Himawari) là gì?",
     "options": [
-      "Ưu: phạm vi rộng, bước thời gian cực ngắn (tính bằng phút); Nhược: phân giải không gian thô (>1 km) và biến dạng mạnh ở hai cực",
-      "Ưu: phân giải không gian siêu cao (< 1m); Nhược: 16 ngày mới chụp lại 1 lần",
-      "Ưu: quan sát cực Bắc/Nam rõ nét nhất; Nhược: không quan sát được vùng xích đạo",
-      "Ưu: tự phát sóng Radar; Nhược: chỉ hoạt động ban ngày"
+      "Phạm vi rộng, bước thời gian phút, phân giải thô (>1 km)",
+      "Phân giải không gian siêu cao (< 1 m), chu kỳ lặp 16 ngày",
+      "Quan sát hai cực Bắc/Nam rõ nét nhất, không thấy xích đạo",
+      "Tự phát xung Radar băng C và chỉ hoạt động vào ban đêm"
     ],
     "answer": 0,
-    "explain": "Vệ tinh địa tĩnh đứng yên trên xích đạo ở độ cao ~36,000 km nên rất hợp dự báo thời tiết/bão (tần suất phút) nhưng phân giải thô và biến dạng 2 cực."
+    "explain": "Vệ tinh địa tĩnh phù hợp dự báo thời tiết (tần suất phút) nhưng phân giải không gian thô (>1 km) và biến dạng ở 2 cực."
   },
   {
     "id": 27,
     "chapter": 1,
     "source": "Bài 1.5 - Orbits & RS System",
-    "q": "Đặc điểm của vệ tinh bay theo quỹ đạo cực đồng bộ Mặt Trời (Polar / Sun-synchronous orbit) là gì?",
+    "q": "Đặc điểm của vệ tinh quỹ đạo cực đồng bộ Mặt Trời (Polar / Sun-synchronous) là gì?",
     "options": [
-      "Độ cao khoảng ~850 km (~100 phút/vòng), luôn đi qua xích đạo vào cùng một giờ địa phương",
+      "Cao ~850 km (~100 phút/vòng), qua xích đạo cùng giờ địa phương",
       "Đứng yên cố định trên một điểm tại xích đạo ở độ cao 36,000 km",
-      "Chỉ bay quanh đường xích đạo và không bao giờ đi qua vùng vĩ độ cao",
-      "Mất đúng 24 giờ để quay hết một vòng quanh Trái Đất"
+      "Chỉ bay quanh đường xích đạo và không bao giờ đi qua hai cực",
+      "Mất đúng 24 giờ đồng hồ để quay hết một vòng quanh Trái Đất"
     ],
     "answer": 0,
-    "explain": "Slide Bài 1.5: Quỹ đạo cực đồng bộ Mặt Trời ở độ cao ~850 km, chu kỳ ~100 phút/vòng, luôn cắt xích đạo cùng giờ địa phương để giữ điều kiện chiếu sáng ổn định."
+    "explain": "Slide Bài 1.5: Quỹ đạo cực đồng bộ Mặt Trời cao ~850 km, chu kỳ ~100 phút/vòng, luôn cắt xích đạo cùng giờ địa phương."
   },
   {
     "id": 28,
     "chapter": 1,
     "source": "Bài 1.5 - Orbits & RS System",
-    "q": "Trong quỹ đạo cực của vệ tinh, nhánh quỹ đạo 'Ascending' và 'Descending' có nghĩa là gì?",
+    "q": "Trong quỹ đạo cực, nhánh 'Ascending' và 'Descending' có nghĩa là gì?",
     "options": [
-      "Ascending: bay hướng lên cực Bắc; Descending: bay hướng xuống cực Nam",
-      "Ascending: vệ tinh bay lên cao hơn; Descending: vệ tinh hạ độ cao",
-      "Ascending: bay từ Tây sang Đông; Descending: bay từ Đông sang Tây",
-      "Ascending: chụp ảnh ban đêm; Descending: chụp ảnh ban ngày"
+      "Ascending: lên cực Bắc; Descending: xuống cực Nam",
+      "Ascending: bay lên cao hơn; Descending: hạ độ cao xuống",
+      "Ascending: từ Tây sang Đông; Descending: từ Đông sang Tây",
+      "Ascending: chụp ảnh ban đêm; Descending: chụp ban ngày"
     ],
     "answer": 0,
-    "explain": "Slide Bài 1.5: Quỹ đạo tăng dần 'ascending' hướng lên cực Bắc và quỹ đạo giảm dần 'descending' hướng xuống cực Nam."
+    "explain": "Slide Bài 1.5: Quỹ đạo tăng dần 'ascending' hướng lên cực Bắc và giảm dần 'descending' hướng xuống cực Nam."
   },
   {
     "id": 29,
     "chapter": 1,
     "source": "Bài 1.5 - Orbits & RS System",
-    "q": "Trong 7 thành phần của một hệ thống viễn thám (từ A đến G), bước (A) và bước (G) lần lượt là gì?",
+    "q": "Trong 7 thành phần của hệ thống viễn thám (A → G), bước (A) và bước (G) là gì?",
     "options": [
-      "(A) Nguồn năng lượng/chiếu sáng và (G) Ứng dụng",
+      "(A) Nguồn năng lượng và (G) Ứng dụng",
       "(A) Phân loại ảnh và (G) Hiệu chỉnh hình học",
-      "(A) Cảm biến thu nhận và (G) Khí quyển",
-      "(A) Vệ tinh địa tĩnh và (G) Bản đồ giấy"
+      "(A) Cảm biến thu nhận và (G) Tầng khí quyển",
+      "(A) Vệ tinh địa tĩnh và (G) Xuất bản đồ giấy"
     ],
     "answer": 0,
-    "explain": "7 thành phần (Bài 1.5): (A) Nguồn NL → (B) Bức xạ & Khí quyển → (C) Tương tác đối tượng → (D) Cảm biến ghi nhận → (E) Truyền & xử lý → (F) Giải thích & phân tích → (G) Ứng dụng."
+    "explain": "7 thành phần (Bài 1.5): (A) Nguồn NL → (B) Khí quyển → (C) Đối tượng → (D) Cảm biến → (E) Truyền & xử lý → (F) Giải thích → (G) Ứng dụng."
   },
   {
     "id": 30,
     "chapter": 1,
     "source": "Bài 1.3 & 1.4 - Platforms",
-    "q": "Mối quan hệ đánh đổi (trade-off) phổ biến nhất giữa Độ phân giải không gian và Độ rộng dải quét (Swath) / Tần suất chụp là gì?",
+    "q": "Mối quan hệ đánh đổi (trade-off) phổ biến giữa Độ phân giải không gian và Dải quét (Swath) là gì?",
     "options": [
-      "Độ phân giải không gian càng cao (pixel càng nhỏ) thì dải quét thường càng hẹp và chu kỳ phủ toàn cầu càng lâu",
-      "Độ phân giải không gian càng cao thì dải quét càng rộng hàng nghìn km",
-      "Độ phân giải không gian và dải quét hoàn toàn độc lập không ảnh hưởng nhau",
-      "Cảm biến độ phân giải thô luôn có chu kỳ lặp lại lâu hơn cảm biến độ phân giải siêu cao"
+      "Phân giải càng cao thì dải quét càng hẹp",
+      "Phân giải càng cao thì dải quét càng rộng hàng nghìn km",
+      "Phân giải không gian và độ rộng dải quét độc lập nhau",
+      "Cảm biến phân giải thô luôn có chu kỳ lặp lại lâu hơn"
     ],
     "answer": 0,
-    "explain": "Ví dụ: MODIS (250–1000m) có swath 2,330 km chụp hàng ngày; Landsat (30m) swath 185 km chu kỳ 16 ngày; QuickBird (0.61m) swath chỉ 10×5 km."
+    "explain": "Ví dụ: MODIS (250–1000m) swath 2,330 km; Landsat (30m) swath 185 km; QuickBird (0.61m) swath chỉ 10×5 km."
   },
   {
     "id": 31,
     "chapter": 2,
     "source": "Bài 2.1 - Optical RS",
-    "q": "Tại sao lá cây xanh tươi lại có độ phản xạ cực kỳ cao (40–60%) ở dải Cận hồng ngoại (NIR)?",
+    "q": "Tại sao lá cây xanh tươi phản xạ rất mạnh (40–60%) ở dải Cận hồng ngoại (NIR)?",
     "options": [
-      "Do cấu trúc tế bào mô xốp bên trong lá (spongy mesophyll) tán xạ mạnh bức xạ NIR ra ngoài",
-      "Do sắc tố diệp lục hấp thụ mạnh NIR để quang hợp",
+      "Do cấu trúc tế bào mô xốp bên trong lá",
+      "Do sắc tố diệp lục hấp thụ NIR để quang hợp",
       "Do nước trong lá phản xạ 100% bức xạ NIR",
-      "Do lớp sáp bên ngoài lá chỉ phản xạ ánh sáng đỏ"
+      "Do lớp sáp ngoài lá chỉ phản xạ ánh sáng đỏ"
     ],
     "answer": 0,
-    "explain": "Ở dải Visible, sắc tố diệp lục hấp thụ Blue & Red; còn ở dải NIR, cấu trúc tế bào bên trong lá gây phản xạ rất mạnh."
+    "explain": "Ở dải NIR, cấu trúc tế bào mô xốp bên trong phiến lá gây tán xạ và phản xạ rất mạnh."
   },
   {
     "id": 32,
     "chapter": 2,
     "source": "Bài 2.1 - Optical RS",
-    "q": "Đặc trưng phổ phản xạ của nước sạch trên các kênh Cận hồng ngoại (NIR) và Hồng ngoại sóng ngắn (SWIR) là gì?",
+    "q": "Đặc trưng phổ phản xạ của nước sạch trên các kênh NIR và SWIR là gì?",
     "options": [
-      "Hấp thụ gần như hoàn toàn bức xạ (phản xạ ≈ 0%), nên mặt nước có màu rất tối/đen trên ảnh NIR và SWIR",
-      "Phản xạ rất mạnh (> 70%) nên mặt nước có màu trắng sáng",
-      "Phản xạ mạnh ở SWIR hơn so với bê tông và đất khô",
+      "Hấp thụ gần hết (≈ 0%), hiển thị màu đen",
+      "Phản xạ rất mạnh (> 70%), hiển thị màu trắng sáng",
+      "Phản xạ ở SWIR mạnh hơn so với bê tông và đất khô",
       "Giống hệt đường cong phổ phản xạ của thực vật tươi"
     ],
     "answer": 0,
-    "explain": "Nước sạch hấp thụ gần như toàn bộ năng lượng ở NIR và SWIR nên hiển thị màu đen tuyền, giúp tách ranh giới đất–nước rất dễ."
+    "explain": "Nước sạch hấp thụ gần như toàn bộ năng lượng ở NIR và SWIR nên hiển thị màu đen tuyền."
   },
   {
     "id": 33,
     "chapter": 2,
     "source": "Bài 2.1 - Optical RS",
-    "q": "Trong dải Hồng ngoại sóng ngắn (SWIR), phổ phản xạ của lớp thực vật chịu chi phối mạnh nhất bởi yếu tố nào?",
+    "q": "Trong dải Hồng ngoại sóng ngắn (SWIR), phổ phản xạ của thực vật chịu chi phối chính bởi yếu tố nào?",
     "options": [
-      "Độ ẩm (nước hấp thụ mạnh) và thành phần sinh hóa (lignin, cellulose, tinh bột, sáp)",
-      "Chỉ riêng sắc tố diệp lục (Chlorophyll)",
-      "Nhiệt độ mặt biển (SST)",
-      "Hằng số điện môi của đá nền sâu dưới đất"
+      "Độ ẩm và thành phần sinh hóa (lignin, cellulose)",
+      "Chỉ riêng hàm lượng sắc tố diệp lục (Chlorophyll)",
+      "Nhiệt độ bề mặt đại dương và mây đối lưu",
+      "Hằng số điện môi của đá nền sâu dưới lòng đất"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.1 (trang 15–16): Visible chịu chi phối bởi sắc tố; NIR bởi cấu trúc tế bào; SWIR bởi độ ẩm (các dải hấp thụ nước) và cellulose, lignin, tinh bột."
+    "explain": "Slide Bài 2.1 (trang 15–16): SWIR chịu chi phối bởi độ ẩm (các dải hấp thụ nước) và cellulose, lignin, tinh bột."
   },
   {
     "id": 34,
@@ -2652,13 +2650,13 @@
       "NDVI = (Green − SWIR) / (Green + SWIR)"
     ],
     "answer": 0,
-    "explain": "NDVI = (NIR − Red)/(NIR + Red), có giá trị trong [-1, +1]; thực vật khỏe mạnh có NDVI cao (0.6–0.9)."
+    "explain": "NDVI = (NIR − Red)/(NIR + Red), nằm trong [-1, +1]; thực vật khỏe mạnh có NDVI cao (0.6–0.9)."
   },
   {
     "id": 35,
     "chapter": 2,
     "source": "Bài 1.2 & 2.1 - Spectral Indices",
-    "q": "Chỉ số xây dựng đô thị / bề mặt trống NDBI (Zha et al., 2003) được tính theo công thức nào?",
+    "q": "Chỉ số xây dựng đô thị / bề mặt trống NDBI (Zha et al., 2003) tính theo công thức nào?",
     "options": [
       "NDBI = (SWIR − NIR) / (SWIR + NIR)",
       "NDBI = (NIR − Red) / (NIR + Red)",
@@ -2666,32 +2664,32 @@
       "NDBI = (Blue − Red) / (Blue + Red)"
     ],
     "answer": 0,
-    "explain": "NDBI = (SWIR − NIR)/(SWIR + NIR). Đất xây dựng, bê tông phản xạ ở SWIR mạnh hơn NIR nên có NDBI > 0."
+    "explain": "NDBI = (SWIR − NIR)/(SWIR + NIR). Đất xây dựng, bê tông phản xạ ở SWIR mạnh hơn NIR nên NDBI > 0."
   },
   {
     "id": 36,
     "chapter": 2,
     "source": "Bài 2.1 - Optical RS",
-    "q": "Khi tạo ảnh Tổ hợp màu giả (False Colour) chuẩn với R = NIR, G = Red, B = Green, lớp phủ thực vật khỏe mạnh sẽ hiển thị màu gì?",
+    "q": "Khi tổ hợp màu giả (False Colour) với R = NIR, G = Red, B = Green, thực vật khỏe mạnh có màu gì?",
     "options": [
       "Màu đỏ rực",
       "Màu xanh dương đậm",
-      "Màu đen tuyền",
-      "Màu vàng nhạt"
+      "Màu đen tuyền hoàn toàn",
+      "Màu vàng chanh rất nhạt"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.1 (trang 24): Tổ hợp R:NIR, G:Red, B:Green làm thực vật khỏe mạnh (phản xạ NIR rất mạnh) hiện màu đỏ rực, đất màu nâu, nước màu xanh dương."
+    "explain": "Slide Bài 2.1 (trang 24): Tổ hợp R:NIR, G:Red, B:Green làm thực vật khỏe mạnh hiện màu đỏ rực."
   },
   {
     "id": 37,
     "chapter": 2,
     "source": "Bài 2.1 - Optical RS",
-    "q": "Trên ảnh vệ tinh Landsat 8 OLI, kênh Band 8 (Panchromatic) và Band 9 (Cirrus) lần lượt có công dụng chính là gì?",
+    "q": "Trên Landsat 8 OLI, Band 8 (Panchromatic) và Band 9 (Cirrus) lần lượt dùng để làm gì?",
     "options": [
-      "Band 8: Trộn ảnh tăng độ phân giải không gian (Pan-sharpening); Band 9: Phát hiện mây ti (Cirrus cloud)",
-      "Band 8: Đo nhiệt độ bề mặt đất LST; Band 9: Đo độ ẩm đất",
-      "Band 8: Tách ranh giới nước; Band 9: Phân loại đá địa chất",
-      "Band 8: Phát xung Radar; Band 9: Đo độ cao tán rừng"
+      "Pan-sharpening tăng độ phân giải; phát hiện mây ti",
+      "Đo nhiệt độ bề mặt đất LST; đo độ ẩm đất bề mặt",
+      "Tách ranh giới mặt nước; phân loại các loại đá nền",
+      "Phát xung Radar băng C; đo chiều cao tán rừng"
     ],
     "answer": 0,
     "explain": "Bảng kênh Landsat 8 OLI (Bài 2.1 trang 23): Band 8 (15m Pan) dùng cho Pan-sharpening; Band 9 chuyên phát hiện mây ti (Cirrus)."
@@ -2700,7 +2698,7 @@
     "id": 38,
     "chapter": 2,
     "source": "Bài 2.1 - Optical RS",
-    "q": "Trong 7 yếu tố giải đoán ảnh trực quan (Visual Interpretation) ở Bài 2.1, bộ yếu tố nào sau đây là ĐẦY ĐỦ và CHÍNH XÁC?",
+    "q": "Bộ 7 yếu tố giải đoán ảnh trực quan (Visual Interpretation) trong Bài 2.1 gồm:",
     "options": [
       "Tone, Shape, Size, Pattern, Texture, Shadow, Association",
       "NDVI, NDWI, NDBI, LST, SAR, LiDAR, DEM",
@@ -2714,68 +2712,68 @@
     "id": 39,
     "chapter": 2,
     "source": "Bài 2.1 - Optical RS",
-    "q": "Tại sao KHÔNG THỂ dùng ảnh vệ tinh Sentinel-2 để tính trực tiếp Nhiệt độ bề mặt đất (LST)?",
+    "q": "Tại sao KHÔNG THỂ dùng ảnh Sentinel-2 để tính trực tiếp Nhiệt độ bề mặt đất (LST)?",
     "options": [
-      "Vì Sentinel-2 là cảm biến quang học MSI, KHÔNG được trang bị kênh hồng ngoại nhiệt (TIR)",
+      "Vì Sentinel-2 không có kênh hồng ngoại nhiệt",
       "Vì Sentinel-2 chỉ hoạt động ở dải sóng Radar băng C",
       "Vì Sentinel-2 có độ phân giải không gian quá thô (> 10 km)",
-      "Vì dữ liệu Sentinel-2 là dữ liệu trả phí không cho phép truy cập"
+      "Vì dữ liệu Sentinel-2 là dữ liệu thương mại trả phí cao"
     ],
     "answer": 0,
-    "explain": "Sentinel-2 chỉ có 13 kênh quang học (Visible–NIR–SWIR), không có kênh TIR. Để đo LST miễn phí phải dùng Landsat 8/9 TIRS, MODIS hoặc Sentinel-3 SLSTR."
+    "explain": "Sentinel-2 chỉ có 13 kênh quang học (Visible–NIR–SWIR), không có kênh TIR. Để đo LST phải dùng Landsat TIRS, MODIS hoặc Sentinel-3 SLSTR."
   },
   {
     "id": 40,
     "chapter": 2,
     "source": "Bài 2.1 - Optical RS",
-    "q": "Sự khác biệt chính giữa cảm biến Đa phổ (Multispectral) và Siêu phổ (Hyperspectral) là gì?",
+    "q": "Điểm khác biệt chính giữa cảm biến Đa phổ (Multispectral) và Siêu phổ (Hyperspectral) là gì?",
     "options": [
-      "Siêu phổ thu nhận hàng trăm kênh phổ hẹp liên tục, trong khi đa phổ chỉ thu nhận vài đến hơn chục kênh phổ rời rạc rộng hơn",
+      "Siêu phổ có hàng trăm kênh hẹp liên tục; đa phổ ít kênh rời rạc",
       "Đa phổ là viễn thám chủ động, siêu phổ là viễn thám bị động",
-      "Siêu phổ chỉ chụp được ảnh trắng đen (Panchromatic)",
-      "Đa phổ có độ phân giải phổ cao hơn siêu phổ"
+      "Siêu phổ chỉ chụp được ảnh đơn sắc trắng đen (Panchromatic)",
+      "Đa phổ luôn có độ phân giải phổ chi tiết hơn siêu phổ"
     ],
     "answer": 0,
-    "explain": "Hyperspectral có độ phân giải phổ cực cao (hàng trăm kênh hẹp liên tiếp), cho phép nhận diện chi tiết đường cong phổ của từng loại khoáng vật/cây trồng."
+    "explain": "Hyperspectral thu nhận hàng trăm kênh phổ hẹp liên tiếp, cho độ phân giải phổ vượt trội so với đa phổ."
   },
   {
     "id": 41,
     "chapter": 2,
     "source": "Bài 2.2 - LiDAR",
-    "q": "LiDAR (Light Detection and Ranging) thuộc loại công nghệ viễn thám nào và thường sử dụng bước sóng laser nào?",
+    "q": "LiDAR thuộc nhóm công nghệ nào và thường phát xung laser ở dải bước sóng nào?",
     "options": [
-      "Viễn thám quang chủ động (Active Optical RS), thường phát xung laser ở vùng Cận hồng ngoại (NIR)",
+      "Viễn thám quang chủ động, thường dùng xung NIR",
       "Viễn thám vi sóng bị động, sử dụng băng tần L",
-      "Viễn thám hồng ngoại nhiệt bị động, sử dụng cửa sổ 8–14 µm",
-      "Viễn thám radar chủ động sử dụng sóng radio bước sóng mét"
+      "Viễn thám hồng ngoại nhiệt bị động vùng 8–14 µm",
+      "Viễn thám radar chủ động sử dụng sóng radio mét"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.2: LiDAR là Active Optical Remote Sensing, hệ thống phát xung laser (thường ở dải NIR) và đo thời gian xung phản hồi để tính khoảng cách."
+    "explain": "Slide Bài 2.2: LiDAR là Active Optical RS, phát xung laser (thường ở dải NIR) và đo thời gian xung phản hồi."
   },
   {
     "id": 42,
     "chapter": 2,
     "source": "Bài 2.2 - LiDAR",
-    "q": "Sản phẩm dữ liệu 3D đặc trưng được tạo ra từ xung phản hồi (waveform) của hệ thống quét LiDAR là gì?",
+    "q": "Sản phẩm dữ liệu 3D đặc trưng tạo ra từ xung phản hồi của hệ thống LiDAR là gì?",
     "options": [
-      "Đám mây điểm 3D (Point Cloud với tọa độ x, y, z)",
-      "Bản đồ giao thoa pha (Interferogram)",
+      "Đám mây điểm 3D (Point Cloud x, y, z)",
+      "Bản đồ giao thoa pha (Interferogram 2D)",
       "Ảnh nhiệt độ sáng (Brightness Temperature)",
-      "Ma trận sai số (Confusion Matrix)"
+      "Ma trận sai số phân loại (Confusion Matrix)"
     ],
     "answer": 0,
-    "explain": "Từ thời gian bay của xung laser phản hồi, LiDAR tính toán tọa độ (x, y, z) tạo thành đám mây điểm 3D (Point Cloud)."
+    "explain": "Từ thời gian bay của xung laser phản hồi, LiDAR tính tọa độ (x, y, z) tạo thành đám mây điểm 3D (Point Cloud)."
   },
   {
     "id": 43,
     "chapter": 2,
     "source": "Bài 2.2 - LiDAR",
-    "q": "Sứ mệnh GEDI (Global Ecosystem Dynamics Investigation) gắn trên trạm ISS sử dụng loại LiDAR nào và có mục đích chính là gì?",
+    "q": "Sứ mệnh GEDI gắn trên trạm ISS sử dụng loại LiDAR nào và phục vụ mục tiêu chính gì?",
     "options": [
-      "Full-waveform LiDAR để đo sinh khối rừng (biomass) và sức khỏe hệ sinh thái",
+      "Full-waveform LiDAR đo sinh khối và hệ sinh thái",
       "Radar khẩu độ tổng hợp đo sụt lún nền đất đô thị",
-      "Cảm biến nhiệt đo nhiệt độ mặt biển",
-      "Máy ảnh quang học đa phổ đo chỉ số NDBI"
+      "Cảm biến nhiệt bị động đo nhiệt độ bề mặt biển",
+      "Máy ảnh đa phổ quang học đo chỉ số xây dựng NDBI"
     ],
     "answer": 0,
     "explain": "Slide Bài 2.2 (trang 13): GEDI là sứ mệnh full-waveform LiDAR chuyên đo sinh khối và sức khỏe hệ sinh thái."
@@ -2784,11 +2782,11 @@
     "id": 44,
     "chapter": 2,
     "source": "Bài 2.2 - LiDAR",
-    "q": "Vệ tinh ICESat-2 sử dụng công nghệ LiDAR đếm photon (photon counting) để phục vụ mục tiêu nào sau đây?",
+    "q": "Vệ tinh ICESat-2 sử dụng công nghệ LiDAR đếm photon (photon counting) để đo đại lượng nào?",
     "options": [
-      "Đo biến đổi độ cao tảng băng, cao trình địa hình Trái Đất và chiều cao tán thực vật",
+      "Độ cao băng, địa hình và chiều cao tán cây",
       "Phát hiện mây ti (Cirrus) trên tầng khí quyển",
-      "Đo độ mặn đại dương bằng vi sóng băng L",
+      "Đo độ mặn đại dương bằng vi sóng băng tần L",
       "Dự báo bão theo từng 10 phút từ quỹ đạo địa tĩnh"
     ],
     "answer": 0,
@@ -2798,29 +2796,29 @@
     "id": 45,
     "chapter": 2,
     "source": "Bài 2.2 - LiDAR",
-    "q": "So sánh 3 nền tảng thu thập dữ liệu LiDAR (Satellite, Airborne, Ground-based), nhận định nào ĐÚNG?",
+    "q": "Nhận định nào ĐÚNG khi so sánh 3 nền tảng LiDAR (Satellite, Airborne, Ground-based)?",
     "options": [
-      "Satellite: quy mô toàn cầu, phân giải thấp; Airborne: quy mô địa phương, phân giải trung bình–cao; Ground-based (ECHIDNA, Zebedee): quy mô ô mẫu, phân giải rất cao",
-      "Satellite cho độ phân giải chi tiết hơn Ground-based",
-      "Ground-based LiDAR có thể quét toàn bộ địa cầu trong 1 ngày",
-      "Airborne LiDAR hoàn toàn miễn phí và có sẵn hàng ngày trên toàn thế giới"
+      "Satellite: toàn cầu/thấp; Airborne: địa phương/trung bình; Ground: ô mẫu/cao",
+      "Satellite luôn cho độ phân giải điểm chi tiết hơn Ground-based LiDAR",
+      "Ground-based LiDAR có khả năng quét phủ kín toàn bộ địa cầu trong 1 ngày",
+      "Airborne LiDAR hoàn toàn miễn phí và có dữ liệu hàng ngày toàn thế giới"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.2 (trang 10, 14–15): Satellite (Global/Low res), Airborne (Local/Intermediate), Ground-based như ECHIDNA/DWEL hoặc Zebedee cầm tay (Plot level/High res)."
+    "explain": "Slide Bài 2.2 (trang 10): Satellite (Global/Low res), Airborne (Local/Intermediate), Ground-based như ECHIDNA/Zebedee (Plot level/High res)."
   },
   {
     "id": 46,
     "chapter": 2,
     "source": "Bài 2.2 & Ôn tập",
-    "q": "Phát biểu nào sau đây ĐÚNG về nguồn gốc dữ liệu mô hình số độ cao SRTM và ASTER GDEM?",
+    "q": "Phát biểu nào ĐÚNG về nguồn gốc dữ liệu mô hình số độ cao SRTM và ASTER GDEM?",
     "options": [
-      "SRTM tạo từ Radar giao thoa (InSAR), ASTER GDEM tạo từ ảnh lập thể quang học — cả hai KHÔNG phải dữ liệu LiDAR",
-      "Cả SRTM và ASTER GDEM đều là dữ liệu quét Airborne LiDAR",
-      "SRTM tạo từ máy bay không người lái, ASTER tạo từ vệ tinh SMAP",
-      "Cả hai đều là sản phẩm của vệ tinh ICESat-2"
+      "SRTM từ Radar giao thoa, ASTER GDEM từ quang học",
+      "Cả SRTM và ASTER GDEM đều là dữ liệu Airborne LiDAR",
+      "SRTM tạo từ UAV còn ASTER tạo từ vệ tinh SMAP",
+      "Cả hai đều là sản phẩm trực tiếp của vệ tinh ICESat-2"
     ],
     "answer": 0,
-    "explain": "Lưu ý quan trọng trong Ôn tập & Bài 2.5: SRTM là Shuttle Radar Topographical Mission (Radar), ASTER GDEM là lập thể quang học, không phải LiDAR."
+    "explain": "SRTM là dữ liệu Radar (InSAR), ASTER GDEM là ảnh lập thể quang học — cả hai không phải LiDAR."
   },
   {
     "id": 47,
@@ -2828,153 +2826,153 @@
     "source": "Bài 2.3 - Thermal Infrared RS",
     "q": "Định luật Stefan-Boltzmann trong viễn thám hồng ngoại nhiệt (Bài 2.3) có công thức là gì?",
     "options": [
-      "M = e · σ · T⁴ (với σ = 5.67×10⁻⁸ J·K⁻⁴·m⁻²·s⁻¹, T tính bằng độ Kelvin)",
+      "M = e · σ · T⁴ (T tính bằng độ K)",
       "M = e · σ · T² (T tính bằng độ C)",
-      "λ_max · T = 3000",
+      "λ_max · T = 3000 [µm · °K]",
       "Ls = H · T · r · T + Lp"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.3 (trang 8): Mức chiếu xạ = e·σ·T⁴, trong đó e là độ phát xạ (emissivity), σ là hằng số Stefan-Boltzmann, T là nhiệt độ Kelvin."
+    "explain": "Slide Bài 2.3 (trang 8): Mức chiếu xạ = e·σ·T⁴ (e là độ phát xạ, σ = 5.67×10⁻⁸, T là độ Kelvin)."
   },
   {
     "id": 48,
     "chapter": 2,
     "source": "Bài 2.3 - Thermal Infrared RS",
-    "q": "Theo bảng độ phát xạ bề mặt (Emissivity e) trong Bài 2.3, vật liệu nào có độ phát xạ CAO NHẤT (gần vật đen tuyệt đối nhất)?",
+    "q": "Theo bảng độ phát xạ bề mặt (Emissivity e) trong Bài 2.3, vật liệu nào có độ phát xạ CAO NHẤT?",
     "options": [
       "Nước cất (0.99) và Rừng kín (0.98)",
-      "Đá Granite (0.86)",
-      "Tuyết (0.83 – 0.85)",
-      "Đất cát (0.90)"
+      "Đá Granite (0.86) và Đất cát (0.90)",
+      "Tuyết phủ bề mặt (0.83 – 0.85)",
+      "Đất thịt khô (0.92) và Cỏ xanh (0.97)"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.3 (trang 11): Water distilled = 0.99, Closed Forest = 0.98, Grass = 0.97, Loamy Soil Wet = 0.95, Dry = 0.92, Sandy Soil = 0.90, Granite = 0.86, Snow = 0.83–0.85."
+    "explain": "Slide Bài 2.3 (trang 11): Water distilled = 0.99, Closed Forest = 0.98."
   },
   {
     "id": 49,
     "chapter": 2,
     "source": "Bài 2.3 - Thermal Infrared RS",
-    "q": "Trong quản lý tài nguyên nước và môi trường, Nhiệt độ bề mặt đất (LST) từ ảnh hồng ngoại nhiệt có thể dùng để ước tính trực tiếp đại lượng nào dựa trên phương trình cân bằng năng lượng?",
+    "q": "Nhiệt độ bề mặt đất (LST) từ ảnh nhiệt có thể dùng ước tính trực tiếp đại lượng nào qua cân bằng năng lượng?",
     "options": [
       "Sự bốc thoát hơi nước (Evapotranspiration — ET)",
-      "Tốc độ sụt lún công trình ngầm (mm/năm)",
-      "Độ cao đỉnh tòa nhà 3D",
+      "Tốc độ sụt lún công trình ngầm đô thị (mm/năm)",
+      "Độ cao đỉnh các tòa nhà cao tầng dạng 3D",
       "Hàm lượng bụi mịn PM2.5 tại tầng bình lưu"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.3 (trang 10): LST có thể được sử dụng để ước tính sự bốc hơi nước (Evapotranspiration - ET) dựa trên phương trình cân bằng năng lượng."
+    "explain": "Slide Bài 2.3 (trang 10): LST dùng để ước tính sự bốc hơi nước (ET) dựa trên phương trình cân bằng năng lượng."
   },
   {
     "id": 50,
     "chapter": 2,
     "source": "Bài 2.3 - Thermal Infrared RS",
-    "q": "Ảnh hồng ngoại nhiệt (TIR) giúp theo dõi cường độ bão trên đại dương thông qua đại lượng nào?",
+    "q": "Ảnh hồng ngoại nhiệt (TIR) giúp theo dõi bão trên đại dương thông qua đại lượng nào?",
     "options": [
-      "Nhiệt độ đỉnh mây (Cloud-top temperature) và nhiệt độ mặt biển (SST)",
-      "Chỉ số thực vật NDVI của đại dương",
-      "Độ dịch pha InSAR của sóng biển",
-      "Hệ số Kappa của mắt bão"
+      "Nhiệt độ đỉnh mây và nhiệt độ mặt biển (SST)",
+      "Chỉ số thực vật NDVI của bề mặt đại dương",
+      "Độ dịch pha InSAR của sóng biển ngoài khơi",
+      "Hệ số Kappa của vùng tâm mắt bão nhiệt đới"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.3 (trang 9): Ảnh nhiệt quan trắc nhiệt độ mặt biển (SST) và theo dõi bão (vd Cyclone Maria) dựa vào nhiệt độ đỉnh mây (đỉnh mây càng cao càng lạnh)."
+    "explain": "Slide Bài 2.3 (trang 9): Ảnh nhiệt quan trắc SST và theo dõi bão dựa vào nhiệt độ đỉnh mây."
   },
   {
     "id": 51,
     "chapter": 2,
     "source": "Bài 2.3 & Ôn tập",
-    "q": "Để lập bản đồ Đảo nhiệt bề mặt đô thị (SUHI) miễn phí ở quy mô thành phố, nguồn ảnh vệ tinh nào phù hợp nhất?",
+    "q": "Nguồn ảnh vệ tinh miễn phí nào phù hợp để lập bản đồ Đảo nhiệt bề mặt đô thị (SUHI)?",
     "options": [
-      "Landsat 8/9 TIRS (Band 10, 100m resample 30m) hoặc MODIS / Sentinel-3 SLSTR",
-      "Sentinel-2 MSI (10m)",
-      "Sentinel-1 SAR (băng C)",
-      "ICESat-2 ATLAS"
+      "Landsat 8/9 TIRS hoặc MODIS / Sentinel-3 SLSTR",
+      "Sentinel-2 MSI (13 kênh quang học 10–60 m)",
+      "Sentinel-1 SAR (băng tần C độ phân giải 10 m)",
+      "ICESat-2 ATLAS (đo cao laser đếm photon)"
     ],
     "answer": 0,
-    "explain": "Landsat 8/9 TIRS có kênh nhiệt 10–11 đo LST chi tiết cho đô thị; MODIS và Sentinel-3 SLSTR đo LST tần suất cao hàng ngày."
+    "explain": "Landsat 8/9 TIRS, MODIS và Sentinel-3 SLSTR có kênh hồng ngoại nhiệt để tính LST/SUHI."
   },
   {
     "id": 52,
     "chapter": 2,
     "source": "Bài 2.3 - Thermal Infrared RS",
-    "q": "So sánh độ phát xạ nhiệt (Emissivity) của cùng một loại đất thịt (Loamy Soil) khi ẩm và khi khô:",
+    "q": "So sánh độ phát xạ nhiệt (Emissivity) của đất thịt (Loamy Soil) khi ẩm và khi khô:",
     "options": [
-      "Đất thịt ẩm (0.95) có độ phát xạ cao hơn đất thịt khô (0.92)",
-      "Đất thịt khô có độ phát xạ cao hơn đất thịt ẩm",
-      "Cả hai có độ phát xạ bằng nhau tuyệt đối",
-      "Đất thịt ẩm có độ phát xạ bằng 0"
+      "Đất ẩm (0.95) cao hơn đất khô (0.92)",
+      "Đất khô (0.95) cao hơn đất ẩm (0.92)",
+      "Cả hai loại đất có độ phát xạ bằng nhau tuyệt đối",
+      "Đất thịt ẩm có độ phát xạ nhiệt bằng 0 hoàn toàn"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.3 (trang 11): Loamy Soil Wet e = 0.95 > Loamy Soil Dry e = 0.92 (do nước có emissivity rất cao ~0.98–0.99)."
+    "explain": "Slide Bài 2.3 (trang 11): Loamy Soil Wet e = 0.95 > Loamy Soil Dry e = 0.92."
   },
   {
     "id": 53,
     "chapter": 2,
     "source": "Bài 2.4 - Passive Microwave RS",
-    "q": "Cảm biến trong viễn thám vi sóng bị động (Passive Microwave RS) được gọi là gì và thu nhận tín hiệu từ đâu?",
+    "q": "Cảm biến trong viễn thám vi sóng bị động (Passive Microwave RS) gọi là gì và đo tín hiệu nào?",
     "options": [
-      "Radiometer — thu bức xạ vi sóng phát xạ tự nhiên từ bề mặt Trái Đất và khí quyển",
+      "Radiometer — đo phát xạ vi sóng tự nhiên",
       "SAR — tự phát xung vi sóng và thu tán xạ ngược",
       "LiDAR — tự phát xung laser và đo thời gian bay",
-      "Multispectral scanner — thu ánh sáng Mặt Trời phản xạ"
+      "Multispectral scanner — thu ánh sáng Mặt Trời"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.4 (trang 8): Passive microwave sensor (= Radiometer) phát hiện phát xạ vi sóng tự nhiên từ Trái Đất, phụ thuộc nhiệt độ và tính chất điện môi (độ ẩm)."
+    "explain": "Slide Bài 2.4 (trang 8): Passive microwave sensor (= Radiometer) thu phát xạ vi sóng tự nhiên từ Trái Đất."
   },
   {
     "id": 54,
     "chapter": 2,
     "source": "Bài 2.4 - Passive Microwave RS",
-    "q": "Vì sao dữ liệu viễn thám vi sóng bị động (như SMOS, SMAP) thường có độ phân giải không gian rất thô (footprint rất lớn)?",
+    "q": "Vì sao dữ liệu vi sóng bị động (như SMOS, SMAP) có độ phân giải không gian thô (footprint lớn)?",
     "options": [
-      "Vì mức năng lượng vi sóng tự nhiên phát ra từ Trái Đất rất thấp nên cảm biến phải có góc nhìn (footprint) lớn để thu đủ tín hiệu",
-      "Vì sóng vi sóng bị mây che khuất hoàn toàn",
+      "Năng lượng vi sóng tự nhiên rất yếu nên cần góc nhìn lớn",
+      "Vì sóng vi sóng bị mây che khuất hoàn toàn trên tầng cao",
       "Vì vệ tinh vi sóng bị động bay ở quỹ đạo địa tĩnh 36,000 km",
-      "Vì không thể gắn anten lớn lên vệ tinh quỹ đạo cực"
+      "Vì không thể gắn anten thu tín hiệu lên vệ tinh quỹ đạo cực"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.4 (trang 9): Energy level is much lower than in visible or infrared, so field-of-view (= footprint) must be correspondingly larger."
+    "explain": "Slide Bài 2.4 (trang 9): Mức năng lượng rất thấp so với quang học/hồng ngoại nên footprint phải lớn hơn tương ứng."
   },
   {
     "id": 55,
     "chapter": 2,
     "source": "Bài 2.4 - Passive Microwave RS",
-    "q": "Trong viễn thám vi sóng bị động, mối quan hệ giữa Độ phát xạ vi sóng (e), Nhiệt độ sáng (T_b), Nhiệt độ vật lý (T) và Hằng số điện môi là gì?",
+    "q": "Trong vi sóng bị động, quan hệ giữa độ phát xạ e, nhiệt độ sáng T_b, nhiệt độ T và hằng số điện môi là gì?",
     "options": [
-      "e = T_b / T; và độ phát xạ vi sóng tỉ lệ nghịch với hằng số điện môi của vật liệu",
-      "e = T / T_b; và độ phát xạ vi sóng tỉ lệ thuận với hằng số điện môi",
-      "e = T_b × T; và không phụ thuộc hằng số điện môi",
-      "T_b luôn lớn hơn T ở mọi bề mặt tự nhiên"
+      "e = T_b / T; e tỉ lệ nghịch hằng số điện môi",
+      "e = T / T_b; e tỉ lệ thuận hằng số điện môi",
+      "e = T_b × T; e độc lập với hằng số điện môi",
+      "T_b luôn lớn hơn T ở mọi bề mặt tự nhiên trên TĐ"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.4 (trang 10–11): e = T_b / T, và microwave emissivity tỉ lệ nghịch với hằng số điện môi (nước/đất ẩm có hằng số điện môi cao ⇒ e thấp)."
+    "explain": "Slide Bài 2.4 (trang 10–11): e = T_b / T, và microwave emissivity tỉ lệ nghịch với hằng số điện môi."
   },
   {
     "id": 56,
     "chapter": 2,
     "source": "Bài 2.4 - Passive Microwave RS",
-    "q": "Trong mô hình truyền bức xạ vi sóng bị động (Radiative Transfer), đại lượng VOD (Vegetation Optical Depth) biểu thị điều gì?",
+    "q": "Trong truyền bức xạ vi sóng bị động, đại lượng VOD (Vegetation Optical Depth) biểu thị điều gì?",
     "options": [
-      "Mức độ hấp thụ/suy giảm của tán thực vật đối với phát xạ vi sóng từ đất (dùng tách riêng độ ẩm đất và sinh khối thực vật)",
-      "Độ sâu mực nước ngập trong đô thị",
-      "Độ sâu thâm nhập của ánh sáng xanh dương xuống đại dương",
-      "Tốc độ dịch chuyển của vệ tinh trên quỹ đạo"
+      "Mức hấp thụ của tán cây đối với vi sóng từ đất",
+      "Độ sâu mực nước ngập lụt trong khu vực đô thị",
+      "Độ sâu thâm nhập của ánh sáng xanh xuống đại dương",
+      "Tốc độ dịch chuyển của vệ tinh trên quỹ đạo cực"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.4 (trang 13): Thực vật vừa phát xạ vừa hấp thụ vi sóng từ đất, biểu diễn qua VOD; kết hợp đa bước sóng & phân cực giúp tách độ ẩm đất và sinh khối."
+    "explain": "Slide Bài 2.4 (trang 13): Thực vật hấp thụ phát xạ vi sóng từ đất (biểu diễn qua VOD), giúp tách độ ẩm đất và sinh khối."
   },
   {
     "id": 57,
     "chapter": 2,
     "source": "Bài 2.4 - Passive Microwave RS",
-    "q": "Hai sứ mệnh vệ tinh tiêu biểu chuyên đo Độ ẩm đất (Soil Moisture) bằng vi sóng băng L là gì?",
+    "q": "Hai sứ mệnh vệ tinh tiêu biểu đo Độ ẩm đất bằng vi sóng băng L là gì?",
     "options": [
-      "SMOS (ESA — từng gặp nhiễu RFI quân sự) và SMAP (NASA — phóng 1/2015)",
+      "SMOS (ESA) và SMAP (NASA)",
       "Sentinel-2 (ESA) và Landsat-9 (USGS)",
-      "ICESat-2 (NASA) và GEDI (ISS)",
+      "ICESat-2 (NASA) và GEDI (trên ISS)",
       "WorldView-3 (Maxar) và QuickBird"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.4 (trang 15–16): SMOS (ESA, L-band, gặp vấn đề Radio Frequency Interference - RFI) và SMAP (NASA, Soil Moisture Active/Passive, 1/2015)."
+    "explain": "Slide Bài 2.4 (trang 15–16): SMOS (ESA, L-band, gặp nhiễu RFI) và SMAP (NASA, 1/2015)."
   },
   {
     "id": 58,
@@ -2982,107 +2980,107 @@
     "source": "Bài 2.4 & 2.5 - Microwave Bands",
     "q": "Sắp xếp các băng tần vi sóng sau theo thứ tự bước sóng từ DÀI NHẤT đến NGẮN NHẤT:",
     "options": [
-      "P (30–100 cm) > L (15–30 cm) > S (7.5–15 cm) > C (4–7.5 cm) > X (2.4–4 cm)",
+      "P > L > S > C > X",
       "X > C > S > L > P",
       "C > L > X > P > S",
       "L > P > C > X > S"
     ],
     "answer": 0,
-    "explain": "Bảng băng tần Bài 2.4 & 2.5: P/UHF (30–100 cm) > L (15–30 cm) > S (7.5–15 cm) > C (4.0–7.5 cm) > X (2.4–4.0 cm) > Ku > K > Ka."
+    "explain": "Bảng băng tần Bài 2.4 & 2.5: P (30–100 cm) > L (15–30 cm) > S (7.5–15 cm) > C (4–7.5 cm) > X (2.4–4 cm)."
   },
   {
     "id": 59,
     "chapter": 2,
     "source": "Bài 2.5 - Radar RS",
-    "q": "So với viễn thám vi sóng bị động (Passive Microwave), Radar chủ động (SAR) có đặc điểm nổi bật nào?",
+    "q": "So với vi sóng bị động, Radar chủ động (SAR) có đặc điểm nổi bật nào?",
     "options": [
-      "Đạt độ phân giải không gian cao hơn nhiều, rất nhạy với độ nhám bề mặt, có nhiều nhiễu ngẫu nhiên (speckle) và biến dạng hình học, đo được địa hình/biến dạng (InSAR)",
-      "Độ phân giải không gian thô hơn và không có biến dạng hình học",
-      "Không nhạy với độ nhám bề mặt và không bị bóng khuất",
-      "Chỉ thu bức xạ nhiệt tự nhiên và không hoạt động khi có mây"
+      "Phân giải cao hơn, nhạy độ nhám, đo được InSAR",
+      "Độ phân giải không gian thô hơn và không bị biến dạng",
+      "Không nhạy với độ nhám bề mặt và không có bóng khuất",
+      "Chỉ thu bức xạ nhiệt tự nhiên và bị mây che khuất"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.5 (trang 9): Radar nhạy hơn với độ nhám bề mặt, có phân giải không gian cao hơn, nhiều nhiễu ngẫu nhiên hơn, có distortion/shading, và đo được InSAR."
+    "explain": "Slide Bài 2.5 (trang 9): Radar nhạy độ nhám, phân giải cao hơn, có nhiễu speckle/distortion và đo được địa hình/biến dạng (InSAR)."
   },
   {
     "id": 60,
     "chapter": 2,
     "source": "Bài 2.5 - Radar RS",
-    "q": "Trong giám sát ngập lụt bằng ảnh SAR (vd Sentinel-1), vì sao vùng nước ngập ngoài đồng trống có màu TỐI ĐEN còn khu dân cư bị ngập lại có điểm SÁNG RỰC?",
+    "q": "Trong ảnh ngập lụt SAR, vì sao mặt nước đồng trống tối đen còn khu dân cư ngập lại sáng rực?",
     "options": [
-      "Mặt nước phẳng gây phản xạ gương (specular) hắt sóng ra xa anten (tối đen); còn nước kết hợp tường nhà gây tán xạ kép (double-bounce) phản hồi cực mạnh về anten (sáng rực)",
-      "Nước ngoài đồng hấp thụ hoàn toàn sóng radar còn tường nhà phát ra tia laser",
-      "Vùng đồng trống bị bóng khuất radar còn khu dân cư bị tán xạ Rayleigh",
-      "Mặt nước phản xạ khuếch tán đều còn mái nhà hấp thụ hoàn toàn vi sóng"
+      "Nước phản xạ gương (đen); nhà ngập gây tán xạ kép (sáng)",
+      "Nước hấp thụ hoàn toàn sóng radar còn tường nhà phát tia laser",
+      "Vùng đồng trống bị bóng khuất còn khu dân cư bị tán xạ Rayleigh",
+      "Mặt nước phản xạ khuếch tán đều còn mái nhà hấp thụ vi sóng"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.5 (trang 14): Mặt nước tĩnh phản xạ gương làm tín hiệu backscatter rất thấp (đen), còn ngập đô thị tạo hiệu ứng 'double bounce' sáng rực."
+    "explain": "Slide Bài 2.5 (trang 14): Mặt nước tĩnh phản xạ gương (đen), ngập đô thị tạo hiệu ứng 'double bounce' sáng rực."
   },
   {
     "id": 61,
     "chapter": 2,
     "source": "Bài 2.5 - Radar RS",
-    "q": "Kỹ thuật Giao thoa Radar (InSAR — Interferometric SAR) phát hiện sụt lún mặt đất (Subsidence) bằng cách đo đại lượng nào giữa 2 ảnh SAR chụp ở hai thời điểm khác nhau?",
+    "q": "Kỹ thuật InSAR phát hiện sụt lún mặt đất bằng cách đo đại lượng nào giữa 2 ảnh SAR?",
     "options": [
-      "Độ dịch chuyển pha (phase shift) của sóng radar tạo thành bản đồ giao thoa (interferogram)",
+      "Độ dịch chuyển pha (phase shift)",
       "Sự thay đổi chỉ số thực vật NDVI giữa hai mùa",
       "Chênh lệch nhiệt độ sáng của băng tần nhiệt TIR",
-      "Sự thay đổi số lượng kênh phổ quang học"
+      "Sự thay đổi số lượng kênh phổ quang học thu được"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.5 (trang 16): Hai ảnh SAR chụp cùng khu vực ở 2 thời điểm; nếu mặt đất dịch chuyển sẽ sinh ra phase shift và được lập bản đồ bằng interferogram."
+    "explain": "Slide Bài 2.5 (trang 16): Hai ảnh SAR chụp ở 2 thời điểm ghi nhận phase shift khi mặt đất dịch chuyển, lập bản đồ interferogram."
   },
   {
     "id": 62,
     "chapter": 2,
     "source": "Bài 2.5 - Radar RS",
-    "q": "Sứ mệnh SRTM (Shuttle Radar Topographical Mission) của NASA năm 2000 đã tạo ra sản phẩm nào và có độ phân giải bao nhiêu?",
+    "q": "Sứ mệnh SRTM năm 2000 của NASA tạo ra sản phẩm gì và độ phân giải bao nhiêu?",
     "options": [
-      "Mô hình số độ cao (DEM) độ phân giải 30 m (Mỹ, Úc) và 90 m (phần còn lại của thế giới) trong sứ mệnh 11 ngày",
+      "DEM 30 m (Mỹ/Úc) và 90 m (thế giới)",
       "Bản đồ độ ẩm đất toàn cầu độ phân giải 36 km",
       "Bản đồ nhiệt độ mặt biển El Niño độ phân giải 1 km",
       "Đám mây điểm LiDAR độ chính xác 2 cm toàn cầu"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.5 (trang 17): SRTM là sứ mệnh 11 ngày năm 2000 của NASA, tạo DEM 30 m cho Mỹ/Úc và 90 m cho phần còn lại thế giới."
+    "explain": "Slide Bài 2.5 (trang 17): SRTM là sứ mệnh 11 ngày năm 2000, tạo DEM 30 m cho Mỹ/Úc và 90 m cho phần còn lại."
   },
   {
     "id": 63,
     "chapter": 2,
     "source": "Bài 2.5 - Radar RS",
-    "q": "Radar đo cao (Radar Altimeter, ví dụ trên vệ tinh TOPEX/Poseidon) khác với SAR ở góc nhìn và ứng dụng chính nào?",
+    "q": "Radar đo cao (Radar Altimeter, vd TOPEX/Poseidon) khác SAR ở góc nhìn và ứng dụng nào?",
     "options": [
-      "Nhìn thẳng đứng xuống dưới (nadir-looking), chủ yếu đo cao độ mặt biển (theo dõi El Niño), băng và đất liền",
-      "Nhìn nghiêng sang ngang (side-looking) để tạo ảnh ngập lụt 10 m",
-      "Thu bức xạ nhiệt để phát hiện cháy rừng",
-      "Quét laser để vẽ mô hình 3D từng tòa nhà"
+      "Nhìn thẳng đứng (nadir) đo mực biển, băng, đất",
+      "Nhìn nghiêng sang ngang để tạo ảnh ngập lụt 10 m",
+      "Thu bức xạ nhiệt để phát hiện cháy rừng quy mô nhỏ",
+      "Quét laser để dựng mô hình 3D từng tòa nhà đô thị"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.5 (trang 19): Radar altimeters là cảm biến radar nhìn thẳng đứng (nadir looking), đo mực nước biển (biến động El Niño trên TOPEX/Poseidon), băng và đất."
+    "explain": "Slide Bài 2.5 (trang 19): Radar altimeter nhìn thẳng đứng (nadir looking), đo cao độ biển (El Niño), băng và đất."
   },
   {
     "id": 64,
     "chapter": 2,
     "source": "Bài 2.5 - Radar RS",
-    "q": "Để sóng Radar xuyên sâu qua tán rừng rậm xuống tận mặt đất (ví dụ phát hiện ngập dưới tán rừng), nên chọn băng tần nào?",
+    "q": "Để sóng Radar xuyên sâu qua tán rừng rậm xuống mặt đất, nên chọn băng tần nào?",
     "options": [
-      "Băng L (15–30 cm) hoặc băng P (30–100 cm) — bước sóng dài xuyên tán tốt",
-      "Băng X (2.4–4 cm) — bước sóng ngắn chỉ tán xạ ở mặt trên tán lá",
-      "Băng Ka (0.75–1.19 cm)",
-      "Dải ánh sáng khả kiến (Blue–Red)"
+      "Băng L (15–30 cm) hoặc P (30–100 cm)",
+      "Băng X (2.4–4 cm) có bước sóng ngắn nhất",
+      "Băng Ka (0.75–1.19 cm) nhạy hạt mưa",
+      "Dải ánh sáng khả kiến (Blue – Green – Red)"
     ],
     "answer": 0,
-    "explain": "Slide Bài 2.5 (trang 11): Các phần tử có kích thước ≥ bước sóng sẽ tán xạ sóng radar; bước sóng dài (L-band như ALOS-2 PALSAR-2) ít bị lá cây tán xạ nên xuyên tán mạnh hơn X/C-band."
+    "explain": "Bước sóng dài (L-band, P-band) ít bị lá cây tán xạ nên xuyên tán rừng tốt hơn X/C-band."
   },
   {
     "id": 65,
     "chapter": 2,
     "source": "Bài 2.5 - Radar RS",
-    "q": "Radar thời tiết đo lượng mưa (Rainfall radar) theo Bài 2.5 chủ yếu sử dụng loại radar nào?",
+    "q": "Radar thời tiết đo lượng mưa (Rainfall radar) theo Bài 2.5 chủ yếu sử dụng loại nào?",
     "options": [
-      "Radar Doppler băng tần C (C-band Doppler radar)",
-      "LiDAR đếm photon",
-      "Radar đo cao băng P",
+      "Radar Doppler băng tần C",
+      "LiDAR đếm photon trên quỹ đạo",
+      "Radar đo cao băng tần P",
       "Cảm biến quang học đa phổ"
     ],
     "answer": 0,
@@ -3092,96 +3090,96 @@
     "id": 66,
     "chapter": 3,
     "source": "Bài 3.1 - Preprocessing",
-    "q": "Bốn nội dung chính của giai đoạn Tiền xử lý và hiệu chỉnh ảnh viễn thám (Pre-processing Image Data) theo Bài 3.1 là gì?",
+    "q": "Bốn nội dung chính của Tiền xử lý ảnh viễn thám (Bài 3.1) gồm:",
     "options": [
-      "Hiệu chỉnh hình học, Hiệu chỉnh khí quyển, Hiệu chỉnh bức xạ, và Tổ hợp quang phổ các dải",
-      "Lọc Median, Ma trận sai số, Hệ số Kappa, và Phát hiện thay đổi",
-      "Phân loại giám định, Phi giám định, Logic mờ, và Mạng nơ-ron ANN",
-      "Quỹ đạo địa tĩnh, Quỹ đạo cực, Whiskbroom, và Pushbroom"
+      "Hình học, Khí quyển, Bức xạ, Tổ hợp phổ",
+      "Lọc Median, Ma trận sai số, Hệ số Kappa, Change Detection",
+      "Giám định, Phi giám định, Logic mờ, Mạng nơ-ron ANN",
+      "Quỹ đạo địa tĩnh, Quỹ đạo cực, Whiskbroom, Pushbroom"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.1 (trang 2): 1. Geometric Correction, 2. Atmospheric Correction, 3. Radiometric Correction, 4. Spectral band combinations."
+    "explain": "Slide Bài 3.1 (trang 2): 1. Geometric Correction, 2. Atmospheric Correction, 3. Radiometric Correction, 4. Spectral combinations."
   },
   {
     "id": 67,
     "chapter": 3,
     "source": "Bài 3.1 - Preprocessing",
-    "q": "Trong hiệu chỉnh biến dạng hình học (Bài 3.1), kỹ thuật 'Chỉnh hình trực giao' (Orthorectification) có nhiệm vụ đặc thù nào?",
+    "q": "Trong hiệu chỉnh hình học (Bài 3.1), 'Chỉnh hình' (Orthorectification) có nhiệm vụ gì?",
     "options": [
-      "Loại bỏ các biến dạng hình học do sự biến đổi chênh cao địa hình (loại bỏ sai số phối cảnh)",
-      "Chỉ gán thông tin hệ tọa độ để phần mềm GIS đọc được (Geocoding)",
-      "Loại bỏ ảnh hưởng tán xạ của hơi nước trong khí quyển",
+      "Loại bỏ biến dạng phối cảnh do địa hình",
+      "Gán thông tin hệ tọa độ cho phần mềm GIS đọc",
+      "Loại bỏ ảnh hưởng tán xạ của hơi nước khí quyển",
       "Làm mịn các pixel nhiễu sau khi phân loại lớp phủ"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.1 (trang 4): Orthorectification (Chỉnh hình) loại bỏ biến dạng do thay đổi địa hình (loại bỏ phối cảnh)."
+    "explain": "Slide Bài 3.1 (trang 4): Orthorectification loại bỏ biến dạng do thay đổi địa hình (loại bỏ phối cảnh)."
   },
   {
     "id": 68,
     "chapter": 3,
     "source": "Bài 3.1 - Preprocessing",
-    "q": "Trong Bài 3.1, quá trình cung cấp thông tin hệ tọa độ cho ảnh để các phần mềm GIS có thể đọc và định vị đúng được gọi là gì?",
+    "q": "Quá trình cung cấp thông tin hệ tọa độ để phần mềm đọc được ảnh (Bài 3.1) gọi là gì?",
     "options": [
-      "Mã hóa thông tin địa lý (Geocoding)",
+      "Mã hóa địa lý (Geocoding)",
       "Chỉnh hình trực giao (Orthorectification)",
       "Hiệu chỉnh bức xạ (Radiometric correction)",
       "Lọc làm mịn không gian (Spatial filtering)"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.1 (trang 4): Geocoding = cung cấp thông tin hệ tọa độ cho ảnh để các phần mềm có thể đọc được."
+    "explain": "Slide Bài 3.1 (trang 4): Geocoding = cung cấp thông tin hệ tọa độ cho ảnh để các phần mềm đọc được."
   },
   {
     "id": 69,
     "chapter": 3,
     "source": "Bài 3.1 - Preprocessing",
-    "q": "Phương trình hiệu chỉnh khí quyển trong Bài 3.1 được viết là: Ls = H × T × r × T + Lp. Đại lượng Lp biểu thị điều gì?",
+    "q": "Trong phương trình Ls = H × T × r × T + Lp (Bài 3.1), đại lượng Lp là gì?",
     "options": [
-      "Bức xạ tán xạ đường truyền khí quyển (Atmospheric path radiance, phụ thuộc bước sóng)",
-      "Độ phản xạ bề mặt thực của đối tượng mặt đất",
-      "Tổng bức xạ chiếu xuống từ Mặt Trời (downwelling radiation)",
-      "Hệ số truyền qua khí quyển"
+      "Bức xạ tán xạ đường truyền khí quyển",
+      "Độ phản xạ bề mặt thực của đối tượng đất",
+      "Tổng bức xạ chiếu xuống từ Mặt Trời (H)",
+      "Hệ số truyền qua tầng khí quyển (T)"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.1 (trang 6): Ls = tổng bức xạ đo tại cảm biến; H = total downwelling radiation; r = độ phản xạ bề mặt; T = truyền qua khí quyển; Lp = atmospheric path radiance."
+    "explain": "Slide Bài 3.1 (trang 6): Lp = atmospheric path radiance (phụ thuộc bước sóng)."
   },
   {
     "id": 70,
     "chapter": 3,
     "source": "Bài 3.1 - Preprocessing",
-    "q": "Trong phương trình hiệu chỉnh khí quyển Ls = H × T × r × T + Lp, tại sao hệ số truyền qua khí quyển T xuất hiện HAI lần (T × r × T)?",
+    "q": "Vì sao hệ số truyền qua T xuất hiện 2 lần trong công thức Ls = H × T × r × T + Lp?",
     "options": [
-      "Vì bức xạ Mặt Trời đi qua khí quyển 2 lượt: từ Mặt Trời xuống mặt đất và từ mặt đất phản xạ ngược lên cảm biến",
-      "Vì mỗi vệ tinh luôn có 2 cảm biến chụp cùng lúc",
-      "Vì ảnh quang học luôn có 2 kênh phổ Red và NIR",
-      "Vì công thức tính trung bình cho cả ban ngày lẫn ban đêm"
+      "Bức xạ đi qua khí quyển 2 lượt (xuống & lên)",
+      "Vì mỗi vệ tinh luôn mang 2 cảm biến chụp cùng lúc",
+      "Vì ảnh quang học luôn cần 2 kênh Red và NIR",
+      "Vì công thức tính trung bình cho cả ngày và đêm"
     ],
     "answer": 0,
-    "explain": "Bức xạ bị khí quyển làm suy giảm một lần trên đường đi xuống (H·T), phản xạ tại bề mặt (·r), rồi suy giảm thêm một lần nữa trên đường truyền ngược lên cảm biến (·T)."
+    "explain": "Bức xạ suy giảm qua khí quyển 1 lần lúc đi xuống bề mặt và 1 lần lúc phản xạ ngược lên cảm biến."
   },
   {
     "id": 71,
     "chapter": 3,
     "source": "Bài 3.1 - Preprocessing",
-    "q": "Hiệu chỉnh sai khác về bức xạ (Radiometric Correction) đặc biệt cần thiết khi nào và nhằm khắc phục nguyên nhân nào?",
+    "q": "Hiệu chỉnh sai khác về bức xạ (Radiometric Correction) dùng trong trường hợp nào?",
     "options": [
-      "Khi so sánh chuỗi ảnh chụp ở nhiều thời điểm/mùa khác nhau, do sai khác góc phương vị Mặt Trời, khoảng cách Mặt Trời–Trái Đất và điều kiện khí quyển",
-      "Khi muốn chuyển ảnh vệ tinh từ hệ tọa độ WGS84 sang VN-2000",
-      "Khi muốn đếm số pixel phân loại đúng trên đường chéo ma trận sai số",
-      "Khi muốn nén dung lượng file GeoTIFF"
+      "Đồng nhất ảnh chụp nhiều mùa/thời điểm khác nhau",
+      "Chuyển ảnh vệ tinh từ hệ tọa độ WGS84 sang VN-2000",
+      "Đếm số pixel đúng trên đường chéo ma trận sai số",
+      "Nén dung lượng file ảnh GeoTIFF trước khi xuất bản"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.1 (trang 7): Radiometric correction áp dụng cho các tập dữ liệu đo trong nhiều khoảng thời gian/mùa khác nhau do thay đổi sun's azimuth, khoảng cách Mặt Trời–Trái Đất và khí quyển."
+    "explain": "Slide Bài 3.1 (trang 7): Radiometric correction hiệu chỉnh ảnh đa thời gian/mùa do khác góc phương vị Mặt Trời, khoảng cách Mặt Trời–TĐ và khí quyển."
   },
   {
     "id": 72,
     "chapter": 3,
     "source": "Bài 3.1 - Preprocessing",
-    "q": "Theo Bài 3.1, công thức tính chỉ số nước NDWI cho ảnh Landsat / Sentinel-2 là gì?",
+    "q": "Theo Bài 3.1, công thức tính NDWI cho ảnh Landsat / Sentinel-2 là gì?",
     "options": [
-      "NDWI = (Green − NIR) / (Green + NIR)",
-      "NDWI = (NIR − Red) / (NIR + Red)",
-      "NDWI = (SWIR − NIR) / (SWIR + NIR)",
-      "NDWI = (Red − Blue) / (Red + Blue)"
+      "(Green − NIR) / (Green + NIR)",
+      "(NIR − Red) / (NIR + Red)",
+      "(SWIR − NIR) / (SWIR + NIR)",
+      "(Red − Blue) / (Red + Blue)"
     ],
     "answer": 0,
     "explain": "Slide Bài 3.1 (trang 12): NDWI (Landsat/Sentinel-2) = (Green − NIR) / (Green + NIR)."
@@ -3190,26 +3188,26 @@
     "id": 73,
     "chapter": 3,
     "source": "Bài 3.1 - Preprocessing",
-    "q": "Công thức chỉ số nước cải tiến mNDWI (Modified NDWI) trong Bài 3.1 sử dụng hai kênh phổ nào?",
+    "q": "Công thức chỉ số nước cải tiến mNDWI trong Bài 3.1 dùng hai kênh nào?",
     "options": [
-      "Green và SWIR: mNDWI = (Green − SWIR) / (Green + SWIR)",
-      "Red và NIR: (Red − NIR) / (Red + NIR)",
-      "Blue và TIR: (Blue − TIR) / (Blue + TIR)",
-      "NIR và Red: (NIR − Red) / (NIR + Red)"
+      "(Green − SWIR) / (Green + SWIR)",
+      "(Red − NIR) / (Red + NIR)",
+      "(Blue − TIR) / (Blue + TIR)",
+      "(NIR − Red) / (NIR + Red)"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.1 (trang 12): mNDWI = (Green − SWIR) / (Green + SWIR), giúp tách mặt nước khỏi đất xây dựng đô thị chính xác hơn."
+    "explain": "Slide Bài 3.1 (trang 12): mNDWI = (Green − SWIR) / (Green + SWIR)."
   },
   {
     "id": 74,
     "chapter": 3,
     "source": "Bài 3.1 - Preprocessing",
-    "q": "Theo Bài 3.1, công thức NDWI dành cho ảnh MODIS (đo độ ẩm thực vật) là gì?",
+    "q": "Theo Bài 3.1, công thức NDWI dành cho ảnh MODIS là gì?",
     "options": [
-      "NDWI_MODIS = (NIR − SWIR) / (NIR + SWIR)",
-      "NDWI_MODIS = (Green − NIR) / (Green + NIR)",
-      "NDWI_MODIS = (SWIR − Green) / (SWIR + Green)",
-      "NDWI_MODIS = (Red − SWIR) / (Red + SWIR)"
+      "(NIR − SWIR) / (NIR + SWIR)",
+      "(Green − NIR) / (Green + NIR)",
+      "(SWIR − Green) / (SWIR + Green)",
+      "(Red − SWIR) / (Red + SWIR)"
     ],
     "answer": 0,
     "explain": "Slide Bài 3.1 (trang 12): NDWI_MODIS = (NIR − SWIR) / (NIR + SWIR)."
@@ -3220,223 +3218,223 @@
     "source": "Bài 3.2 - Image Processing",
     "q": "Bản chất của quá trình Phân loại ảnh viễn thám (Image Classification) là gì?",
     "options": [
-      "Chuyển đổi các giá trị phổ gốc phức tạp của từng ô lưới (pixel) thành bản đồ chuyên đề (như bản đồ lớp phủ đất) dễ đọc và dễ hiểu",
+      "Chuyển giá trị phổ từng pixel thành bản đồ chuyên đề",
       "Loại bỏ sai số phối cảnh do chênh cao địa hình bằng DEM",
-      "Tính bước sóng cực đại bức xạ từ nhiệt độ bề mặt",
-      "Ghép nhiều ảnh thành một file ảnh màu thực RGB"
+      "Tính bước sóng cực đại bức xạ từ nhiệt độ bề mặt đất",
+      "Ghép nhiều ảnh vệ tinh thành một file ảnh màu thực RGB"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.2 (trang 5): Phân loại ảnh chuyển giá trị phổ gốc trong mỗi ô lưới thành bản đồ chuyên đề (vd bản đồ lớp phủ)."
+    "explain": "Slide Bài 3.2 (trang 5): Phân loại ảnh chuyển giá trị phổ gốc mỗi ô lưới thành bản đồ chuyên đề (vd bản đồ lớp phủ)."
   },
   {
     "id": 76,
     "chapter": 3,
     "source": "Bài 3.2 - Image Processing",
-    "q": "Sự khác nhau cơ bản giữa kỹ thuật Logic cứng (Hard Logic) và Lập luận mờ (Fuzzy Logic) trong phân loại ảnh là gì?",
+    "q": "Sự khác biệt giữa Logic cứng (Hard Logic) và Lập luận mờ (Fuzzy Logic) trong phân loại ảnh là gì?",
     "options": [
-      "Hard Logic gán mỗi pixel vào duy nhất 1 lớp; Fuzzy Logic cho phép một pixel thuộc nhiều hơn 1 lớp với mức độ thành viên khác nhau",
-      "Hard Logic dùng cho ảnh Radar còn Fuzzy Logic chỉ dùng cho ảnh LiDAR",
+      "Hard Logic gán đúng 1 lớp; Fuzzy Logic cho phép nhiều lớp",
+      "Hard Logic dùng cho ảnh Radar còn Fuzzy Logic chỉ dùng cho LiDAR",
       "Hard Logic không cần dữ liệu phổ còn Fuzzy Logic không cần máy tính",
-      "Fuzzy Logic chỉ cho phép phân loại tối đa 2 lớp (đất và nước)"
+      "Fuzzy Logic chỉ cho phép phân loại tối đa 2 lớp là đất và nước"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.2 (trang 5): Hard logic gán mỗi ô lưới vào 1 lớp duy nhất; Fuzzy logic thừa nhận ranh giới tự nhiên chuyển tiếp nên 1 ô lưới có thể được gán với nhiều hơn 1 lớp."
+    "explain": "Slide Bài 3.2 (trang 5): Hard logic gán mỗi ô lưới vào 1 lớp duy nhất; Fuzzy logic có thể gán nhiều hơn 1 lớp."
   },
   {
     "id": 77,
     "chapter": 3,
     "source": "Bài 3.2 - Image Processing",
-    "q": "Phân loại ảnh trực quan (Visual Classification) khác với Phân loại ảnh kỹ thuật số (Digital Image Classification) ở điểm nào?",
+    "q": "Phân loại trực quan (Visual Classification) khác Phân loại kỹ thuật số (Digital) ở điểm nào?",
     "options": [
-      "Phân loại trực quan dựa vào khả năng và kinh nghiệm người phân tích (tông màu, tương phản, hình dạng...); phân loại số dùng thuật toán máy tính xử lý giá trị phổ",
-      "Phân loại trực quan luôn dùng mạng nơ-ron nhân tạo ANN",
-      "Phân loại số không sử dụng giá trị phổ của các pixel",
+      "Trực quan dựa mắt người (tông màu, hình dạng); số dùng thuật toán",
+      "Phân loại trực quan luôn sử dụng mạng nơ-ron nhân tạo ANN",
+      "Phân loại kỹ thuật số không sử dụng giá trị phổ của các pixel",
       "Phân loại trực quan chỉ áp dụng được cho ảnh vi sóng bị động"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.2 (trang 6): Visual classification phụ thuộc khả năng người phân tích dựa vào tông màu, độ tương phản, hình dạng; Digital gồm Supervised và Unsupervised."
+    "explain": "Slide Bài 3.2 (trang 6): Visual dựa vào khả năng người phân tích (tông màu, tương phản, hình dạng); Digital dùng Supervised/Unsupervised."
   },
   {
     "id": 78,
     "chapter": 3,
     "source": "Bài 3.2 - Image Processing",
-    "q": "Trình tự đúng của quy trình Phân loại ảnh Phi giám định (Unsupervised Classification) theo sơ đồ Bài 3.2 là gì?",
+    "q": "Trình tự đúng của quy trình Phân loại Phi giám định (Unsupervised) trong Bài 3.2 là:",
     "options": [
-      "Phân cụm dữ liệu theo phổ (Clustering) → Phân loại thành các nhóm → Gán tên lớp bằng kiểm chứng thực địa (Field check) → Đánh giá đạt yêu cầu",
-      "Chọn mẫu huấn luyện (Training pixels) → Tính đặc trưng thống kê → Phân loại vào lớp đã định trước",
-      "Lọc Median 7×7 → Tính hệ số Kappa → Chụp ảnh vệ tinh",
-      "Chỉnh hình trực giao → Chọn mẫu huấn luyện → Chạy Maximum Likelihood"
+      "Phân cụm phổ → Phân nhóm → Kiểm tra thực địa đặt tên",
+      "Chọn mẫu huấn luyện → Tính thống kê → Phân vào lớp đã định",
+      "Lọc Median 7×7 → Tính hệ số Kappa → Chụp ảnh vệ tinh mới",
+      "Chỉnh hình trực giao → Chọn mẫu huấn luyện → Chạy MLC"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.2 (trang 8): Unsupervised: Separate data into groups with clustering → Classify into groups → Assign name to each group (field check) → Satisfactory?"
+    "explain": "Slide Bài 3.2 (trang 8): Unsupervised: Clustering → Classify into groups → Assign name (field check)."
   },
   {
     "id": 79,
     "chapter": 3,
     "source": "Bài 3.2 - Image Processing",
-    "q": "Trình tự đúng của quy trình Phân loại ảnh Giám định (Supervised Classification) theo sơ đồ Bài 3.2 là gì?",
+    "q": "Trình tự đúng của quy trình Phân loại Giám định (Supervised) trong Bài 3.2 là:",
     "options": [
-      "Chọn các pixel mẫu huấn luyện (Training pixels) cho từng lớp → Tính đặc trưng thống kê → Phân loại dữ liệu vào các lớp đã định nghĩa → Đánh giá",
-      "Tự động phân cụm bằng ISODATA → Kiểm tra thực địa để đặt tên cụm",
-      "Tính tổng biên hàng và cột → Tính hệ số Kappa → Chỉnh hình ảnh",
-      "Chỉ quan sát mắt thường để khoanh vùng trực tiếp trên màn hình"
+      "Chọn mẫu huấn luyện → Tính thống kê → Phân loại vào lớp",
+      "Tự động phân cụm bằng ISODATA → Kiểm tra thực địa đặt tên",
+      "Tính tổng biên hàng và cột → Tính hệ số Kappa → Chỉnh hình",
+      "Quan sát bằng mắt thường để khoanh vùng trực tiếp trên màn hình"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.2 (trang 8): Supervised: Choose training pixels for each category → Calculate statistical descriptors → Classify data into categories defined → Satisfactory?"
+    "explain": "Slide Bài 3.2 (trang 8): Supervised: Choose training pixels → Calculate statistical descriptors → Classify into defined categories."
   },
   {
     "id": 80,
     "chapter": 3,
     "source": "Bài 3.2 - Image Processing",
-    "q": "Thuật toán ISODATA trong Bài 3.2 là phương pháp tiêu biểu cho nhóm phân loại ảnh nào?",
+    "q": "Thuật toán ISODATA trong Bài 3.2 thuộc phương pháp phân loại nào?",
     "options": [
-      "Phân loại phi giám định (Unsupervised Classification)",
-      "Phân loại giám định (Supervised Classification)",
+      "Phân loại phi giám định (Unsupervised)",
+      "Phân loại giám định (Supervised)",
       "Hiệu chỉnh hình học (Orthorectification)",
       "Đánh giá độ chính xác (Accuracy Assessment)"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.2 (trang 9): Ví dụ phân loại phi giám định tại Oxnard, California sử dụng phương pháp ISODATA."
+    "explain": "Slide Bài 3.2 (trang 9): Ví dụ phân loại phi giám định sử dụng phương pháp ISODATA."
   },
   {
     "id": 81,
     "chapter": 3,
     "source": "Bài 3.2 - Image Processing",
-    "q": "Phương pháp 'Khả năng tối đa' (Maximum Likelihood Classifier — MLC) thuộc nhóm phân loại nào?",
+    "q": "Phương pháp 'Khả năng tối đa' (Maximum Likelihood Classifier — MLC) thuộc nhóm nào?",
     "options": [
-      "Phân loại giám định (Supervised Classification)",
-      "Phân loại phi giám định (Unsupervised Classification)",
+      "Phân loại giám định (Supervised)",
+      "Phân loại phi giám định (Unsupervised)",
       "Lọc làm mịn không gian (Spatial Filter)",
       "Phân loại trực quan bằng mắt thường"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.2 (trang 11): Maximum Likelihood Classifier là phương pháp kinh điển của Phân loại giám định (ví dụ vịnh San Francisco)."
+    "explain": "Slide Bài 3.2 (trang 11): Maximum Likelihood Classifier là phương pháp kinh điển của Phân loại giám định."
   },
   {
     "id": 82,
     "chapter": 3,
     "source": "Bài 3.2 - Image Processing",
-    "q": "Khi so sánh kết quả phân loại lớp phủ từ ảnh QuickBird và ảnh Landsat ETM tại cùng một khu vực (Bài 3.2), nhận xét nào ĐÚNG?",
+    "q": "Khi so sánh bản đồ phân loại từ QuickBird và Landsat ETM tại cùng một khu vực (Bài 3.2):",
     "options": [
-      "Ảnh có độ phân giải không gian cao hơn (QuickBird) cho bản đồ phân loại che phủ đất chi tiết và nhiều thông tin hơn",
-      "Ảnh Landsat ETM cho chi tiết từng ngôi nhà rõ hơn QuickBird",
-      "Độ phân giải không gian không ảnh hưởng đến mức độ chi tiết của bản đồ phân loại",
-      "QuickBird không thể dùng để phân loại bề mặt không thấm đô thị"
+      "QuickBird phân giải cao hơn nên chi tiết hơn",
+      "Landsat ETM cho chi tiết từng ngôi nhà rõ hơn QuickBird",
+      "Độ phân giải không gian không ảnh hưởng chi tiết bản đồ",
+      "QuickBird không phân loại được bề mặt không thấm đô thị"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.2 (trang 10 & 12): QuickBird độ phân giải cao hơn Landsat ETM nhiều nên trích xuất chi tiết đường chính, đường nhánh, nhà cửa và bản đồ che phủ chi tiết hơn."
+    "explain": "Slide Bài 3.2 (trang 12): Ảnh độ phân giải cao hơn (QuickBird) cho bản đồ phân loại chi tiết và nhiều thông tin hơn."
   },
   {
     "id": 83,
     "chapter": 3,
     "source": "Bài 3.2 - Image Processing",
-    "q": "Ba phương pháp phân loại bằng Mạng nơ-ron nhân tạo (ANN) được giới thiệu trong Bài 3.2 là gì?",
+    "q": "Ba phương pháp phân loại Mạng nơ-ron nhân tạo (ANN) trong Bài 3.2 là:",
     "options": [
-      "MLP (Multilayer Perceptron), KSOM (Kohonen Self-Organizing Map) và KSOM-SA (KSOM Simulated Annealing)",
+      "MLP, KSOM và KSOM-SA",
       "ISODATA, K-Means và Median Filter",
-      "NDVI, NDWI và NDBI",
-      "Rayleigh, Mie và Stefan-Boltzmann"
+      "NDVI, NDWI và chỉ số xây dựng NDBI",
+      "Rayleigh, Mie và định luật Stefan-Boltzmann"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.2 (trang 13): 3 phương pháp ANN là MLP (nhận thức đa lớp), KSOM (bản đồ tự tổ chức Kohonen) và KSOM-SA (tự tổ chức kết hợp mô phỏng tôi)."
+    "explain": "Slide Bài 3.2 (trang 13): 3 phương pháp ANN là MLP, KSOM và KSOM-SA."
   },
   {
     "id": 84,
     "chapter": 3,
     "source": "Bài 3.3 - Postprocessing",
-    "q": "Bốn nội dung chính của giai đoạn Hậu xử lý & Phân tích ảnh viễn thám (Post-processing Image Data) trong Bài 3.3 là gì?",
+    "q": "Bốn nội dung chính của giai đoạn Hậu xử lý ảnh (Bài 3.3) gồm:",
     "options": [
-      "Lọc không gian (Spatial Filters), Đánh giá độ chính xác (Accuracy Assessment), Phát hiện thay đổi (Change Detection), Tổng hợp dữ liệu & Mô hình không gian địa lý",
-      "Hiệu chỉnh hình học, Hiệu chỉnh khí quyển, Hiệu chỉnh bức xạ, Tổ hợp kênh",
-      "Thu thập mẫu huấn luyện, Phân cụm ISODATA, Chạy MLC, Chạy ANN",
-      "Phóng vệ tinh, Hiệu chuẩn anten, Tính bước sóng Wien, Vẽ phổ phản xạ"
+      "Lọc không gian, Độ chính xác, Change Detection, Mô hình GIS",
+      "Hiệu chỉnh hình học, Khí quyển, Bức xạ, Tổ hợp các kênh phổ",
+      "Thu mẫu huấn luyện, Phân cụm ISODATA, Chạy MLC, Chạy ANN",
+      "Phóng vệ tinh, Hiệu chuẩn anten, Tính Wien, Vẽ phổ phản xạ"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.3 (trang 2): 1. Spatial Filters, 2. Accuracy Assessment, 3. Change Detection, 4. Data integration and geospatial modelling."
+    "explain": "Slide Bài 3.3 (trang 2): 1. Spatial Filters, 2. Accuracy Assessment, 3. Change Detection, 4. Data integration & geospatial modelling."
   },
   {
     "id": 85,
     "chapter": 3,
     "source": "Bài 3.3 - Postprocessing",
-    "q": "Khi áp dụng bộ lọc làm mịn không gian Median Filter (3×3, 5×5, 7×7) sau phân loại, việc tăng kích thước cửa sổ từ 3×3 lên 7×7 sẽ gây ra tác động gì?",
+    "q": "Khi tăng kích thước cửa sổ lọc Median Filter từ 3×3 lên 7×7 (Bài 3.3), ảnh kết quả thay đổi thế nào?",
     "options": [
-      "Bản đồ trở nên mịn hơn và khử nhiễu pixel lẻ mạnh hơn, nhưng dễ làm mờ hoặc mất đi các đối tượng có kích thước nhỏ",
-      "Tăng độ phân giải không gian của ảnh lên gấp đôi",
+      "Mịn hơn nhưng dễ mất chi tiết nhỏ",
+      "Tăng độ phân giải không gian lên gấp đôi",
       "Làm tăng số lượng pixel nhiễu muối tiêu trên ảnh",
-      "Thay đổi hệ tọa độ địa lý của bản đồ"
+      "Thay đổi hệ tọa độ địa lý của bản đồ lớp phủ"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.3 (trang 3): Bộ lọc trung vị (Median filter) 3×3 → 5×5 → 7×7 làm mịn dần bản đồ lớp phủ, đánh đổi giữa mức độ khử nhiễu và khả năng giữ chi tiết nhỏ."
+    "explain": "Slide Bài 3.3 (trang 3): Median filter 3×3 → 5×5 → 7×7 làm mịn dần bản đồ nhưng dễ mất đối tượng nhỏ."
   },
   {
     "id": 86,
     "chapter": 3,
     "source": "Bài 3.3 - Postprocessing",
-    "q": "Hệ số thống kê Kappa (K_hat — Cohen, 1960) trong hậu xử lý ảnh viễn thám được dùng để làm gì và tính từ bảng nào?",
+    "q": "Hệ số thống kê Kappa (K_hat — Cohen, 1960) dùng để làm gì và tính từ đâu?",
     "options": [
-      "Đánh giá độ chính xác kết quả phân loại bằng kỹ thuật đa biến rời rạc, tính từ Ma trận sai số (Error / Confusion Matrix) giữa ảnh phân loại và dữ liệu tham chiếu",
-      "Hiệu chỉnh ảnh hưởng của góc phương vị Mặt Trời giữa các mùa",
-      "Tính diện tích bề mặt không thấm từ kênh SWIR và NIR",
+      "Đánh giá độ chính xác từ ma trận sai số",
+      "Hiệu chỉnh góc phương vị Mặt Trời giữa các mùa",
+      "Tính diện tích bề mặt không thấm từ SWIR và NIR",
       "Xác định độ cao quỹ đạo của vệ tinh địa tĩnh"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.3 (trang 4): Kappa là kỹ thuật đa biến rời rạc (discrete multivariate technique) tính từ ma trận sai số giữa kết quả phân loại và tham chiếu."
+    "explain": "Slide Bài 3.3 (trang 4): Kappa là kỹ thuật đa biến rời rạc đánh giá độ chính xác từ ma trận sai số."
   },
   {
     "id": 87,
     "chapter": 3,
     "source": "Bài 3.3 - Postprocessing",
-    "q": "Trong công thức tính hệ số Kappa: K_hat = [N·Σx_ii − Σ(x_i+ · x_+i)] / [N² − Σ(x_i+ · x_+i)], ký hiệu x_ii biểu thị đại lượng nào?",
+    "q": "Trong công thức Kappa K_hat = [N·Σx_ii − Σ(x_i+·x_+i)] / [N² − Σ(x_i+·x_+i)], x_ii là gì?",
     "options": [
-      "Số quan sát nằm trên đường chéo chính (hàng thứ i, cột thứ i) — tức số mẫu được phân loại ĐÚNG ở lớp i",
-      "Tổng số mẫu quan sát trên toàn bộ ma trận sai số",
-      "Tổng biên của hàng thứ i trong ma trận sai số",
-      "Số lượng lớp phân loại (số hàng r)"
+      "Số mẫu đúng trên đường chéo chính",
+      "Tổng số mẫu quan sát toàn ma trận (N)",
+      "Tổng biên của hàng thứ i trong ma trận",
+      "Tổng số lớp phân loại (số hàng r)"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.3 (trang 4): x_ii là số quan sát tại hàng i, cột i (đường chéo chính); x_i+ và x_+i là tổng biên hàng và cột thứ i; N là tổng số quan sát; r là số hàng."
+    "explain": "Slide Bài 3.3 (trang 4): x_ii là số quan sát tại hàng i, cột i (đường chéo chính)."
   },
   {
     "id": 88,
     "chapter": 3,
     "source": "Bài 3.3 - Postprocessing",
-    "q": "Ưu điểm của hệ số Kappa (K_hat) so với chỉ tính Độ chính xác tổng thể (Overall Accuracy = Σx_ii / N) là gì?",
+    "q": "Ưu điểm của hệ số Kappa (K_hat) so với Độ chính xác tổng thể (Overall Accuracy) là gì?",
     "options": [
-      "Kappa loại trừ được phần trùng khớp xảy ra do ngẫu nhiên (thể hiện qua thành phần tích tổng biên Σ(x_i+ · x_+i))",
-      "Kappa không cần dữ liệu tham chiếu thực địa",
-      "Kappa luôn lớn hơn 100%",
-      "Kappa chỉ sử dụng một hàng duy nhất của ma trận sai số"
+      "Loại trừ được phần trùng khớp ngẫu nhiên",
+      "Không cần bất kỳ dữ liệu tham chiếu thực địa nào",
+      "Giá trị hệ số Kappa luôn lớn hơn 100%",
+      "Chỉ cần sử dụng duy nhất một hàng của ma trận sai số"
     ],
     "answer": 0,
-    "explain": "Trong công thức Kappa, việc trừ đi Σ(x_i+ · x_+i) ở cả tử và mẫu giúp loại bỏ xác suất trùng khớp ngẫu nhiên, phản ánh trung thực hơn chất lượng phân loại."
+    "explain": "Công thức Kappa trừ đi Σ(x_i+ · x_+i) để loại bỏ xác suất trùng khớp do ngẫu nhiên."
   },
   {
     "id": 89,
     "chapter": 3,
     "source": "Bài 3.3 - Postprocessing",
-    "q": "Kỹ thuật Phát hiện thay đổi (Change Detection) trong Bài 3.3 hoạt động dựa trên nguyên tắc nào?",
+    "q": "Kỹ thuật Phát hiện thay đổi (Change Detection) trong Bài 3.3 dựa trên nguyên tắc nào?",
     "options": [
-      "So sánh dữ liệu ảnh viễn thám thu nhận ở ít nhất 2 thời điểm khác nhau (bước thời gian 1 vs bước thời gian 2) để định lượng biến động như phá rừng, đô thị hóa hoặc ngập lụt",
+      "So sánh ảnh đa thời gian (bước 1 vs bước 2)",
       "Chỉ phân tích một ảnh vệ tinh duy nhất tại một thời điểm",
       "Thay đổi bảng màu hiển thị trên màn hình máy tính",
-      "Xóa các pixel có giá trị NDVI âm"
+      "Xóa toàn bộ các pixel có giá trị chỉ số NDVI âm"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.3 (trang 5–8): Change Detection so sánh đa thời gian (vd phá rừng Brazil 1975–1986–1992, thay đổi 30 năm 1980–2010, lũ lụt Bangladesh 2001 trước lũ vs sau lũ)."
+    "explain": "Slide Bài 3.3 (trang 5–8): Change Detection so sánh ảnh ở ít nhất 2 thời điểm (phá rừng Brazil, lũ Bangladesh 2001)."
   },
   {
     "id": 90,
     "chapter": 3,
     "source": "Bài 3.3 - Postprocessing",
-    "q": "Trong ví dụ phát hiện thiệt hại lũ lụt tại Bangladesh năm 2001 (Bài 3.3), bản đồ thay đổi (Change Map) được tạo ra bằng cách nào và mang lại giá trị gì?",
+    "q": "Trong ví dụ lũ lụt Bangladesh 2001 (Bài 3.3), bản đồ thay đổi giúp xác định điều gì?",
     "options": [
-      "So sánh ảnh Landsat trước lũ và sau lũ để xác định chính xác khu vực bị ngập lụt và cơ sở hạ tầng bị hư hỏng",
-      "Chỉ dùng một ảnh chụp trước lũ để dự đoán lượng mưa năm sau",
-      "Dùng ảnh nhiệt đo nhiệt độ đỉnh mây bão",
-      "Dùng bộ lọc Median 7×7 trên ảnh bản đồ địa hình"
+      "Vùng ngập lụt và hạ tầng hư hỏng",
+      "Dự đoán chính xác lượng mưa của năm tiếp theo",
+      "Nhiệt độ đỉnh mây bão bằng kênh hồng ngoại nhiệt",
+      "Độ cao địa hình bằng bộ lọc Median 7×7"
     ],
     "answer": 0,
-    "explain": "Slide Bài 3.3 (trang 8): Đối chiếu ảnh vệ tinh Landsat trước lũ và sau lũ tạo bản đồ thay đổi giúp khoanh vùng khu vực ngập và hạ tầng hư hỏng."
+    "explain": "Slide Bài 3.3 (trang 8): So ảnh Landsat trước lũ và sau lũ giúp xác định khu vực ngập lụt và cơ sở hạ tầng hư hỏng."
   }
 ];
 
@@ -3988,9 +3986,8 @@
     // On Load
     window.addEventListener('DOMContentLoaded', () => {
       renderFlashcards();
-      setDistortion('foreshortening');
-      calculateWave();
-      updateIndices();
+      renderEssays();
+      renderPdfList();
       refreshSavedStatsUI();
     });
   </script>
