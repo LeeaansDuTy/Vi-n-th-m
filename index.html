@@ -109,7 +109,7 @@
   </header>
 
   <!-- HERO BANNER -->
-  <section class="bg-gradient-to-b from-indigo-900 via-indigo-950 to-slate-900 text-white py-8 px-4 sm:px-6 lg:px-8 border-b border-indigo-950 relative overflow-hidden">
+  <section id="hero-banner" class="bg-gradient-to-b from-indigo-900 via-indigo-950 to-slate-900 text-white py-8 px-4 sm:px-6 lg:px-8 border-b border-indigo-950 relative overflow-hidden">
     <div class="absolute -right-20 -top-20 w-80 h-80 bg-indigo-500/20 rounded-full blur-3xl pointer-events-none"></div>
     <div class="absolute right-1/3 -bottom-20 w-80 h-80 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
@@ -1917,6 +1917,13 @@
         activeBtn.classList.add('bg-indigo-600', 'text-white', 'shadow-sm', 'shadow-indigo-200');
         activeBtn.classList.remove('text-slate-600', 'hover:bg-slate-100');
       }
+
+      const hero = document.getElementById('hero-banner');
+      if (hero) {
+        if (tabId === 'quiz') hero.classList.add('hidden');
+        else hero.classList.remove('hidden');
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     // Answer Toggle in Exam Tab
@@ -3585,6 +3592,7 @@
 
       renderCurrentQuestion();
       renderNavigator();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function updateTimerDisplay() {
@@ -3782,6 +3790,7 @@
       document.getElementById('quiz-result').classList.add('hidden');
       document.getElementById('quiz-setup').classList.remove('hidden');
       refreshSavedStatsUI();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function submitQuiz(forceAuto) {
@@ -3869,6 +3878,7 @@
       document.getElementById('quiz-runner').classList.add('hidden');
       document.getElementById('quiz-result').classList.remove('hidden');
       renderReviewList('all');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function renderReviewList(filter) {
