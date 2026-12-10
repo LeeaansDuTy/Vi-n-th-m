@@ -135,7 +135,7 @@
           <button onclick="switchTab('quiz')" id="tabBtn-quiz" 
             class="px-3 py-1.5 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 text-slate-600 hover:bg-[#EAE7DC]">
             <span>Trắc nghiệm</span>
-            <span class="font-mono text-[10px] px-1.5 py-0.2 rounded bg-black/10">120</span>
+            <span class="font-mono text-[10px] px-1.5 py-0.2 rounded bg-black/10">140</span>
           </button>
           <button onclick="switchTab('exam')" id="tabBtn-exam" 
             class="px-3 py-1.5 text-xs font-semibold rounded-lg transition flex items-center gap-1.5 text-slate-600 hover:bg-[#EAE7DC]">
@@ -178,7 +178,7 @@
           </p>
           <div class="mt-4 flex flex-wrap gap-2.5 no-print">
             <button onclick="switchTab('quiz')" class="px-4 py-2 bg-teal-600 hover:bg-teal-500 text-white font-bold text-xs rounded-lg border border-teal-400/30 transition flex items-center gap-2">
-              <span>Làm bộ 120 câu trắc nghiệm</span>
+              <span>Làm bộ 140 câu trắc nghiệm</span>
               <span aria-hidden="true">&rarr;</span>
             </button>
             <button onclick="switchTab('pdfs')" class="px-4 py-2 bg-white/5 hover:bg-white/10 text-slate-200 font-semibold text-xs rounded-lg border border-white/15 transition">
@@ -193,7 +193,7 @@
             <div class="text-[11px] text-slate-400 font-medium">Chuyên đề</div>
           </div>
           <div class="bg-[#132530]/90 border border-slate-700/80 px-3.5 py-2.5 rounded-lg">
-            <div class="font-mono text-xl font-bold text-emerald-300 tabular-nums">120</div>
+            <div class="font-mono text-xl font-bold text-emerald-300 tabular-nums">140</div>
             <div class="text-[11px] text-slate-400 font-medium">Câu trắc nghiệm</div>
           </div>
           <div class="bg-[#132530]/90 border border-slate-700/80 px-3.5 py-2.5 rounded-lg">
@@ -1195,7 +1195,7 @@
         <div class="p-5 eo-sub-bg text-white rounded-xl border border-slate-800 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div>
             <div class="font-mono text-[11px] uppercase tracking-wider text-teal-300">Ngân hàng câu hỏi chuẩn 13 bài giảng • RSWRE 1.1 – 3.3</div>
-            <h3 class="text-lg sm:text-xl font-extrabold mt-0.5">Phòng Luyện Trắc Nghiệm Viễn Thám (120 Câu • Chương 1, 2, 3 & Ứng dụng)</h3>
+            <h3 class="text-lg sm:text-xl font-extrabold mt-0.5">Phòng Luyện Trắc Nghiệm Viễn Thám (140 Câu • Chương 1, 2, 3 & Ứng dụng)</h3>
             <p class="text-xs text-slate-300 mt-1">Chọn chế độ Ôn tập (chấm ngay kèm giải thích) hoặc Thi thử bấm giờ (thống kê điểm theo từng chương & lưu câu làm sai).</p>
           </div>
           <div id="quiz-saved-stats" class="flex items-center gap-2 shrink-0 text-xs">
@@ -1216,7 +1216,7 @@
                   <input type="radio" name="quizScope" value="all" checked class="mt-0.5 accent-teal-700" onchange="updateQuizScopeUI()">
                   <div>
                     <div class="text-xs font-bold text-slate-900">Tất cả 3 Chương (Tổng hợp)</div>
-                    <div class="text-[11px] text-slate-500">120 câu phủ 13 bài giảng & ứng dụng vệ tinh</div>
+                    <div class="text-[11px] text-slate-500">140 câu phủ 13 bài giảng & ứng dụng quy hoạch</div>
                   </div>
                 </label>
                 <label class="quiz-radio-card flex items-start gap-3 p-3.5 rounded-xl border-2 border-slate-200 hover:border-indigo-300 cursor-pointer transition">
@@ -1230,14 +1230,24 @@
                   <input type="radio" name="quizScope" value="2" class="mt-0.5 accent-teal-700" onchange="updateQuizScopeUI()">
                   <div>
                     <div class="text-xs font-bold text-slate-900">Chương 2: Nguồn dữ liệu RS</div>
-                    <div class="text-[11px] text-slate-500">59 câu (Quang, LiDAR, Nhiệt, MW, SAR & Vệ tinh)</div>
+                    <div class="text-[11px] text-slate-500">75 câu (Quang, LiDAR, Nhiệt, MW, SAR & Vệ tinh)</div>
                   </div>
                 </label>
                 <label class="quiz-radio-card flex items-start gap-3 p-3.5 rounded-xl border-2 border-slate-200 hover:border-indigo-300 cursor-pointer transition">
                   <input type="radio" name="quizScope" value="3" class="mt-0.5 accent-teal-700" onchange="updateQuizScopeUI()">
                   <div>
                     <div class="text-xs font-bold text-slate-900">Chương 3: Xử lý & Phân tích</div>
-                    <div class="text-[11px] text-slate-500">30 câu (Tiền xử lý, Phân loại, Kappa & Quản lý)</div>
+                    <div class="text-[11px] text-slate-500">34 câu (Tiền xử lý, Phân loại, Kappa & Quản lý)</div>
+                  </div>
+                </label>
+                <label class="quiz-radio-card sm:col-span-2 flex items-start gap-3 p-3.5 rounded-xl border-2 border-teal-200 bg-teal-50/20 hover:border-teal-500 cursor-pointer transition">
+                  <input type="radio" name="quizScope" value="apps" class="mt-0.5 accent-teal-700" onchange="updateQuizScopeUI()">
+                  <div class="flex-1 flex items-center justify-between gap-2">
+                    <div>
+                      <div class="text-xs font-bold text-teal-900">Ứng dụng Quy hoạch, Chỉ số (NDVI/mNDWI/NDBI/NBR) &amp; Chọn Vệ tinh</div>
+                      <div class="text-[11px] text-slate-600">Bài toán đô thị, thiên tai, nông nghiệp → dùng chỉ số gì &amp; chọn vệ tinh nào (Free vs Paid)</div>
+                    </div>
+                    <span class="px-2.5 py-1 rounded-full bg-teal-100 text-teal-800 text-[11px] font-bold shrink-0">50 câu</span>
                   </div>
                 </label>
                 <label class="quiz-radio-card sm:col-span-2 flex items-start gap-3 p-3.5 rounded-xl border-2 border-slate-200 hover:border-rose-300 cursor-pointer transition">
@@ -3572,7 +3582,8 @@
       "ICESat-2 (ATLAS) và trạm GEDI trên quỹ đạo ISS"
     ],
     "answer": 0,
-    "explain": "Urban Growth miễn phí dùng Landsat 4–9 (30 m, 16 ngày, USGS) và Sentinel-2 A/B (10–20 m, 5 ngày, ESA)."
+    "explain": "Urban Growth miễn phí dùng Landsat 4–9 (30 m, 16 ngày, USGS) và Sentinel-2 A/B (10–20 m, 5 ngày, ESA).",
+    "isApp": true
   },
   {
     "id": 92,
@@ -3586,7 +3597,8 @@
       "SPOT-6/7 (độ phân giải 1.5 m)"
     ],
     "answer": 0,
-    "explain": "WorldView-3 của Maxar đạt 0.31 m Panchromatic; SPOT-6/7 là 1.5 m, VNREDSat-1 là 2.5 m, PlanetScope là 3 m."
+    "explain": "WorldView-3 của Maxar đạt 0.31 m Panchromatic; SPOT-6/7 là 1.5 m, VNREDSat-1 là 2.5 m, PlanetScope là 3 m.",
+    "isApp": true
   },
   {
     "id": 93,
@@ -3600,7 +3612,8 @@
       "30 m (như các kênh đa phổ Landsat 8)"
     ],
     "answer": 0,
-    "explain": "VNREDSat-1 có độ phân giải không gian 2.5 m (kênh toàn sắc) và 10 m (đa phổ), phục vụ lập bản đồ LULC chi tiết."
+    "explain": "VNREDSat-1 có độ phân giải không gian 2.5 m (kênh toàn sắc) và 10 m (đa phổ), phục vụ lập bản đồ LULC chi tiết.",
+    "isApp": true
   },
   {
     "id": 94,
@@ -3614,7 +3627,8 @@
       "SPOT-6/7 (độ phân giải 1.5 m)"
     ],
     "answer": 0,
-    "explain": "Chòm sao vệ tinh PlanetScope cung cấp ảnh quang học 3 m với tần suất chụp hàng ngày."
+    "explain": "Chòm sao vệ tinh PlanetScope cung cấp ảnh quang học 3 m với tần suất chụp hàng ngày.",
+    "isApp": true
   },
   {
     "id": 95,
@@ -3628,7 +3642,8 @@
       "Gốc 60 m, resample về 15 m"
     ],
     "answer": 0,
-    "explain": "Landsat 8/9 TIRS (kênh 10) có độ phân giải gốc 100 m và được USGS resample về lưới 30 m đồng bộ với OLI."
+    "explain": "Landsat 8/9 TIRS (kênh 10) có độ phân giải gốc 100 m và được USGS resample về lưới 30 m đồng bộ với OLI.",
+    "isApp": true
   },
   {
     "id": 96,
@@ -3642,7 +3657,8 @@
       "SMAP và SMOS (băng tần L)"
     ],
     "answer": 0,
-    "explain": "MODIS (1 km hàng ngày) và Sentinel-3 SLSTR đều có kênh hồng ngoại nhiệt miễn phí để theo dõi LST."
+    "explain": "MODIS (1 km hàng ngày) và Sentinel-3 SLSTR đều có kênh hồng ngoại nhiệt miễn phí để theo dõi LST.",
+    "isApp": true
   },
   {
     "id": 97,
@@ -3656,7 +3672,8 @@
       "Vệ tinh đo ẩm đất SMAP độ phân giải 36 km"
     ],
     "answer": 0,
-    "explain": "Khi cần bản đồ nhiệt độ bề mặt chi tiết cấp mét cho đô thị, phải dùng Airborne Thermal (gắn máy bay/UAV)."
+    "explain": "Khi cần bản đồ nhiệt độ bề mặt chi tiết cấp mét cho đô thị, phải dùng Airborne Thermal (gắn máy bay/UAV).",
+    "isApp": true
   },
   {
     "id": 98,
@@ -3670,7 +3687,8 @@
       "Kênh Blue và độ phân giải bức xạ 16-bit"
     ],
     "answer": 0,
-    "explain": "Chỉ số hạn TVDI xây dựng từ không gian tam giác NDVI – LST để đánh giá mức độ khô hạn bề mặt."
+    "explain": "Chỉ số hạn TVDI xây dựng từ không gian tam giác NDVI – LST để đánh giá mức độ khô hạn bề mặt.",
+    "isApp": true
   },
   {
     "id": 99,
@@ -3684,7 +3702,8 @@
       "ICESat-2 ATLAS (đo cao laser)"
     ],
     "answer": 0,
-    "explain": "Theo tài liệu ôn tập: ASCAT (C-band scatterometer) cùng với SMAP và SMOS (L-band) dùng giám sát độ ẩm đất & hạn hán."
+    "explain": "Theo tài liệu ôn tập: ASCAT (C-band scatterometer) cùng với SMAP và SMOS (L-band) dùng giám sát độ ẩm đất & hạn hán.",
+    "isApp": true
   },
   {
     "id": 100,
@@ -3698,7 +3717,8 @@
       "GEDI và ICESat-2 (cảm biến LiDAR)"
     ],
     "answer": 0,
-    "explain": "Cảm biến nhiệt MIR/TIR của MODIS và VIIRS chuyên cảnh báo sớm các điểm cháy nóng (hotspots)."
+    "explain": "Cảm biến nhiệt MIR/TIR của MODIS và VIIRS chuyên cảnh báo sớm các điểm cháy nóng (hotspots).",
+    "isApp": true
   },
   {
     "id": 101,
@@ -3712,7 +3732,8 @@
       "NBR = (SWIR − NIR) / (SWIR + NIR)"
     ],
     "answer": 0,
-    "explain": "NBR = (NIR − SWIR2)/(NIR + SWIR2); vùng cháy có NIR giảm mạnh và SWIR2 tăng mạnh nên NBR giảm sâu."
+    "explain": "NBR = (NIR − SWIR2)/(NIR + SWIR2); vùng cháy có NIR giảm mạnh và SWIR2 tăng mạnh nên NBR giảm sâu.",
+    "isApp": true
   },
   {
     "id": 102,
@@ -3726,7 +3747,8 @@
       "Vệ tinh địa tĩnh Himawari (> 1 km)"
     ],
     "answer": 0,
-    "explain": "Airborne LiDAR (RIEGL, Leica gắn máy bay/Drone) tạo Point Cloud 3D dày đặc đạt sai số đứng 2–5 cm."
+    "explain": "Airborne LiDAR (RIEGL, Leica gắn máy bay/Drone) tạo Point Cloud 3D dày đặc đạt sai số đứng 2–5 cm.",
+    "isApp": true
   },
   {
     "id": 103,
@@ -3740,7 +3762,8 @@
       "COSMO-SkyMed (băng X của Ý)"
     ],
     "answer": 0,
-    "explain": "ALOS-2 PALSAR-2 (JAXA) dùng băng L bước sóng dài nên xuyên tán rừng tốt hơn băng C (Sentinel-1) và băng X (TerraSAR-X)."
+    "explain": "ALOS-2 PALSAR-2 (JAXA) dùng băng L bước sóng dài nên xuyên tán rừng tốt hơn băng C (Sentinel-1) và băng X (TerraSAR-X).",
+    "isApp": true
   },
   {
     "id": 104,
@@ -3754,7 +3777,8 @@
       "MODIS Aqua/Terra (độ phân giải 250 m)"
     ],
     "answer": 0,
-    "explain": "TerraSAR-X (Đức) và COSMO-SkyMed (Ý) dùng băng X (1 m, bước sóng ngắn 3.1 cm) cực nhạy biến dạng từng công trình đô thị."
+    "explain": "TerraSAR-X (Đức) và COSMO-SkyMed (Ý) dùng băng X (1 m, bước sóng ngắn 3.1 cm) cực nhạy biến dạng từng công trình đô thị.",
+    "isApp": true
   },
   {
     "id": 105,
@@ -3768,7 +3792,8 @@
       "VNREDSat-1 và SPOT-6/7"
     ],
     "answer": 0,
-    "explain": "Sentinel-1 (C-band, ESA) và NISAR (L & S-band, NASA/ISRO) cung cấp dữ liệu SAR/InSAR miễn phí đo lún diện rộng."
+    "explain": "Sentinel-1 (C-band, ESA) và NISAR (L & S-band, NASA/ISRO) cung cấp dữ liệu SAR/InSAR miễn phí đo lún diện rộng.",
+    "isApp": true
   },
   {
     "id": 106,
@@ -3782,7 +3807,8 @@
       "PlanetScope (quang học 3 m chụp hàng ngày)"
     ],
     "answer": 0,
-    "explain": "Cảm biến quang học (Sentinel-2, Landsat, PlanetScope) bị mù khi có mây và ban đêm; chỉ Radar SAR (Sentinel-1) xuyên mây 24/7."
+    "explain": "Cảm biến quang học (Sentinel-2, Landsat, PlanetScope) bị mù khi có mây và ban đêm; chỉ Radar SAR (Sentinel-1) xuyên mây 24/7.",
+    "isApp": true
   },
   {
     "id": 107,
@@ -3796,7 +3822,8 @@
       "DSM và DTM hoàn toàn giống nhau về cao trình"
     ],
     "answer": 0,
-    "explain": "DSM (Digital Surface Model) gồm cao trình nóc nhà, tán cây; DTM (Digital Terrain Model) lọc bỏ vật thể chỉ giữ mặt đất tự nhiên phục vụ tính dòng chảy."
+    "explain": "DSM (Digital Surface Model) gồm cao trình nóc nhà, tán cây; DTM (Digital Terrain Model) lọc bỏ vật thể chỉ giữ mặt đất tự nhiên phục vụ tính dòng chảy.",
+    "isApp": true
   },
   {
     "id": 108,
@@ -3810,7 +3837,8 @@
       "Chuỗi SMAP (chỉ có từ 2015, phân giải 36 km)"
     ],
     "answer": 0,
-    "explain": "Landsat lưu trữ liên tục từ 1972 đến nay (Landsat 5/7/8/9 ở 30 m miễn phí), trong khi Sentinel-2 mới phóng từ 2015."
+    "explain": "Landsat lưu trữ liên tục từ 1972 đến nay (Landsat 5/7/8/9 ở 30 m miễn phí), trong khi Sentinel-2 mới phóng từ 2015.",
+    "isApp": true
   },
   {
     "id": 109,
@@ -3824,7 +3852,8 @@
       "Kênh Coastal (Band 1) với mây ti (Band 9)"
     ],
     "answer": 0,
-    "explain": "Vùng có NDBI cao (bê tông) tương quan thuận với LST cao, còn vùng cây xanh NDVI cao giúp hạ nhiệt độ bề mặt LST."
+    "explain": "Vùng có NDBI cao (bê tông) tương quan thuận với LST cao, còn vùng cây xanh NDVI cao giúp hạ nhiệt độ bề mặt LST.",
+    "isApp": true
   },
   {
     "id": 110,
@@ -3838,7 +3867,8 @@
       "Sentinel-2 có độ rộng dải quét 2,330 km hàng ngày"
     ],
     "answer": 0,
-    "explain": "Sentinel-2 có phân giải không gian 10 m (chi tiết gấp 9 lần diện tích pixel 30 m của Landsat) và chu kỳ lặp 5 ngày."
+    "explain": "Sentinel-2 có phân giải không gian 10 m (chi tiết gấp 9 lần diện tích pixel 30 m của Landsat) và chu kỳ lặp 5 ngày.",
+    "isApp": true
   },
   {
     "id": 111,
@@ -3852,7 +3882,8 @@
       "LiDAR cầm tay mặt đất (Zebedee)"
     ],
     "answer": 0,
-    "explain": "Radar Altimeter nhìn thẳng đứng (nadir) đo chính xác biến động cao độ mực nước biển (TOPEX/Poseidon, Jason-1/2/3, Sentinel-6)."
+    "explain": "Radar Altimeter nhìn thẳng đứng (nadir) đo chính xác biến động cao độ mực nước biển (TOPEX/Poseidon, Jason-1/2/3, Sentinel-6).",
+    "isApp": true
   },
   {
     "id": 112,
@@ -3866,7 +3897,8 @@
       "mNDWI không cần dùng kênh xanh lá (Green)"
     ],
     "answer": 0,
-    "explain": "Khu đô thị phản xạ khá mạnh ở NIR và SWIR; thay NIR bằng SWIR trong mNDWI = (Green−SWIR)/(Green+SWIR) giúp tách nước khỏi nền xây dựng tốt hơn."
+    "explain": "Khu đô thị phản xạ khá mạnh ở NIR và SWIR; thay NIR bằng SWIR trong mNDWI = (Green−SWIR)/(Green+SWIR) giúp tách nước khỏi nền xây dựng tốt hơn.",
+    "isApp": true
   },
   {
     "id": 113,
@@ -3880,7 +3912,8 @@
       "Nhiệt độ mặt đường nhựa vào lúc 12 giờ trưa"
     ],
     "answer": 0,
-    "explain": "DInSAR / PS-InSAR đo dịch pha sóng radar đa thời gian để theo dõi tốc độ sụt lún nền đất đô thị đạt độ chính xác mm/năm."
+    "explain": "DInSAR / PS-InSAR đo dịch pha sóng radar đa thời gian để theo dõi tốc độ sụt lún nền đất đô thị đạt độ chính xác mm/năm.",
+    "isApp": true
   },
   {
     "id": 114,
@@ -3894,7 +3927,8 @@
       "Quét đám mây điểm 3D lưới điện cao thế"
     ],
     "answer": 0,
-    "explain": "Vệ tinh địa tĩnh Himawari có bước thời gian cực ngắn (phút) và bao phủ rộng nên lý tưởng cho quan trắc bão, thời tiết."
+    "explain": "Vệ tinh địa tĩnh Himawari có bước thời gian cực ngắn (phút) và bao phủ rộng nên lý tưởng cho quan trắc bão, thời tiết.",
+    "isApp": true
   },
   {
     "id": 115,
@@ -3908,7 +3942,8 @@
       "Band 4 (Red); Landsat 8/9 dùng Band 5"
     ],
     "answer": 0,
-    "explain": "Landsat 4–7 dùng Band 6 (TM 120 m, ETM+ 60 m); Landsat 8/9 tách sang cảm biến TIRS gồm Band 10 & 11 (100 m)."
+    "explain": "Landsat 4–7 dùng Band 6 (TM 120 m, ETM+ 60 m); Landsat 8/9 tách sang cảm biến TIRS gồm Band 10 & 11 (100 m).",
+    "isApp": true
   },
   {
     "id": 116,
@@ -3922,7 +3957,8 @@
       "Tính trực tiếp hệ số Kappa mà không cần tham chiếu"
     ],
     "answer": 0,
-    "explain": "Unsupervised (ISODATA) tự gom cụm phổ trước khi người dùng đi thực địa (field check) để gán tên lớp phủ."
+    "explain": "Unsupervised (ISODATA) tự gom cụm phổ trước khi người dùng đi thực địa (field check) để gán tên lớp phủ.",
+    "isApp": true
   },
   {
     "id": 117,
@@ -3936,7 +3972,8 @@
       "Góc phương vị Mặt Trời lúc vệ tinh bay qua"
     ],
     "answer": 0,
-    "explain": "Ma trận sai số (Error Matrix) và hệ số Kappa (Cohen 1960) là chuẩn mực đánh giá độ chính xác bản đồ phân loại."
+    "explain": "Ma trận sai số (Error Matrix) và hệ số Kappa (Cohen 1960) là chuẩn mực đánh giá độ chính xác bản đồ phân loại.",
+    "isApp": true
   },
   {
     "id": 118,
@@ -3950,7 +3987,8 @@
       "Vì bước sóng laser của chúng không phản xạ trên bê tông"
     ],
     "answer": 0,
-    "explain": "ICESat-2 và GEDI chỉ thu dữ liệu theo các đường lát cắt (track/footprint) cách xa nhau, không quét phủ kín mặt bằng như Airborne LiDAR."
+    "explain": "ICESat-2 và GEDI chỉ thu dữ liệu theo các đường lát cắt (track/footprint) cách xa nhau, không quét phủ kín mặt bằng như Airborne LiDAR.",
+    "isApp": true
   },
   {
     "id": 119,
@@ -3964,7 +4002,8 @@
       "Tán xạ Rayleigh của hơi nước trong tầng rừng"
     ],
     "answer": 0,
-    "explain": "Một phần xung laser LiDAR lọt qua khe hở tán rừng chạm mặt đất (last return), giúp bóc lớp cây và lộ cấu trúc nền thành cổ."
+    "explain": "Một phần xung laser LiDAR lọt qua khe hở tán rừng chạm mặt đất (last return), giúp bóc lớp cây và lộ cấu trúc nền thành cổ.",
+    "isApp": true
   },
   {
     "id": 120,
@@ -3978,7 +4017,308 @@
       "Tắt bộ lọc không gian để giữ nguyên nhiễu muối tiêu"
     ],
     "answer": 0,
-    "explain": "Bước 4 của Bài 3.3 là Data integration and geospatial modelling — kết hợp sản phẩm viễn thám với GIS để mô phỏng & hỗ trợ quy hoạch."
+    "explain": "Bước 4 của Bài 3.3 là Data integration and geospatial modelling — kết hợp sản phẩm viễn thám với GIS để mô phỏng & hỗ trợ quy hoạch.",
+    "isApp": true
+  },
+  {
+    "id": 121,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quy hoạch - Chỉ số phổ",
+    "q": "Trong bài toán quy hoạch mật độ cây xanh đô thị, chỉ số nào dùng để định lượng thảm thực vật khỏe mạnh?",
+    "options": [
+      "NDVI = (NIR − Red) / (NIR + Red)",
+      "NDBI = (SWIR − NIR) / (SWIR + NIR)",
+      "mNDWI = (Green − SWIR) / (Green + SWIR)",
+      "TVDI kết hợp nhiệt độ LST và độ cao DEM"
+    ],
+    "answer": 0,
+    "explain": "NDVI dùng cặp kênh Red (diệp lục hấp thụ) và NIR (mô lá phản xạ mạnh) để định lượng mật độ và sức khỏe cây xanh."
+  },
+  {
+    "id": 122,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quy hoạch - Đô thị hóa",
+    "q": "Để lập bản đồ ranh giới đất xây dựng (bê tông, nhựa đường) phục vụ quy hoạch mở rộng đô thị, nên dùng chỉ số nào?",
+    "options": [
+      "NDBI = (SWIR − NIR) / (SWIR + NIR)",
+      "NDVI = (NIR − Red) / (NIR + Red)",
+      "NDWI = (Green − NIR) / (Green + NIR)",
+      "NBR = (NIR − SWIR2) / (NIR + SWIR2)"
+    ],
+    "answer": 0,
+    "explain": "Bề mặt xây dựng phản xạ ở SWIR mạnh hơn NIR nên NDBI > 0, giúp tách đất xây dựng khỏi cây xanh và mặt nước."
+  },
+  {
+    "id": 123,
+    "chapter": 3,
+    "isApp": true,
+    "source": "Ứng dụng Quy hoạch - Thủy văn Đô thị",
+    "q": "Khi trích xuất hệ thống ao hồ, kênh rạch nằm xen giữa khu dân cư dày đặc, chỉ số nào cho kết quả ít lẫn nhà cửa nhất?",
+    "options": [
+      "mNDWI = (Green − SWIR) / (Green + SWIR)",
+      "NDVI = (NIR − Red) / (NIR + Red)",
+      "NDBI = (SWIR − NIR) / (SWIR + NIR)",
+      "NDWI_MODIS = (NIR − SWIR) / (NIR + SWIR)"
+    ],
+    "answer": 0,
+    "explain": "mNDWI thay NIR bằng SWIR giúp triệt tiêu nhiễu phản xạ của công trình xây dựng đô thị khi tách mặt nước."
+  },
+  {
+    "id": 124,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quy hoạch - Nhiệt độ Đô thị",
+    "q": "Bài toán đánh giá hiệu quả hạ nhiệt của công viên đối với Đảo nhiệt đô thị (SUHI) cần kết hợp cặp dữ liệu nào?",
+    "options": [
+      "NDVI (Sentinel-2/Landsat) và LST (Landsat TIRS)",
+      "NDBI và dữ liệu pha sóng InSAR của Sentinel-1",
+      "mNDWI và đám mây điểm LiDAR của vệ tinh GEDI",
+      "NDVI và độ ẩm đất tầng mặt của vệ tinh SMAP"
+    ],
+    "answer": 0,
+    "explain": "Cần đối chiếu mật độ mảng xanh (NDVI) với Nhiệt độ bề mặt đất (LST từ Landsat TIRS) để lượng hóa hiệu quả làm mát."
+  },
+  {
+    "id": 125,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quy hoạch - Chọn vệ tinh",
+    "q": "Sở Quy hoạch cần bản đồ chi tiết từng thửa đất, vỉa hè và mái nhà tỷ lệ 1/1000 (có ngân sách). Vệ tinh nào đáp ứng được?",
+    "options": [
+      "WorldView-3 (0.31 m) hoặc SPOT-6/7 (1.5 m)",
+      "Landsat 8 OLI (độ phân giải 30 m miễn phí)",
+      "Sentinel-2 MSI (độ phân giải 10–20 m miễn phí)",
+      "MODIS Terra/Aqua (độ phân giải 250–1000 m)"
+    ],
+    "answer": 0,
+    "explain": "Các vệ tinh VHR thương mại như WorldView-3 (0.31 m) hay SPOT-6/7 (1.5 m) mới đủ chi tiết cho tỷ lệ quy hoạch lớn."
+  },
+  {
+    "id": 126,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quy hoạch - Hạ tầng 3D",
+    "q": "Để tính toán lưu vực thoát nước và mô phỏng ngập úng chính xác từng tuyến phố, đầu vào địa hình tốt nhất là gì?",
+    "options": [
+      "DTM (sai số 2–5 cm) từ Airborne LiDAR",
+      "SRTM DEM 30 m tạo từ Radar giao thoa",
+      "ASTER GDEM 30 m từ ảnh lập thể quang học",
+      "Lát cắt cao độ thưa từ vệ tinh ICESat-2"
+    ],
+    "answer": 0,
+    "explain": "DTM lọc bỏ nhà cửa/cây xanh từ Airborne LiDAR đạt sai số 2–5 cm là chuẩn vàng cho mô phỏng thoát nước đô thị."
+  },
+  {
+    "id": 127,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quản lý - Biến động hàng ngày",
+    "q": "Bài toán phát hiện nhanh các điểm san lấp trái phép hoặc sạt lở công trường theo từng ngày nên chọn vệ tinh nào?",
+    "options": [
+      "PlanetScope (3 m, chụp hàng ngày)",
+      "Landsat 9 (30 m, chu kỳ lặp 16 ngày)",
+      "VNREDSat-1 (2.5 m, chụp theo yêu cầu)",
+      "Sentinel-3 SLSTR (đo nhiệt độ bề mặt)"
+    ],
+    "answer": 0,
+    "explain": "Chòm sao PlanetScope cung cấp ảnh 3 m mỗi ngày, rất mạnh cho giám sát biến động công trường ngắn hạn."
+  },
+  {
+    "id": 128,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quản lý - Hạn hán nông nghiệp",
+    "q": "Để giám sát hạn hán nông nghiệp vùng ven đô dựa trên tương quan nhiệt độ và độ che phủ xanh, ta dùng chỉ số nào?",
+    "options": [
+      "TVDI (từ không gian tam giác NDVI – LST)",
+      "NDBI (từ hai kênh phổ SWIR và NIR)",
+      "NBR (từ hai kênh phổ NIR và SWIR2)",
+      "mNDWI (từ hai kênh phổ Green và SWIR)"
+    ],
+    "answer": 0,
+    "explain": "TVDI (Temperature Vegetation Dryness Index) kết hợp NDVI và LST để đánh giá tình trạng khô hạn đất và cây trồng."
+  },
+  {
+    "id": 129,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quản lý - Độ ẩm tán lá",
+    "q": "Bài toán đánh giá nhanh hàm lượng nước trong tán lá rừng (nguy cơ khô héo dễ cháy) trên ảnh MODIS dùng công thức nào?",
+    "options": [
+      "NDWI_MODIS = (NIR − SWIR) / (NIR + SWIR)",
+      "NDWI_McFeeters = (Green − NIR) / (Green + NIR)",
+      "NDBI = (SWIR − NIR) / (SWIR + NIR)",
+      "NDVI = (NIR − Red) / (NIR + Red)"
+    ],
+    "answer": 0,
+    "explain": "NDWI (Gao / MODIS) = (NIR − SWIR)/(NIR + SWIR) nhạy với hàm lượng nước bên trong lá cây."
+  },
+  {
+    "id": 130,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quản lý - Sau cháy rừng",
+    "q": "Sau một vụ cháy rừng ven đô, cơ quan kiểm lâm dùng chỉ số nào trên ảnh Sentinel-2 để khoanh vùng mức độ cháy?",
+    "options": [
+      "NBR = (NIR − SWIR2) / (NIR + SWIR2)",
+      "mNDWI = (Green − SWIR) / (Green + SWIR)",
+      "NDBI = (SWIR − NIR) / (SWIR + NIR)",
+      "Tán xạ kép double-bounce trên ảnh SAR"
+    ],
+    "answer": 0,
+    "explain": "Chỉ số NBR (Normalized Burn Ratio) dùng NIR và SWIR2 để đánh giá vết sẹo cháy (dNBR = NBR_trước − NBR_sau)."
+  },
+  {
+    "id": 131,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quản lý - Cảnh báo cháy sớm",
+    "q": "Khi cần phát hiện các điểm cháy rừng mới phát sinh theo thời gian gần thực (vài giờ/lần), nên dùng cảm biến nào?",
+    "options": [
+      "MODIS và VIIRS (kênh MIR/TIR)",
+      "Sentinel-2 MSI (chu kỳ 5 ngày, không có TIR)",
+      "SMAP và SMOS (đo ẩm đất băng tần L)",
+      "ICESat-2 ATLAS (đo cao laser theo dải hẹp)"
+    ],
+    "answer": 0,
+    "explain": "MODIS và VIIRS chụp nhiều lần/ngày với kênh nhiệt MIR/TIR chuyên cảnh báo điểm cháy nóng (Active Fire Hotspots)."
+  },
+  {
+    "id": 132,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quản lý - Ngập dưới tán cây",
+    "q": "Để lập bản đồ ngập lụt vùng rừng ngập mặn hoặc khu vực nhiều tán cây rậm rạp, vệ tinh SAR nào hiệu quả nhất?",
+    "options": [
+      "ALOS-2 PALSAR-2 (băng L bước sóng dài)",
+      "TerraSAR-X (băng X bước sóng ngắn 3.1 cm)",
+      "Sentinel-2 MSI (cảm biến quang học thụ động)",
+      "Landsat 8 OLI (cảm biến quang học 30 m)"
+    ],
+    "answer": 0,
+    "explain": "Băng L (~23 cm) trên ALOS-2 PALSAR-2 có khả năng xuyên tán lá cây xuống mặt nước ngập bên dưới vượt trội."
+  },
+  {
+    "id": 133,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quản lý - Sụt lún công trình",
+    "q": "Ban quản lý đường sắt đô thị cần đo độ lún nứt chi tiết từng trụ cầu và nhà ga (có ngân sách). Vệ tinh nào tối ưu?",
+    "options": [
+      "TerraSAR-X hoặc COSMO-SkyMed (băng X, 1 m)",
+      "Sentinel-1 A/B (băng C, độ phân giải 10–20 m)",
+      "MODIS Aqua/Terra (độ phân giải 250–1000 m)",
+      "SMOS (băng L, độ phân giải thô 35–50 km)"
+    ],
+    "answer": 0,
+    "explain": "TerraSAR-X và COSMO-SkyMed (băng X 1 m, bước sóng 3.1 cm) rất nhạy để đo biến dạng công trình hạ tầng trọng điểm."
+  },
+  {
+    "id": 134,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quản lý - Độ ẩm đất diện rộng",
+    "q": "Khi muốn theo dõi độ ẩm đất tầng mặt (0–5 cm) toàn lưu vực sông mỗi 2–3 ngày miễn phí, chọn vệ tinh nào?",
+    "options": [
+      "SMAP (NASA) hoặc SMOS (ESA)",
+      "WorldView-3 (Maxar độ phân giải 0.31 m)",
+      "ICESat-2 (NASA đo cao bằng laser)",
+      "Sentinel-2 (cảm biến quang học 10 m)"
+    ],
+    "answer": 0,
+    "explain": "SMAP và SMOS dùng radiometer băng L chuyên đo độ ẩm đất lớp mặt toàn cầu định kỳ 2–3 ngày miễn phí."
+  },
+  {
+    "id": 135,
+    "chapter": 3,
+    "isApp": true,
+    "source": "Ứng dụng Quy hoạch - Chuỗi thời gian",
+    "q": "Khi so sánh chuỗi ảnh Landsat 5 (1995) và Landsat 8 (2025) để tính biến động đô thị, bước tiền xử lý nào bắt buộc?",
+    "options": [
+      "Hiệu chỉnh bức xạ và khí quyển (Radiometric & Atmospheric)",
+      "Áp dụng ngay bộ lọc làm mịn Median Filter 7×7 lên ảnh thô",
+      "Tính trực tiếp hệ số Kappa trước khi phân loại lớp phủ",
+      "Chuyển ảnh quang học sang bản đồ giao thoa pha InSAR"
+    ],
+    "answer": 0,
+    "explain": "Ảnh đa thời gian khác cảm biến, khác mùa/góc Mặt Trời và khí quyển phải hiệu chỉnh bức xạ & khí quyển để đảm bảo tính so sánh."
+  },
+  {
+    "id": 136,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quy hoạch - Việt Nam",
+    "q": "Nếu một dự án quy hoạch cấp tỉnh ở Việt Nam muốn tận dụng vệ tinh quang học quốc gia độ phân giải 2.5 m, đó là vệ tinh nào?",
+    "options": [
+      "VNREDSat-1",
+      "Himawari-8 (Nhật Bản)",
+      "Sentinel-1A (Châu Âu)",
+      "Landsat-9 (Hoa Kỳ)"
+    ],
+    "answer": 0,
+    "explain": "VNREDSat-1 là vệ tinh quan trắc Trái Đất đầu tiên của Việt Nam, chụp ảnh toàn sắc 2.5 m và đa phổ 10 m."
+  },
+  {
+    "id": 137,
+    "chapter": 3,
+    "isApp": true,
+    "source": "Ứng dụng Quy hoạch - Vùng chuyển tiếp",
+    "q": "Tại vùng ven đô có nhiều ô đất xen kẽ nhà ở và vườn cây (pixel hỗn hợp), phương pháp phân loại nào phản ánh thực tế tốt hơn?",
+    "options": [
+      "Lập luận mờ (Fuzzy Logic Classification)",
+      "Logic cứng (Hard Logic) gán mỗi pixel đúng 1 lớp",
+      "Chỉ dùng lọc làm mịn không gian Median 7×7",
+      "Chỉ dùng chỉ số độ ẩm đất từ vệ tinh SMAP"
+    ],
+    "answer": 0,
+    "explain": "Fuzzy Logic cho phép một pixel hỗn hợp mang tỷ lệ thành viên của nhiều lớp (vd 60% cây xanh, 40% đất xây dựng)."
+  },
+  {
+    "id": 138,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quy hoạch - Tổng hợp chỉ số",
+    "q": "Để tách riêng 3 lớp phủ Đô thị, Cây xanh, Mặt nước trên một ảnh Sentinel-2, bộ 3 chỉ số phổ nào chuẩn nhất?",
+    "options": [
+      "NDBI (đô thị), NDVI (cây xanh), mNDWI (mặt nước)",
+      "LST (đô thị), TVDI (cây xanh), NBR (mặt nước)",
+      "VOD (đô thị), InSAR (cây xanh), Kappa (mặt nước)",
+      "Rayleigh (đô thị), Mie (cây xanh), Wien (mặt nước)"
+    ],
+    "answer": 0,
+    "explain": "Bộ 3 chỉ số chuẩn trong quy hoạch lớp phủ đô thị là NDBI, NDVI và mNDWI (hoặc NDWI)."
+  },
+  {
+    "id": 139,
+    "chapter": 3,
+    "isApp": true,
+    "source": "Ứng dụng Quản lý - Hậu kiểm",
+    "q": "Sau khi chạy phân loại giám định LULC bị xuất hiện nhiều pixel nhiễu lẻ (muối tiêu) trong khu dân cư, bước xử lý tiếp theo là gì?",
+    "options": [
+      "Áp dụng bộ lọc không gian (Median Filter 3×3 / 5×5)",
+      "Chạy lại bước hiệu chỉnh hình học Orthorectification",
+      "Chuyển toàn bộ ảnh sang hệ tọa độ vệ tinh địa tĩnh",
+      "Thay thế ảnh Sentinel-2 bằng dữ liệu SMAP 36 km"
+    ],
+    "answer": 0,
+    "explain": "Lọc làm mịn không gian (Smoothing Spatial Filter - Median Filter) trong Bài 3.3 dùng để khử nhiễu pixel lẻ sau phân loại."
+  },
+  {
+    "id": 140,
+    "chapter": 2,
+    "isApp": true,
+    "source": "Ứng dụng Quy hoạch - Lựa chọn cảm biến",
+    "q": "Bài toán lập bản đồ lưới điện, chiều cao cây xanh và mặt tiền công trình dọc tuyến đường phố cần loại cảm biến nào?",
+    "options": [
+      "Airborne LiDAR hoặc Ground-based LiDAR (Zebedee)",
+      "Vệ tinh địa tĩnh Himawari ở độ cao 35,900 km",
+      "Cảm biến vi sóng bị động SMOS / SMAP",
+      "Ảnh nhiệt độ bề mặt MODIS 1 km hàng ngày"
+    ],
+    "answer": 0,
+    "explain": "LiDAR hàng không (Airborne) hoặc LiDAR mặt đất (Ground-based như Zebedee) tạo đám mây điểm 3D dày đặc cho hạ tầng đô thị."
   }
 ];
 
@@ -4107,6 +4447,7 @@
       let pool = customRawList;
       if (!pool) {
         if (scope === 'all') pool = QUIZ_BANK;
+        else if (scope === 'apps') pool = QUIZ_BANK.filter(q => q.isApp);
         else if (scope === 'wrong') {
           const wrongSet = new Set(getSavedWrongIds());
           pool = QUIZ_BANK.filter(q => wrongSet.has(q.id));
