@@ -1482,29 +1482,69 @@
 
   </main>
 
-  <!-- PROJECT SHOWCASE: AIR-URBAN LAB -->
-  <section id="project-showcase" class="eo-sub-bg text-white border-t border-slate-800 no-print">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid lg:grid-cols-5 gap-8 items-center">
-      <div class="lg:col-span-2">
-        <div class="font-mono text-[11px] uppercase tracking-wider text-teal-300">Ứng dụng thực tế • Viễn thám chất lượng không khí</div>
-        <h3 class="text-2xl font-extrabold tracking-tight mt-1">AIR-URBAN LAB — Bản đồ bụi mịn PM2.5 Đà Nẵng</h3>
-        <p class="text-sm text-slate-300 mt-3 leading-relaxed">
-          Dự án NCKH tái cấu trúc nồng độ PM2.5 hằng ngày trên lưới 1&nbsp;km cho toàn thành phố, kết hợp độ dày quang học sol khí (AOD MAIAC/VIIRS) với dữ liệu khí tượng tái phân tích ERA5 bằng mô hình CatBoost, đối chiếu với các trạm quan trắc mặt đất.
-        </p>
-        <ul class="mt-4 space-y-1.5 text-xs text-slate-300">
-          <li class="flex gap-2"><span class="font-mono text-teal-300">01</span>Lớp dữ liệu PM2.5, gió và vùng tin cậy trên bản đồ tương tác</li>
-          <li class="flex gap-2"><span class="font-mono text-teal-300">02</span>Chuỗi thời gian 2022–2026 tại trạm, so với ngưỡng QCVN và WHO</li>
-          <li class="flex gap-2"><span class="font-mono text-teal-300">03</span>Phân tích và đánh giá độ chính xác mô hình</li>
-        </ul>
-        <a href="https://dut2022.github.io/NCKH_AirPollution/web_danang/" target="_blank" rel="noopener"
-          class="mt-6 inline-flex items-center gap-2 px-4 py-2 bg-teal-600 hover:bg-teal-500 text-white font-bold text-xs rounded-lg border border-teal-400/30 transition">
+  <!-- PROJECT SHOWCASE: AIR-URBAN LAB (landing) -->
+  <section id="project-showcase" class="relative overflow-hidden bg-[#0E1B24] text-white no-print">
+    <div class="h-[3px] w-full" style="background:linear-gradient(90deg,#6B21A8,#1D4ED8,#0F766E,#65A30D,#EAB308,#EA580C,#B91C1C)"></div>
+    <div aria-hidden="true" class="absolute inset-0 opacity-[0.07]" style="background-image:linear-gradient(#5EEAD4 1px,transparent 1px),linear-gradient(90deg,#5EEAD4 1px,transparent 1px);background-size:48px 48px"></div>
+
+    <!-- Hero -->
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-12 min-h-[80vh] flex flex-col justify-center">
+      <div class="font-mono text-xs uppercase tracking-[0.2em] text-teal-300">Dự án NCKH • Viễn thám chất lượng không khí • Đà Nẵng</div>
+      <h2 class="mt-4 text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.05] max-w-5xl">
+        AIR-URBAN LAB<br><span class="text-teal-300">Bản đồ bụi mịn PM2.5</span> từ vệ tinh
+      </h2>
+      <p class="mt-6 text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed">
+        Tái cấu trúc nồng độ PM2.5 hằng ngày trên lưới 1&nbsp;km cho toàn thành phố Đà Nẵng, kết hợp độ dày quang học sol khí AOD (MAIAC/VIIRS) với dữ liệu khí tượng tái phân tích ERA5 bằng mô hình học máy CatBoost, đối chiếu với các trạm quan trắc mặt đất.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="https://dut2022.github.io/NCKH_AirPollution/web_danang/" target="_blank" rel="noopener" class="px-6 py-3 bg-teal-600 hover:bg-teal-500 text-white font-bold text-sm rounded-lg border border-teal-400/30 transition inline-flex items-center gap-2">
           Xem thêm về dự án này <span aria-hidden="true">&nearr;</span>
         </a>
+        <a href="#pipeline" class="px-6 py-3 bg-white/5 hover:bg-white/10 text-slate-200 font-semibold text-sm rounded-lg border border-white/15 transition">Quy trình xử lý</a>
       </div>
-      <a href="https://dut2022.github.io/NCKH_AirPollution/web_danang/" target="_blank" rel="noopener" class="lg:col-span-3 block group">
-        <img src="assets/air-urban-lab.webp" alt="Giao diện AIR-URBAN LAB: bản đồ PM2.5 Đà Nẵng và bảng số liệu trạm" loading="lazy"
-          class="w-full rounded-xl border border-slate-700 shadow-2xl group-hover:border-teal-500/60 transition">
+      <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-3 max-w-4xl">
+        <div class="border border-slate-700/80 bg-[#132530]/80 rounded-lg px-4 py-3"><div class="font-mono text-3xl font-bold text-teal-300">1 km</div><div class="text-xs text-slate-400 mt-1">Độ phân giải ô lưới</div></div>
+        <div class="border border-slate-700/80 bg-[#132530]/80 rounded-lg px-4 py-3"><div class="font-mono text-3xl font-bold text-amber-300">2022–26</div><div class="text-xs text-slate-400 mt-1">Chuỗi dữ liệu hằng ngày</div></div>
+        <div class="border border-slate-700/80 bg-[#132530]/80 rounded-lg px-4 py-3"><div class="font-mono text-3xl font-bold text-emerald-300">AOD</div><div class="text-xs text-slate-400 mt-1">MAIAC / VIIRS</div></div>
+        <div class="border border-slate-700/80 bg-[#132530]/80 rounded-lg px-4 py-3"><div class="font-mono text-3xl font-bold text-sky-300">ERA5</div><div class="text-xs text-slate-400 mt-1">Khí tượng tái phân tích</div></div>
+      </div>
+    </div>
+
+    <!-- Big screenshot -->
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+      <a href="https://dut2022.github.io/NCKH_AirPollution/web_danang/" target="_blank" rel="noopener" class="block group">
+        <div class="rounded-2xl border border-slate-700 bg-[#132530] p-2 shadow-2xl group-hover:border-teal-500/60 transition">
+          <div class="flex items-center gap-1.5 px-2 pb-2"><span class="w-2.5 h-2.5 rounded-full bg-slate-600"></span><span class="w-2.5 h-2.5 rounded-full bg-slate-600"></span><span class="w-2.5 h-2.5 rounded-full bg-slate-600"></span><span class="ml-3 font-mono text-[11px] text-slate-400 truncate">dut2022.github.io/NCKH_AirPollution/web_danang</span></div>
+          <img src="assets/air-urban-lab.webp" alt="Giao diện AIR-URBAN LAB: bản đồ PM2.5 Đà Nẵng và bảng số liệu trạm" loading="lazy" class="w-full rounded-xl">
+        </div>
       </a>
+    </div>
+
+    <!-- Features -->
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+      <div class="font-mono text-xs uppercase tracking-[0.2em] text-teal-300">Tính năng</div>
+      <h3 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">Một bản đồ, ba lớp thông tin</h3>
+      <div class="mt-8 grid md:grid-cols-3 gap-4">
+        <div class="border border-slate-700/80 bg-[#132530]/80 rounded-xl p-6"><div class="font-mono text-sm text-teal-300">01</div><h4 class="mt-2 text-lg font-bold">Bản đồ tương tác</h4><p class="mt-2 text-sm text-slate-400 leading-relaxed">Lớp bụi mịn PM2.5, trường gió và vùng tin cậy chồng trên nền bản đồ đường phố, có chỉnh độ mờ lớp.</p></div>
+        <div class="border border-slate-700/80 bg-[#132530]/80 rounded-xl p-6"><div class="font-mono text-sm text-amber-300">02</div><h4 class="mt-2 text-lg font-bold">Chuỗi thời gian tại trạm</h4><p class="mt-2 text-sm text-slate-400 leading-relaxed">Số liệu PM2.5, nhiệt độ, độ ẩm, mưa và gió theo ngày, so với ngưỡng QCVN 50 và WHO 15 µg/m³.</p></div>
+        <div class="border border-slate-700/80 bg-[#132530]/80 rounded-xl p-6"><div class="font-mono text-sm text-emerald-300">03</div><h4 class="mt-2 text-lg font-bold">Phân tích & đánh giá mô hình</h4><p class="mt-2 text-sm text-slate-400 leading-relaxed">Thống kê tại điểm, số ngày vượt ngưỡng và đánh giá độ chính xác của mô hình so với trạm mặt đất.</p></div>
+      </div>
+    </div>
+
+    <!-- Pipeline -->
+    <div id="pipeline" class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+      <div class="font-mono text-xs uppercase tracking-[0.2em] text-teal-300">Quy trình</div>
+      <h3 class="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight">Từ ảnh vệ tinh đến bản đồ PM2.5</h3>
+      <ol class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <li class="border-l-2 border-teal-500 pl-4 py-2"><div class="font-mono text-xs text-slate-500">BƯỚC 1</div><div class="font-bold mt-1">Thu thập AOD</div><p class="text-sm text-slate-400 mt-1">Độ dày quang học sol khí từ MAIAC (MODIS) và VIIRS.</p></li>
+        <li class="border-l-2 border-sky-500 pl-4 py-2"><div class="font-mono text-xs text-slate-500">BƯỚC 2</div><div class="font-bold mt-1">Ghép khí tượng</div><p class="text-sm text-slate-400 mt-1">Nhiệt độ, độ ẩm, mưa, gió từ ERA5 trên cùng lưới 1 km.</p></li>
+        <li class="border-l-2 border-amber-500 pl-4 py-2"><div class="font-mono text-xs text-slate-500">BƯỚC 3</div><div class="font-bold mt-1">Mô hình CatBoost</div><p class="text-sm text-slate-400 mt-1">Học quan hệ AOD–PM2.5 dựa trên số liệu trạm quan trắc.</p></li>
+        <li class="border-l-2 border-emerald-500 pl-4 py-2"><div class="font-mono text-xs text-slate-500">BƯỚC 4</div><div class="font-bold mt-1">Bản đồ & kiểm chứng</div><p class="text-sm text-slate-400 mt-1">Xuất bản đồ PM2.5 hằng ngày và đối chiếu với trạm mặt đất.</p></li>
+      </ol>
+      <div class="mt-14 border border-teal-500/30 bg-teal-900/20 rounded-2xl p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div><h3 class="text-2xl font-extrabold">Khám phá bản đồ PM2.5 Đà Nẵng</h3><p class="text-sm text-slate-300 mt-1">Ứng dụng trực tiếp kiến thức Chương 2–3: cảm biến, chỉ số và phân tích ảnh viễn thám.</p></div>
+        <a href="https://dut2022.github.io/NCKH_AirPollution/web_danang/" target="_blank" rel="noopener" class="shrink-0 px-6 py-3 bg-teal-600 hover:bg-teal-500 text-white font-bold text-sm rounded-lg border border-teal-400/30 transition">Mở AIR-URBAN LAB &nearr;</a>
+      </div>
     </div>
   </section>
 
