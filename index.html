@@ -89,7 +89,11 @@
       .no-print { display: none !important; }
       .print-expand { display: block !important; }
     }
-  </style>
+    .fade-in { animation: fadeUp .45s cubic-bezier(.22,.61,.36,1) both; }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:none; } }
+  @media (prefers-reduced-motion: reduce) { .fade-in { animation:none; } }
+  html { scroll-behavior: smooth; }
+</style>
 </head>
 <body class="antialiased selection:bg-teal-800 selection:text-white">
   <div class="eo-spectrum-bar w-full sticky top-0 z-[60] no-print"></div>
@@ -220,7 +224,7 @@
 
     <!-- Hero -->
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-12 min-h-[80vh] flex flex-col justify-center">
-      <div class="font-mono text-xs uppercase tracking-[0.2em] text-teal-300">Dự án NCKH • Viễn thám chất lượng không khí • Đà Nẵng</div>
+      <div class="font-mono text-xs uppercase tracking-[0.2em] text-teal-300">Bài tập lớn • Học phần Viễn thám trong Quản lý & Quy hoạch Đô thị</div>
       <h2 class="mt-4 text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.05] max-w-5xl">
         AIR-URBAN LAB<br><span class="text-teal-300">Bản đồ bụi mịn PM2.5</span> từ vệ tinh
       </h2>
@@ -273,7 +277,7 @@
         <li class="border-l-2 border-emerald-500 pl-4 py-2"><div class="font-mono text-xs text-slate-500">BƯỚC 4</div><div class="font-bold mt-1">Bản đồ & kiểm chứng</div><p class="text-sm text-slate-400 mt-1">Xuất bản đồ PM2.5 hằng ngày và đối chiếu với trạm mặt đất.</p></li>
       </ol>
       <div class="mt-14 border border-teal-500/30 bg-teal-900/20 rounded-2xl p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
-        <div><h3 class="text-2xl font-extrabold">Khám phá bản đồ PM2.5 Đà Nẵng</h3><p class="text-sm text-slate-300 mt-1">Ứng dụng trực tiếp kiến thức Chương 2–3: cảm biến, chỉ số và phân tích ảnh viễn thám.</p></div>
+        <div><h3 class="text-2xl font-extrabold">Khám phá bản đồ PM2.5 Đà Nẵng</h3><p class="text-sm text-slate-300 mt-1">Bài tập lớn của học phần, ứng dụng trực tiếp kiến thức Chương 2–3: cảm biến, chỉ số và phân tích ảnh viễn thám.</p></div>
         <a href="https://dut2022.github.io/NCKH_AirPollution/web_danang/" target="_blank" rel="noopener" class="shrink-0 px-6 py-3 bg-teal-600 hover:bg-teal-500 text-white font-bold text-sm rounded-lg border border-teal-400/30 transition">Mở AIR-URBAN LAB &nearr;</a>
       </div>
     </div>
@@ -1748,6 +1752,10 @@
       const isHome = tabId === 'home';
       document.getElementById('project-showcase')?.classList.toggle('hidden', !isHome);
       document.getElementById('main-content')?.classList.toggle('hidden', isHome);
+      [isHome ? document.getElementById('project-showcase') : target, hero].forEach(el => {
+        if (!el || el.classList.contains('hidden')) return;
+        el.classList.remove('fade-in'); void el.offsetWidth; el.classList.add('fade-in');
+      });
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
